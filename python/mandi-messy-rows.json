@@ -1,0 +1,201 @@
+[
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Annamayya",
+  "Market": "Madanapalli APMC",
+  "Commodity": "Tomato",
+  "Variety": "Local",
+  "Min_Price": "1500",
+  "Max_Price": "2000",
+  "Modal_Price": "1800"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Chittor",
+  "Market": "Kuppam APMC",
+  "Commodity": "Tomato",
+  "Variety": "Tomato",
+  "Min_Price": "1000",
+  "Max_Price": "1000",
+  "Modal_Price": " 1000 "
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Chittor",
+  "Market": "Palamaner APMC",
+  "Commodity": "Tomato",
+  "Variety": "Tomato",
+  "Min_Price": "1400",
+  "Max_Price": "2000",
+  "Modal_Price": "1700"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "YSR Kadapa",
+  "Market": "Rajampet APMC",
+  "Commodity": "Banana",
+  "Variety": "Bhushavali(Pacha)",
+  "Min_Price": "01200",
+  "Max_Price": "1400",
+  "Modal_Price": "1300"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Chittor",
+  "Market": "V. Kota Sub-yard of AMC Palamaneru",
+  "Commodity": "Tomato",
+  "Variety": "Other",
+  "Min_Price": "1300",
+  "Max_Price": "1900",
+  "Modal_Price": "NR"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Annamayya",
+  "Market": "Mulakalacheruvu APMC",
+  "Commodity": "Tomato",
+  "Variety": "Local",
+  "Min_Price": "1300",
+  "Max_Price": "2000",
+  "Modal_Price": "1700"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Annamayya",
+  "Market": "Kalikiri APMC",
+  "Commodity": "Tomato",
+  "Variety": "Hybrid",
+  "Min_Price": "1300",
+  "Max_Price": "2100",
+  "Modal_Price": "1700"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Dr.B.R.A.Konaseema",
+  "Market": "Ravulapalem (Kothapeta APMC)",
+  "Commodity": "Banana",
+  "Variety": "Amruthapani",
+  "Min_Price": "",
+  "Max_Price": "3900",
+  "Modal_Price": "3600"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Dr.B.R.A.Konaseema",
+  "Market": "Ambajipeta APMC",
+  "Commodity": "Banana",
+  "Variety": "Banana - Ripe",
+  "Min_Price": "800",
+  "Max_Price": "1600",
+  "Modal_Price": "1200"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Tirupathi",
+  "Market": "Railway Koduru APMC",
+  "Commodity": "Banana",
+  "Variety": "Medium",
+  "Min_Price": "870",
+  "Max_Price": "1,120",
+  "Modal_Price": "970"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Kurnool",
+  "Market": "Kurnool APMC",
+  "Commodity": "Onion",
+  "Variety": "Local",
+  "Min_Price": "689",
+  "Max_Price": "2719",
+  "Modal_Price": "1825"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Dr.B.R.A.Konaseema",
+  "Market": "Ravulapalem (Kothapeta APMC)",
+  "Commodity": "Banana",
+  "Variety": "Chakkarakeli(White)",
+  "Min_Price": "2600",
+  "Max_Price": "3800",
+  "Modal_Price": "3600"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Annamayya",
+  "Market": "Punganur APMC",
+  "Commodity": "Tomato",
+  "Variety": "Hybrid",
+  "Min_Price": "1200",
+  "Max_Price": "2000"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Kurnool",
+  "Market": "Pattikonda APMC",
+  "Commodity": "Tomato",
+  "Variety": "Local",
+  "Min_Price": "1000",
+  "Max_Price": "1600",
+  "Modal_Price": "1200"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Annamayya",
+  "Market": "B.Kothakota H/Q Angallu",
+  "Commodity": "Tomato",
+  "Variety": "Local",
+  "Min_Price": "1300",
+  "Max_Price": "2000",
+  "Modal_Price": "1800"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Chittor",
+  "Market": "Kuppam APMC",
+  "Commodity": "Tomato",
+  "Variety": "Other",
+  "Min_Price": "1500",
+  "Max_Price": "1000",
+  "Modal_Price": "1500"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Dr.B.R.A.Konaseema",
+  "Market": "Ravulapalem (Kothapeta APMC)",
+  "Commodity": "Banana",
+  "Variety": "Chakkarakeli(Red)",
+  "Min_Price": "3900",
+  "Max_Price": "4900",
+  "Modal_Price": "4600"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Dr.B.R.A.Konaseema",
+  "Market": "Ravulapalem (Kothapeta APMC)",
+  "Commodity": "Banana",
+  "Variety": "Desi(Bontha)",
+  "Min_Price": "2200",
+  "Max_Price": "2700",
+  "Modal_Price": "2500"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "YSR Kadapa",
+  "Market": "Siddavatam APMC",
+  "Commodity": "Banana",
+  "Variety": "Medium",
+  "Min_Price": "1600",
+  "Max_Price": "1800",
+  "Modal_Price": "2300"
+ },
+ {
+  "Arrival_Date": "15/12/2026",
+  "District": "Tirupathi",
+  "Market": "Thiruchanur APMC",
+  "Commodity": "Banana",
+  "Variety": "Banana - Ripe",
+  "Min_Price": "1000",
+  "Max_Price": "2000",
+  "Modal_Price": "1600"
+ }
+]

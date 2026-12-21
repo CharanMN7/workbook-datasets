@@ -1,0 +1,41 @@
+row_id,market,commodity,price_date,price,unit
+1,Madanapalli APMC,Tomato,15/12/2026,1800,Rs/Quintal
+2,  Madanapalli APMC,Tomato,2026-12-16,1750,Rs/Quintal
+3,Madanapalli apmc,Tomato,17 Dec 2026,17.50,Rs/Kg
+4,Madanapalle APMC,Tomato,18/12/2026,"₹1,900",Rs/Quintal
+5,Kolar APMC ,Tomato,15/12/2026,1330,Rs/Quintal
+6,Kolar  APMC,Tomato,2026-12-16,13,Rs/Kg
+7,KOLAR APMC,Tomato,17 Dec 2026,"1,400",Rs/Quintal
+8,Kolar APMC,Onion,15/12/2026,2600,Rs/Quintal
+9,Bangarpet APMC,Tomato,15/12/2026,1500,Rs/Quintal
+10,Bangarpet Apmc,Tomato,2026-12-16,16,Rs/Kg
+11,Bangarpet APMC,Tomato,31/02/2026,1550,Rs/Quintal
+12,Mulbagal APMC,Tomato,15/12/2026,900,Rs/Quintal
+13,Mulbagal APMC,Tomato,16 Dec 2026,NR,Rs/Quintal
+14,Mulbagal APMC,Tomato,2026-12-17,9.5,Rs/Kg
+15,Bowenpally APMC,Tomato,15/12/2026,1200,Rs/Quintal
+16,Bowenpally APMC,Tomato,2026-12-16,1250,Rs/Box
+17,Bowenpalli APMC,Tomato,17 Dec 2026,12,Rs/Kg
+18,Bowenpally APMC,Onion,15/12/2026,,Rs/Quintal
+19,Warangal APMC,Tomato,15/12/2026,1750,Rs/Quintal
+20,warangal apmc,Tomato,2026-12-16,"1,800",Rs/Quintal
+21,Warangal APMC,Tomato,17-12-26,1800,Rs/Quintal
+22,Warangal APMC,Brinjal,15/12/2026,2200,Rs/Quintal
+23,,Tomato,15/12/2026,1600,Rs/Quintal
+24,Kalikiri APMC,Tomato,15/12/2026,1700,Rs/Quintal
+25,Kalikiri APMC,Tomato,16 Dec 2026,17,rs/kg
+26,Kalikiri APMC,Tomato,2026-12-17,"₹ 1,650",Rs/Quintal
+27,Punganur APMC,Tomato,15/12/2026,1600,Rs/Quintal
+28,Punganur APMC,Tomato,2026-12-16,-1600,Rs/Quintal
+29,Punganur APMC,Tomato,17 Dec 2026,15.75,Rs/Kg
+30,Valmikipuram APMC,Tomato,15/12/2026,1800,Rs/Quintal
+31,Valmikipuram  APMC ,Tomato,16/12/2026,"1,850",Rs/Quintal
+32,Valmikipuram APMC,Tomato,17 Dec 2026,18,Rs/Kg
+33,Shankarapally APMC,Tomato,15/12/2026,1750,Rs/Quintal
+34,Shankarapally APMC,Tomato,Dec 16 2026,1700,Rs/Quintal
+35,Shankarapally APMC,Tomato,2026-12-17,17.25,Rs/Kg
+36,Chevella APMC,Tomato,15/12/2026,1000,Rs/Quintal
+37,Chevella APMC,Tomato,2026-12-16,"1,05O",Rs/Quintal
+38,Chevella APMC,Tomato,17 Dec 2026,10.5,Rs/Kg
+39,Mysuru APMC,Tomato,15/12/2026,2800,Rs/Quintal
+40,Mysuru APMC,Tomato,2026-12-16,29,Rs/Kg

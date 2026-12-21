@@ -1,0 +1,242 @@
+seq,match_id,stage,innings,batting_team,ball,over_no,batter,bowler,runs_batter,runs_extras,runs_total,is_wicket,wicket_kind,player_out,event_time,arrival_time
+1,1535464,Qualifier 2,1,Rajasthan Royals,0.1,1,YBK Jaiswal,Mohammed Siraj,1,0,1,0,,,2026-05-29 19:30:00,2026-05-29 19:30:06
+2,1535464,Qualifier 2,1,Rajasthan Royals,0.2,1,V Suryavanshi,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:30:38,2026-05-29 19:30:40
+3,1535464,Qualifier 2,1,Rajasthan Royals,0.3,1,V Suryavanshi,Mohammed Siraj,1,0,1,0,,,2026-05-29 19:31:17,2026-05-29 19:31:20
+4,1535464,Qualifier 2,1,Rajasthan Royals,0.4,1,YBK Jaiswal,Mohammed Siraj,0,0,0,1,caught,YBK Jaiswal,2026-05-29 19:32:03,2026-05-29 19:32:04
+5,1535464,Qualifier 2,1,Rajasthan Royals,0.5,1,Dhruv Jurel,Mohammed Siraj,1,0,1,0,,,2026-05-29 19:32:36,2026-05-29 19:32:38
+6,1535464,Qualifier 2,1,Rajasthan Royals,0.6,1,V Suryavanshi,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:33:07,2026-05-29 19:33:10
+7,1535464,Qualifier 2,1,Rajasthan Royals,1.1,2,Dhruv Jurel,K Rabada,2,0,2,0,,,2026-05-29 19:34:47,2026-05-29 19:34:51
+8,1535464,Qualifier 2,1,Rajasthan Royals,1.2,2,Dhruv Jurel,K Rabada,4,0,4,0,,,2026-05-29 19:35:21,2026-05-29 19:35:26
+9,1535464,Qualifier 2,1,Rajasthan Royals,1.3,2,Dhruv Jurel,K Rabada,0,0,0,0,,,2026-05-29 19:36:00,2026-05-29 19:36:01
+10,1535464,Qualifier 2,1,Rajasthan Royals,1.4,2,Dhruv Jurel,K Rabada,0,0,0,0,,,2026-05-29 19:36:30,2026-05-29 19:36:32
+11,1535464,Qualifier 2,1,Rajasthan Royals,1.5,2,Dhruv Jurel,K Rabada,0,0,0,1,caught,Dhruv Jurel,2026-05-29 19:37:15,2026-05-29 19:37:16
+12,1535464,Qualifier 2,1,Rajasthan Royals,1.6,2,RA Jadeja,K Rabada,4,0,4,0,,,2026-05-29 19:37:54,2026-05-29 19:37:57
+13,1535464,Qualifier 2,1,Rajasthan Royals,2.1,3,V Suryavanshi,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:39:36,2026-05-29 19:39:37
+14,1535464,Qualifier 2,1,Rajasthan Royals,2.2,3,V Suryavanshi,Mohammed Siraj,4,0,4,0,,,2026-05-29 19:40:17,2026-05-29 19:40:18
+15,1535464,Qualifier 2,1,Rajasthan Royals,2.3,3,V Suryavanshi,Mohammed Siraj,2,0,2,0,,,2026-05-29 19:40:50,2026-05-29 19:40:53
+16,1535464,Qualifier 2,1,Rajasthan Royals,2.4,3,V Suryavanshi,Mohammed Siraj,2,0,2,0,,,2026-05-29 19:41:23,2026-05-29 19:41:24
+17,1535464,Qualifier 2,1,Rajasthan Royals,2.5,3,V Suryavanshi,Mohammed Siraj,0,5,5,0,,,2026-05-29 19:42:01,2026-05-29 19:42:04
+18,1535464,Qualifier 2,1,Rajasthan Royals,2.5,3,V Suryavanshi,Mohammed Siraj,4,0,4,0,,,2026-05-29 19:42:31,2026-05-29 19:42:34
+19,1535464,Qualifier 2,1,Rajasthan Royals,2.6,3,V Suryavanshi,Mohammed Siraj,4,0,4,0,,,2026-05-29 19:43:10,2026-05-29 19:43:11
+20,1535464,Qualifier 2,1,Rajasthan Royals,3.1,4,RA Jadeja,K Rabada,1,0,1,0,,,2026-05-29 19:44:40,2026-05-29 19:44:42
+21,1535464,Qualifier 2,1,Rajasthan Royals,3.2,4,V Suryavanshi,K Rabada,4,0,4,0,,,2026-05-29 19:45:19,2026-05-29 19:45:21
+22,1535464,Qualifier 2,1,Rajasthan Royals,3.3,4,V Suryavanshi,K Rabada,0,0,0,0,,,2026-05-29 19:45:55,2026-05-29 19:45:58
+23,1535464,Qualifier 2,1,Rajasthan Royals,3.4,4,V Suryavanshi,K Rabada,0,0,0,0,,,2026-05-29 19:46:28,2026-05-29 19:46:30
+24,1535464,Qualifier 2,1,Rajasthan Royals,3.5,4,V Suryavanshi,K Rabada,0,0,0,0,,,2026-05-29 19:47:06,2026-05-29 19:47:07
+25,1535464,Qualifier 2,1,Rajasthan Royals,3.6,4,V Suryavanshi,K Rabada,6,0,6,0,,,2026-05-29 19:47:51,2026-05-29 19:47:52
+26,1535464,Qualifier 2,1,Rajasthan Royals,4.1,5,RA Jadeja,Mohammed Siraj,4,0,4,0,,,2026-05-29 19:49:33,2026-05-29 19:49:34
+27,1535464,Qualifier 2,1,Rajasthan Royals,4.2,5,RA Jadeja,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:50:07,2026-05-29 19:50:10
+28,1535464,Qualifier 2,1,Rajasthan Royals,4.3,5,RA Jadeja,Mohammed Siraj,1,0,1,0,,,2026-05-29 19:50:45,2026-05-29 19:50:49
+29,1535464,Qualifier 2,1,Rajasthan Royals,4.4,5,V Suryavanshi,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:51:15,2026-05-29 19:51:19
+30,1535464,Qualifier 2,1,Rajasthan Royals,4.5,5,V Suryavanshi,Mohammed Siraj,0,0,0,0,,,2026-05-29 19:51:59,2026-05-29 19:52:00
+31,1535464,Qualifier 2,1,Rajasthan Royals,4.6,5,V Suryavanshi,Mohammed Siraj,4,0,4,0,,,2026-05-29 19:52:37,2026-05-29 19:52:38
+32,1535464,Qualifier 2,1,Rajasthan Royals,5.1,6,RA Jadeja,M Prasidh Krishna,2,0,2,0,,,2026-05-29 19:54:20,2026-05-29 19:54:22
+33,1535464,Qualifier 2,1,Rajasthan Royals,5.2,6,RA Jadeja,M Prasidh Krishna,6,0,6,0,,,2026-05-29 19:55:03,2026-05-29 19:55:04
+34,1535464,Qualifier 2,1,Rajasthan Royals,5.3,6,RA Jadeja,M Prasidh Krishna,0,0,0,0,,,2026-05-29 19:55:34,2026-05-29 19:55:36
+35,1535464,Qualifier 2,1,Rajasthan Royals,5.4,6,RA Jadeja,M Prasidh Krishna,4,0,4,0,,,2026-05-29 19:56:16,2026-05-29 19:56:17
+36,1535464,Qualifier 2,1,Rajasthan Royals,5.5,6,RA Jadeja,M Prasidh Krishna,0,0,0,0,,,2026-05-29 19:56:49,2026-05-29 19:56:52
+37,1535464,Qualifier 2,1,Rajasthan Royals,5.6,6,RA Jadeja,M Prasidh Krishna,4,0,4,0,,,2026-05-29 19:57:30,2026-05-29 19:57:31
+38,1535464,Qualifier 2,1,Rajasthan Royals,6.1,7,V Suryavanshi,Washington Sundar,1,0,1,0,,,2026-05-29 19:59:05,2026-05-29 19:59:08
+39,1535464,Qualifier 2,1,Rajasthan Royals,6.2,7,RA Jadeja,Washington Sundar,1,0,1,0,,,2026-05-29 19:59:37,2026-05-29 19:59:40
+40,1535464,Qualifier 2,1,Rajasthan Royals,6.3,7,V Suryavanshi,Washington Sundar,1,0,1,0,,,2026-05-29 20:00:18,2026-05-29 20:00:19
+41,1535464,Qualifier 2,1,Rajasthan Royals,6.4,7,RA Jadeja,Washington Sundar,1,0,1,0,,,2026-05-29 20:00:59,2026-05-29 20:01:01
+42,1535464,Qualifier 2,1,Rajasthan Royals,6.5,7,V Suryavanshi,Washington Sundar,1,0,1,0,,,2026-05-29 20:01:30,2026-05-29 20:01:32
+43,1535464,Qualifier 2,1,Rajasthan Royals,6.6,7,RA Jadeja,Washington Sundar,1,0,1,0,,,2026-05-29 20:02:05,2026-05-29 20:02:07
+45,1535464,Qualifier 2,1,Rajasthan Royals,7.2,8,RA Jadeja,JO Holder,4,0,4,0,,,2026-05-29 20:04:18,2026-05-29 20:04:20
+46,1535464,Qualifier 2,1,Rajasthan Royals,7.3,8,RA Jadeja,JO Holder,0,0,0,0,,,2026-05-29 20:04:49,2026-05-29 20:04:55
+44,1535464,Qualifier 2,1,Rajasthan Royals,7.1,8,RA Jadeja,JO Holder,0,0,0,0,,,2026-05-29 20:03:39,2026-05-29 20:05:29
+48,1535464,Qualifier 2,1,Rajasthan Royals,7.5,8,RA Jadeja,JO Holder,0,1,1,0,,,2026-05-29 20:06:08,2026-05-29 20:06:11
+50,1535464,Qualifier 2,1,Rajasthan Royals,7.6,8,V Suryavanshi,JO Holder,0,0,0,0,,,2026-05-29 20:07:22,2026-05-29 20:07:27
+49,1535464,Qualifier 2,1,Rajasthan Royals,7.5,8,RA Jadeja,JO Holder,1,0,1,0,,,2026-05-29 20:06:50,2026-05-29 20:07:59
+51,1535464,Qualifier 2,1,Rajasthan Royals,8.1,9,R Parag,Rashid Khan,4,0,4,0,,,2026-05-29 20:09:10,2026-05-29 20:09:12
+47,1535464,Qualifier 2,1,Rajasthan Royals,7.4,8,RA Jadeja,JO Holder,0,0,0,0,,,2026-05-29 20:05:35,2026-05-29 20:09:34
+52,1535464,Qualifier 2,1,Rajasthan Royals,8.2,9,R Parag,Rashid Khan,6,0,6,0,,,2026-05-29 20:09:55,2026-05-29 20:09:58
+53,1535464,Qualifier 2,1,Rajasthan Royals,8.3,9,R Parag,Rashid Khan,1,0,1,0,,,2026-05-29 20:10:28,2026-05-29 20:10:29
+54,1535464,Qualifier 2,1,Rajasthan Royals,8.4,9,V Suryavanshi,Rashid Khan,6,0,6,0,,,2026-05-29 20:11:13,2026-05-29 20:11:14
+55,1535464,Qualifier 2,1,Rajasthan Royals,8.5,9,V Suryavanshi,Rashid Khan,1,0,1,0,,,2026-05-29 20:11:58,2026-05-29 20:12:01
+56,1535464,Qualifier 2,1,Rajasthan Royals,8.6,9,R Parag,Rashid Khan,0,0,0,0,,,2026-05-29 20:12:43,2026-05-29 20:12:45
+57,1535464,Qualifier 2,1,Rajasthan Royals,9.1,10,V Suryavanshi,JO Holder,1,0,1,0,,,2026-05-29 20:14:23,2026-05-29 20:14:25
+58,1535464,Qualifier 2,1,Rajasthan Royals,9.2,10,R Parag,JO Holder,0,0,0,0,,,2026-05-29 20:14:57,2026-05-29 20:15:00
+59,1535464,Qualifier 2,1,Rajasthan Royals,9.3,10,R Parag,JO Holder,0,0,0,1,caught,R Parag,2026-05-29 20:15:30,2026-05-29 20:15:32
+60,1535464,Qualifier 2,1,Rajasthan Royals,9.4,10,MD Shanaka,JO Holder,2,0,2,0,,,2026-05-29 20:16:10,2026-05-29 20:16:12
+61,1535464,Qualifier 2,1,Rajasthan Royals,9.5,10,MD Shanaka,JO Holder,0,0,0,0,,,2026-05-29 20:16:46,2026-05-29 20:16:48
+62,1535464,Qualifier 2,1,Rajasthan Royals,9.6,10,MD Shanaka,JO Holder,0,0,0,0,,,2026-05-29 20:17:20,2026-05-29 20:17:21
+63,1535464,Qualifier 2,1,Rajasthan Royals,10.1,11,V Suryavanshi,M Prasidh Krishna,4,0,4,0,,,2026-05-29 20:18:54,2026-05-29 20:18:56
+64,1535464,Qualifier 2,1,Rajasthan Royals,10.2,11,V Suryavanshi,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:19:26,2026-05-29 20:19:30
+65,1535464,Qualifier 2,1,Rajasthan Royals,10.3,11,MD Shanaka,M Prasidh Krishna,0,0,0,0,,,2026-05-29 20:20:06,2026-05-29 20:20:07
+66,1535464,Qualifier 2,1,Rajasthan Royals,10.4,11,MD Shanaka,M Prasidh Krishna,0,0,0,0,,,2026-05-29 20:20:43,2026-05-29 20:20:45
+67,1535464,Qualifier 2,1,Rajasthan Royals,10.5,11,MD Shanaka,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:21:26,2026-05-29 20:21:28
+68,1535464,Qualifier 2,1,Rajasthan Royals,10.6,11,V Suryavanshi,M Prasidh Krishna,0,0,0,0,,,2026-05-29 20:22:01,2026-05-29 20:22:03
+69,1535464,Qualifier 2,1,Rajasthan Royals,11.1,12,MD Shanaka,JO Holder,0,0,0,0,,,2026-05-29 20:23:35,2026-05-29 20:23:41
+70,1535464,Qualifier 2,1,Rajasthan Royals,11.2,12,MD Shanaka,JO Holder,0,0,0,0,,,2026-05-29 20:24:06,2026-05-29 20:24:07
+72,1535464,Qualifier 2,1,Rajasthan Royals,11.4,12,JC Archer,JO Holder,0,0,0,0,,,2026-05-29 20:25:25,2026-05-29 20:25:27
+73,1535464,Qualifier 2,1,Rajasthan Royals,11.5,12,JC Archer,JO Holder,1,0,1,0,,,2026-05-29 20:25:57,2026-05-29 20:25:59
+74,1535464,Qualifier 2,1,Rajasthan Royals,11.6,12,V Suryavanshi,JO Holder,1,0,1,0,,,2026-05-29 20:26:32,2026-05-29 20:26:34
+75,1535464,Qualifier 2,1,Rajasthan Royals,12.1,13,V Suryavanshi,M Prasidh Krishna,0,0,0,0,,,2026-05-29 20:28:08,2026-05-29 20:28:12
+76,1535464,Qualifier 2,1,Rajasthan Royals,12.2,13,V Suryavanshi,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:28:42,2026-05-29 20:28:44
+77,1535464,Qualifier 2,1,Rajasthan Royals,12.3,13,JC Archer,M Prasidh Krishna,6,0,6,0,,,2026-05-29 20:29:28,2026-05-29 20:29:30
+78,1535464,Qualifier 2,1,Rajasthan Royals,12.4,13,JC Archer,M Prasidh Krishna,0,0,0,1,caught,JC Archer,2026-05-29 20:29:58,2026-05-29 20:30:01
+79,1535464,Qualifier 2,1,Rajasthan Royals,12.5,13,RA Jadeja,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:30:36,2026-05-29 20:30:38
+80,1535464,Qualifier 2,1,Rajasthan Royals,12.6,13,V Suryavanshi,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:31:10,2026-05-29 20:31:12
+81,1535464,Qualifier 2,1,Rajasthan Royals,13.1,14,V Suryavanshi,K Rabada,6,0,6,0,,,2026-05-29 20:33:00,2026-05-29 20:33:02
+82,1535464,Qualifier 2,1,Rajasthan Royals,13.2,14,V Suryavanshi,K Rabada,1,0,1,0,,,2026-05-29 20:33:33,2026-05-29 20:33:35
+84,1535464,Qualifier 2,1,Rajasthan Royals,13.4,14,V Suryavanshi,K Rabada,1,0,1,0,,,2026-05-29 20:34:57,2026-05-29 20:35:00
+71,1535464,Qualifier 2,1,Rajasthan Royals,11.3,12,MD Shanaka,JO Holder,0,0,0,1,caught,MD Shanaka,2026-05-29 20:24:41,2026-05-29 20:35:41
+85,1535464,Qualifier 2,1,Rajasthan Royals,13.5,14,RA Jadeja,K Rabada,0,0,0,0,,,2026-05-29 20:35:42,2026-05-29 20:35:49
+83,1535464,Qualifier 2,1,Rajasthan Royals,13.3,14,RA Jadeja,K Rabada,1,0,1,0,,,2026-05-29 20:34:18,2026-05-29 20:36:01
+86,1535464,Qualifier 2,1,Rajasthan Royals,13.6,14,RA Jadeja,K Rabada,0,0,0,0,,,2026-05-29 20:36:15,2026-05-29 20:36:18
+87,1535464,Qualifier 2,1,Rajasthan Royals,14.1,15,V Suryavanshi,Mohammed Siraj,6,0,6,0,,,2026-05-29 20:37:56,2026-05-29 20:37:59
+88,1535464,Qualifier 2,1,Rajasthan Royals,14.2,15,V Suryavanshi,Mohammed Siraj,2,0,2,0,,,2026-05-29 20:38:28,2026-05-29 20:38:30
+89,1535464,Qualifier 2,1,Rajasthan Royals,14.3,15,V Suryavanshi,Mohammed Siraj,1,0,1,0,,,2026-05-29 20:39:00,2026-05-29 20:39:01
+90,1535464,Qualifier 2,1,Rajasthan Royals,14.4,15,RA Jadeja,Mohammed Siraj,0,0,0,0,,,2026-05-29 20:39:40,2026-05-29 20:39:46
+91,1535464,Qualifier 2,1,Rajasthan Royals,14.5,15,RA Jadeja,Mohammed Siraj,0,0,0,0,,,2026-05-29 20:40:17,2026-05-29 20:40:20
+92,1535464,Qualifier 2,1,Rajasthan Royals,14.6,15,RA Jadeja,Mohammed Siraj,0,0,0,0,,,2026-05-29 20:40:57,2026-05-29 20:40:58
+93,1535464,Qualifier 2,1,Rajasthan Royals,15.1,16,V Suryavanshi,JO Holder,4,0,4,0,,,2026-05-29 20:42:34,2026-05-29 20:42:36
+94,1535464,Qualifier 2,1,Rajasthan Royals,15.2,16,V Suryavanshi,JO Holder,0,0,0,0,,,2026-05-29 20:43:04,2026-05-29 20:43:06
+95,1535464,Qualifier 2,1,Rajasthan Royals,15.3,16,V Suryavanshi,JO Holder,6,0,6,0,,,2026-05-29 20:43:43,2026-05-29 20:43:46
+96,1535464,Qualifier 2,1,Rajasthan Royals,15.4,16,V Suryavanshi,JO Holder,4,0,4,0,,,2026-05-29 20:44:15,2026-05-29 20:44:19
+97,1535464,Qualifier 2,1,Rajasthan Royals,15.5,16,V Suryavanshi,JO Holder,2,0,2,0,,,2026-05-29 20:44:54,2026-05-29 20:44:57
+98,1535464,Qualifier 2,1,Rajasthan Royals,15.6,16,V Suryavanshi,JO Holder,0,0,0,0,,,2026-05-29 20:45:35,2026-05-29 20:45:37
+99,1535464,Qualifier 2,1,Rajasthan Royals,16.1,17,RA Jadeja,Washington Sundar,1,0,1,0,,,2026-05-29 20:47:04,2026-05-29 20:47:07
+100,1535464,Qualifier 2,1,Rajasthan Royals,16.2,17,V Suryavanshi,Washington Sundar,6,0,6,0,,,2026-05-29 20:47:38,2026-05-29 20:47:43
+101,1535464,Qualifier 2,1,Rajasthan Royals,16.3,17,V Suryavanshi,Washington Sundar,1,0,1,0,,,2026-05-29 20:48:18,2026-05-29 20:48:21
+102,1535464,Qualifier 2,1,Rajasthan Royals,16.4,17,RA Jadeja,Washington Sundar,2,0,2,0,,,2026-05-29 20:48:55,2026-05-29 20:48:57
+103,1535464,Qualifier 2,1,Rajasthan Royals,16.5,17,RA Jadeja,Washington Sundar,1,0,1,0,,,2026-05-29 20:49:37,2026-05-29 20:49:39
+104,1535464,Qualifier 2,1,Rajasthan Royals,16.6,17,V Suryavanshi,Washington Sundar,6,0,6,0,,,2026-05-29 20:50:21,2026-05-29 20:50:28
+105,1535464,Qualifier 2,1,Rajasthan Royals,17.1,18,RA Jadeja,K Rabada,1,0,1,0,,,2026-05-29 20:52:07,2026-05-29 20:52:08
+106,1535464,Qualifier 2,1,Rajasthan Royals,17.2,18,V Suryavanshi,K Rabada,0,0,0,1,caught,V Suryavanshi,2026-05-29 20:52:39,2026-05-29 20:52:41
+107,1535464,Qualifier 2,1,Rajasthan Royals,17.3,18,D Ferreira,K Rabada,2,0,2,0,,,2026-05-29 20:53:24,2026-05-29 20:53:25
+108,1535464,Qualifier 2,1,Rajasthan Royals,17.4,18,D Ferreira,K Rabada,1,0,1,0,,,2026-05-29 20:53:58,2026-05-29 20:54:02
+109,1535464,Qualifier 2,1,Rajasthan Royals,17.5,18,RA Jadeja,K Rabada,0,0,0,0,,,2026-05-29 20:54:31,2026-05-29 20:54:32
+110,1535464,Qualifier 2,1,Rajasthan Royals,17.6,18,RA Jadeja,K Rabada,1,0,1,0,,,2026-05-29 20:55:05,2026-05-29 20:55:07
+111,1535464,Qualifier 2,1,Rajasthan Royals,18.1,19,RA Jadeja,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:56:45,2026-05-29 20:56:46
+112,1535464,Qualifier 2,1,Rajasthan Royals,18.2,19,D Ferreira,M Prasidh Krishna,0,0,0,0,,,2026-05-29 20:57:30,2026-05-29 20:57:33
+113,1535464,Qualifier 2,1,Rajasthan Royals,18.3,19,D Ferreira,M Prasidh Krishna,4,0,4,0,,,2026-05-29 20:58:13,2026-05-29 20:58:16
+115,1535464,Qualifier 2,1,Rajasthan Royals,18.5,19,RA Jadeja,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:59:34,2026-05-29 20:59:39
+116,1535464,Qualifier 2,1,Rajasthan Royals,18.6,19,D Ferreira,M Prasidh Krishna,4,0,4,0,,,2026-05-29 21:00:16,2026-05-29 21:00:19
+114,1535464,Qualifier 2,1,Rajasthan Royals,18.4,19,D Ferreira,M Prasidh Krishna,1,0,1,0,,,2026-05-29 20:58:51,2026-05-29 21:00:56
+117,1535464,Qualifier 2,1,Rajasthan Royals,19.1,20,RA Jadeja,Rashid Khan,1,0,1,0,,,2026-05-29 21:02:03,2026-05-29 21:02:04
+118,1535464,Qualifier 2,1,Rajasthan Royals,19.2,20,D Ferreira,Rashid Khan,6,0,6,0,,,2026-05-29 21:02:37,2026-05-29 21:02:43
+119,1535464,Qualifier 2,1,Rajasthan Royals,19.3,20,D Ferreira,Rashid Khan,6,0,6,0,,,2026-05-29 21:03:10,2026-05-29 21:03:13
+120,1535464,Qualifier 2,1,Rajasthan Royals,19.4,20,D Ferreira,Rashid Khan,6,0,6,0,,,2026-05-29 21:03:45,2026-05-29 21:03:47
+121,1535464,Qualifier 2,1,Rajasthan Royals,19.5,20,D Ferreira,Rashid Khan,2,0,2,0,,,2026-05-29 21:04:16,2026-05-29 21:04:18
+122,1535464,Qualifier 2,1,Rajasthan Royals,19.6,20,D Ferreira,Rashid Khan,6,0,6,0,,,2026-05-29 21:04:59,2026-05-29 21:05:02
+123,1535464,Qualifier 2,2,Gujarat Titans,0.1,1,B Sai Sudharsan,JC Archer,4,0,4,0,,,2026-05-29 21:26:32,2026-05-29 21:26:36
+124,1535464,Qualifier 2,2,Gujarat Titans,0.2,1,B Sai Sudharsan,JC Archer,1,0,1,0,,,2026-05-29 21:27:07,2026-05-29 21:27:08
+125,1535464,Qualifier 2,2,Gujarat Titans,0.3,1,Shubman Gill,JC Archer,0,1,1,0,,,2026-05-29 21:27:39,2026-05-29 21:27:42
+126,1535464,Qualifier 2,2,Gujarat Titans,0.3,1,Shubman Gill,JC Archer,4,0,4,0,,,2026-05-29 21:28:13,2026-05-29 21:28:15
+127,1535464,Qualifier 2,2,Gujarat Titans,0.4,1,Shubman Gill,JC Archer,4,0,4,0,,,2026-05-29 21:28:58,2026-05-29 21:29:01
+128,1535464,Qualifier 2,2,Gujarat Titans,0.5,1,Shubman Gill,JC Archer,1,0,1,0,,,2026-05-29 21:29:37,2026-05-29 21:29:38
+129,1535464,Qualifier 2,2,Gujarat Titans,0.6,1,B Sai Sudharsan,JC Archer,4,0,4,0,,,2026-05-29 21:30:17,2026-05-29 21:30:20
+130,1535464,Qualifier 2,2,Gujarat Titans,1.1,2,Shubman Gill,N Burger,0,5,5,0,,,2026-05-29 21:32:01,2026-05-29 21:32:02
+131,1535464,Qualifier 2,2,Gujarat Titans,1.1,2,Shubman Gill,N Burger,1,0,1,0,,,2026-05-29 21:32:34,2026-05-29 21:32:36
+132,1535464,Qualifier 2,2,Gujarat Titans,1.2,2,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 21:33:06,2026-05-29 21:33:10
+133,1535464,Qualifier 2,2,Gujarat Titans,1.3,2,Shubman Gill,N Burger,1,0,1,0,,,2026-05-29 21:33:41,2026-05-29 21:33:45
+134,1535464,Qualifier 2,2,Gujarat Titans,1.4,2,B Sai Sudharsan,N Burger,2,0,2,0,,,2026-05-29 21:34:11,2026-05-29 21:34:12
+135,1535464,Qualifier 2,2,Gujarat Titans,1.5,2,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 21:34:53,2026-05-29 21:34:55
+136,1535464,Qualifier 2,2,Gujarat Titans,1.6,2,Shubman Gill,N Burger,1,0,1,0,,,2026-05-29 21:35:33,2026-05-29 21:35:35
+137,1535464,Qualifier 2,2,Gujarat Titans,2.1,3,Shubman Gill,JC Archer,0,0,0,0,,,2026-05-29 21:37:21,2026-05-29 21:37:23
+138,1535464,Qualifier 2,2,Gujarat Titans,2.2,3,Shubman Gill,JC Archer,1,0,1,0,,,2026-05-29 21:38:05,2026-05-29 21:38:13
+139,1535464,Qualifier 2,2,Gujarat Titans,2.3,3,B Sai Sudharsan,JC Archer,1,0,1,0,,,2026-05-29 21:38:47,2026-05-29 21:38:51
+140,1535464,Qualifier 2,2,Gujarat Titans,2.4,3,Shubman Gill,JC Archer,4,0,4,0,,,2026-05-29 21:39:25,2026-05-29 21:39:29
+141,1535464,Qualifier 2,2,Gujarat Titans,2.5,3,Shubman Gill,JC Archer,4,0,4,0,,,2026-05-29 21:40:06,2026-05-29 21:40:08
+142,1535464,Qualifier 2,2,Gujarat Titans,2.6,3,Shubman Gill,JC Archer,0,0,0,0,,,2026-05-29 21:40:48,2026-05-29 21:40:50
+143,1535464,Qualifier 2,2,Gujarat Titans,3.1,4,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 21:42:34,2026-05-29 21:42:38
+145,1535464,Qualifier 2,2,Gujarat Titans,3.3,4,Shubman Gill,N Burger,1,0,1,0,,,2026-05-29 21:43:36,2026-05-29 21:43:37
+146,1535464,Qualifier 2,2,Gujarat Titans,3.4,4,B Sai Sudharsan,N Burger,4,0,4,0,,,2026-05-29 21:44:15,2026-05-29 21:44:17
+147,1535464,Qualifier 2,2,Gujarat Titans,3.5,4,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 21:44:48,2026-05-29 21:44:50
+148,1535464,Qualifier 2,2,Gujarat Titans,3.6,4,Shubman Gill,N Burger,0,4,4,0,,,2026-05-29 21:45:32,2026-05-29 21:45:35
+144,1535464,Qualifier 2,2,Gujarat Titans,3.2,4,Shubman Gill,N Burger,0,0,0,0,,,2026-05-29 21:43:04,2026-05-29 21:47:01
+149,1535464,Qualifier 2,2,Gujarat Titans,4.1,5,B Sai Sudharsan,Brijesh Sharma,0,0,0,0,,,2026-05-29 21:47:07,2026-05-29 21:47:13
+150,1535464,Qualifier 2,2,Gujarat Titans,4.2,5,B Sai Sudharsan,Brijesh Sharma,1,0,1,0,,,2026-05-29 21:47:39,2026-05-29 21:47:40
+151,1535464,Qualifier 2,2,Gujarat Titans,4.3,5,Shubman Gill,Brijesh Sharma,4,0,4,0,,,2026-05-29 21:48:13,2026-05-29 21:48:14
+153,1535464,Qualifier 2,2,Gujarat Titans,4.5,5,Shubman Gill,Brijesh Sharma,0,0,0,0,,,2026-05-29 21:49:18,2026-05-29 21:49:19
+154,1535464,Qualifier 2,2,Gujarat Titans,4.6,5,Shubman Gill,Brijesh Sharma,2,0,2,0,,,2026-05-29 21:49:59,2026-05-29 21:50:00
+152,1535464,Qualifier 2,2,Gujarat Titans,4.4,5,Shubman Gill,Brijesh Sharma,0,0,0,0,,,2026-05-29 21:48:44,2026-05-29 21:50:45
+155,1535464,Qualifier 2,2,Gujarat Titans,5.1,6,B Sai Sudharsan,TU Deshpande,1,0,1,0,,,2026-05-29 21:51:29,2026-05-29 21:51:32
+156,1535464,Qualifier 2,2,Gujarat Titans,5.2,6,Shubman Gill,TU Deshpande,1,0,1,0,,,2026-05-29 21:52:09,2026-05-29 21:52:13
+157,1535464,Qualifier 2,2,Gujarat Titans,5.3,6,B Sai Sudharsan,TU Deshpande,4,0,4,0,,,2026-05-29 21:52:53,2026-05-29 21:52:59
+158,1535464,Qualifier 2,2,Gujarat Titans,5.4,6,B Sai Sudharsan,TU Deshpande,4,0,4,0,,,2026-05-29 21:53:28,2026-05-29 21:53:34
+159,1535464,Qualifier 2,2,Gujarat Titans,5.5,6,B Sai Sudharsan,TU Deshpande,0,0,0,0,,,2026-05-29 21:54:14,2026-05-29 21:54:16
+160,1535464,Qualifier 2,2,Gujarat Titans,5.6,6,B Sai Sudharsan,TU Deshpande,0,0,0,0,,,2026-05-29 21:54:59,2026-05-29 21:55:01
+161,1535464,Qualifier 2,2,Gujarat Titans,6.1,7,Shubman Gill,Brijesh Sharma,4,0,4,0,,,2026-05-29 21:56:29,2026-05-29 21:56:31
+162,1535464,Qualifier 2,2,Gujarat Titans,6.2,7,Shubman Gill,Brijesh Sharma,0,0,0,0,,,2026-05-29 21:57:12,2026-05-29 21:57:20
+163,1535464,Qualifier 2,2,Gujarat Titans,6.3,7,Shubman Gill,Brijesh Sharma,1,0,1,0,,,2026-05-29 21:57:43,2026-05-29 21:57:44
+164,1535464,Qualifier 2,2,Gujarat Titans,6.4,7,B Sai Sudharsan,Brijesh Sharma,1,0,1,0,,,2026-05-29 21:58:25,2026-05-29 21:58:26
+165,1535464,Qualifier 2,2,Gujarat Titans,6.5,7,Shubman Gill,Brijesh Sharma,0,1,1,0,,,2026-05-29 21:59:02,2026-05-29 21:59:06
+166,1535464,Qualifier 2,2,Gujarat Titans,6.5,7,Shubman Gill,Brijesh Sharma,1,0,1,0,,,2026-05-29 21:59:40,2026-05-29 21:59:44
+167,1535464,Qualifier 2,2,Gujarat Titans,6.6,7,Shubman Gill,Brijesh Sharma,0,1,1,0,,,2026-05-29 22:00:13,2026-05-29 22:00:15
+168,1535464,Qualifier 2,2,Gujarat Titans,6.6,7,Shubman Gill,Brijesh Sharma,1,0,1,0,,,2026-05-29 22:00:59,2026-05-29 22:01:00
+169,1535464,Qualifier 2,2,Gujarat Titans,7.1,8,Shubman Gill,Yash Raj Punja,1,0,1,0,,,2026-05-29 22:02:45,2026-05-29 22:02:48
+170,1535464,Qualifier 2,2,Gujarat Titans,7.2,8,B Sai Sudharsan,Yash Raj Punja,4,0,4,0,,,2026-05-29 22:03:25,2026-05-29 22:03:26
+171,1535464,Qualifier 2,2,Gujarat Titans,7.3,8,B Sai Sudharsan,Yash Raj Punja,4,0,4,0,,,2026-05-29 22:04:08,2026-05-29 22:04:13
+172,1535464,Qualifier 2,2,Gujarat Titans,7.4,8,B Sai Sudharsan,Yash Raj Punja,1,0,1,0,,,2026-05-29 22:04:50,2026-05-29 22:04:53
+173,1535464,Qualifier 2,2,Gujarat Titans,7.5,8,Shubman Gill,Yash Raj Punja,2,0,2,0,,,2026-05-29 22:05:22,2026-05-29 22:05:24
+174,1535464,Qualifier 2,2,Gujarat Titans,7.6,8,Shubman Gill,Yash Raj Punja,0,0,0,0,,,2026-05-29 22:06:00,2026-05-29 22:06:02
+175,1535464,Qualifier 2,2,Gujarat Titans,8.1,9,B Sai Sudharsan,TU Deshpande,1,0,1,0,,,2026-05-29 22:07:37,2026-05-29 22:07:39
+176,1535464,Qualifier 2,2,Gujarat Titans,8.2,9,Shubman Gill,TU Deshpande,6,0,6,0,,,2026-05-29 22:08:15,2026-05-29 22:08:17
+177,1535464,Qualifier 2,2,Gujarat Titans,8.3,9,Shubman Gill,TU Deshpande,1,0,1,0,,,2026-05-29 22:08:49,2026-05-29 22:08:50
+178,1535464,Qualifier 2,2,Gujarat Titans,8.4,9,B Sai Sudharsan,TU Deshpande,1,0,1,0,,,2026-05-29 22:09:30,2026-05-29 22:09:34
+180,1535464,Qualifier 2,2,Gujarat Titans,8.6,9,Shubman Gill,TU Deshpande,4,0,4,0,,,2026-05-29 22:10:53,2026-05-29 22:10:55
+179,1535464,Qualifier 2,2,Gujarat Titans,8.5,9,Shubman Gill,TU Deshpande,4,0,4,0,,,2026-05-29 22:10:11,2026-05-29 22:13:17
+182,1535464,Qualifier 2,2,Gujarat Titans,9.2,10,Shubman Gill,RA Jadeja,6,0,6,0,,,2026-05-29 22:13:24,2026-05-29 22:13:29
+183,1535464,Qualifier 2,2,Gujarat Titans,9.3,10,Shubman Gill,RA Jadeja,1,0,1,0,,,2026-05-29 22:14:09,2026-05-29 22:14:12
+185,1535464,Qualifier 2,2,Gujarat Titans,9.5,10,Shubman Gill,RA Jadeja,6,0,6,0,,,2026-05-29 22:15:37,2026-05-29 22:15:39
+186,1535464,Qualifier 2,2,Gujarat Titans,9.6,10,Shubman Gill,RA Jadeja,4,0,4,0,,,2026-05-29 22:16:12,2026-05-29 22:16:14
+184,1535464,Qualifier 2,2,Gujarat Titans,9.4,10,B Sai Sudharsan,RA Jadeja,1,0,1,0,,,2026-05-29 22:14:53,2026-05-29 22:16:43
+187,1535464,Qualifier 2,2,Gujarat Titans,10.1,11,B Sai Sudharsan,Yash Raj Punja,6,0,6,0,,,2026-05-29 22:17:36,2026-05-29 22:17:40
+188,1535464,Qualifier 2,2,Gujarat Titans,10.2,11,B Sai Sudharsan,Yash Raj Punja,1,0,1,0,,,2026-05-29 22:18:14,2026-05-29 22:18:15
+189,1535464,Qualifier 2,2,Gujarat Titans,10.3,11,Shubman Gill,Yash Raj Punja,0,0,0,0,,,2026-05-29 22:18:58,2026-05-29 22:19:02
+190,1535464,Qualifier 2,2,Gujarat Titans,10.4,11,Shubman Gill,Yash Raj Punja,4,0,4,0,,,2026-05-29 22:19:31,2026-05-29 22:19:33
+191,1535464,Qualifier 2,2,Gujarat Titans,10.5,11,Shubman Gill,Yash Raj Punja,4,0,4,0,,,2026-05-29 22:20:15,2026-05-29 22:20:16
+192,1535464,Qualifier 2,2,Gujarat Titans,10.6,11,Shubman Gill,Yash Raj Punja,2,0,2,0,,,2026-05-29 22:20:50,2026-05-29 22:20:53
+193,1535464,Qualifier 2,2,Gujarat Titans,11.1,12,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 22:22:38,2026-05-29 22:22:44
+194,1535464,Qualifier 2,2,Gujarat Titans,11.2,12,Shubman Gill,N Burger,1,0,1,0,,,2026-05-29 22:23:13,2026-05-29 22:23:15
+181,1535464,Qualifier 2,2,Gujarat Titans,9.1,10,B Sai Sudharsan,RA Jadeja,1,0,1,0,,,2026-05-29 22:12:39,2026-05-29 22:23:39
+195,1535464,Qualifier 2,2,Gujarat Titans,11.3,12,B Sai Sudharsan,N Burger,0,1,1,0,,,2026-05-29 22:23:46,2026-05-29 22:23:49
+196,1535464,Qualifier 2,2,Gujarat Titans,11.3,12,B Sai Sudharsan,N Burger,1,0,1,0,,,2026-05-29 22:24:23,2026-05-29 22:24:25
+197,1535464,Qualifier 2,2,Gujarat Titans,11.4,12,Shubman Gill,N Burger,0,0,0,0,,,2026-05-29 22:24:58,2026-05-29 22:24:59
+198,1535464,Qualifier 2,2,Gujarat Titans,11.5,12,Shubman Gill,N Burger,4,0,4,0,,,2026-05-29 22:25:29,2026-05-29 22:25:31
+199,1535464,Qualifier 2,2,Gujarat Titans,11.6,12,Shubman Gill,N Burger,4,0,4,0,,,2026-05-29 22:26:14,2026-05-29 22:26:16
+200,1535464,Qualifier 2,2,Gujarat Titans,12.1,13,B Sai Sudharsan,Brijesh Sharma,4,0,4,0,,,2026-05-29 22:27:40,2026-05-29 22:27:42
+201,1535464,Qualifier 2,2,Gujarat Titans,12.2,13,B Sai Sudharsan,Brijesh Sharma,1,0,1,0,,,2026-05-29 22:28:21,2026-05-29 22:28:27
+202,1535464,Qualifier 2,2,Gujarat Titans,12.3,13,Shubman Gill,Brijesh Sharma,4,0,4,0,,,2026-05-29 22:28:57,2026-05-29 22:29:02
+203,1535464,Qualifier 2,2,Gujarat Titans,12.4,13,Shubman Gill,Brijesh Sharma,0,1,1,0,,,2026-05-29 22:29:31,2026-05-29 22:29:34
+204,1535464,Qualifier 2,2,Gujarat Titans,12.4,13,Shubman Gill,Brijesh Sharma,1,0,1,0,,,2026-05-29 22:30:12,2026-05-29 22:30:16
+205,1535464,Qualifier 2,2,Gujarat Titans,12.5,13,B Sai Sudharsan,Brijesh Sharma,0,0,0,1,hit wicket,B Sai Sudharsan,2026-05-29 22:30:48,2026-05-29 22:30:49
+206,1535464,Qualifier 2,2,Gujarat Titans,12.6,13,JC Buttler,Brijesh Sharma,2,0,2,0,,,2026-05-29 22:31:24,2026-05-29 22:31:26
+207,1535464,Qualifier 2,2,Gujarat Titans,13.1,14,Shubman Gill,RA Jadeja,1,0,1,0,,,2026-05-29 22:33:09,2026-05-29 22:33:11
+208,1535464,Qualifier 2,2,Gujarat Titans,13.2,14,JC Buttler,RA Jadeja,1,0,1,0,,,2026-05-29 22:33:43,2026-05-29 22:33:46
+209,1535464,Qualifier 2,2,Gujarat Titans,13.3,14,Shubman Gill,RA Jadeja,4,0,4,0,,,2026-05-29 22:34:18,2026-05-29 22:34:20
+210,1535464,Qualifier 2,2,Gujarat Titans,13.4,14,Shubman Gill,RA Jadeja,1,0,1,0,,,2026-05-29 22:35:01,2026-05-29 22:35:04
+211,1535464,Qualifier 2,2,Gujarat Titans,13.5,14,JC Buttler,RA Jadeja,1,0,1,0,,,2026-05-29 22:35:43,2026-05-29 22:35:45
+212,1535464,Qualifier 2,2,Gujarat Titans,13.6,14,Shubman Gill,RA Jadeja,1,0,1,0,,,2026-05-29 22:36:22,2026-05-29 22:36:23
+213,1535464,Qualifier 2,2,Gujarat Titans,14.1,15,Shubman Gill,JC Archer,1,0,1,0,,,2026-05-29 22:38:01,2026-05-29 22:38:08
+214,1535464,Qualifier 2,2,Gujarat Titans,14.2,15,JC Buttler,JC Archer,1,0,1,0,,,2026-05-29 22:38:33,2026-05-29 22:38:35
+215,1535464,Qualifier 2,2,Gujarat Titans,14.3,15,Shubman Gill,JC Archer,0,0,0,0,,,2026-05-29 22:39:15,2026-05-29 22:39:18
+216,1535464,Qualifier 2,2,Gujarat Titans,14.4,15,Shubman Gill,JC Archer,1,0,1,0,,,2026-05-29 22:39:53,2026-05-29 22:39:56
+217,1535464,Qualifier 2,2,Gujarat Titans,14.5,15,JC Buttler,JC Archer,1,0,1,0,,,2026-05-29 22:40:29,2026-05-29 22:40:31
+218,1535464,Qualifier 2,2,Gujarat Titans,14.6,15,Shubman Gill,JC Archer,0,0,0,1,lbw,Shubman Gill,2026-05-29 22:41:13,2026-05-29 22:41:15
+219,1535464,Qualifier 2,2,Gujarat Titans,15.1,16,JC Buttler,TU Deshpande,1,0,1,0,,,2026-05-29 22:42:56,2026-05-29 22:42:58
+220,1535464,Qualifier 2,2,Gujarat Titans,15.2,16,Washington Sundar,TU Deshpande,0,0,0,0,,,2026-05-29 22:43:42,2026-05-29 22:43:44
+221,1535464,Qualifier 2,2,Gujarat Titans,15.3,16,Washington Sundar,TU Deshpande,1,0,1,0,,,2026-05-29 22:44:23,2026-05-29 22:44:25
+222,1535464,Qualifier 2,2,Gujarat Titans,15.4,16,JC Buttler,TU Deshpande,1,0,1,0,,,2026-05-29 22:44:56,2026-05-29 22:44:58
+223,1535464,Qualifier 2,2,Gujarat Titans,15.5,16,Washington Sundar,TU Deshpande,0,0,0,0,,,2026-05-29 22:45:41,2026-05-29 22:45:43
+224,1535464,Qualifier 2,2,Gujarat Titans,15.6,16,Washington Sundar,TU Deshpande,4,0,4,0,,,2026-05-29 22:46:13,2026-05-29 22:46:14
+225,1535464,Qualifier 2,2,Gujarat Titans,16.1,17,JC Buttler,JC Archer,1,0,1,0,,,2026-05-29 22:47:54,2026-05-29 22:47:56
+226,1535464,Qualifier 2,2,Gujarat Titans,16.2,17,Washington Sundar,JC Archer,0,0,0,0,,,2026-05-29 22:48:35,2026-05-29 22:48:37
+227,1535464,Qualifier 2,2,Gujarat Titans,16.3,17,Washington Sundar,JC Archer,4,0,4,0,,,2026-05-29 22:49:13,2026-05-29 22:49:15
+228,1535464,Qualifier 2,2,Gujarat Titans,16.4,17,Washington Sundar,JC Archer,6,0,6,0,,,2026-05-29 22:49:55,2026-05-29 22:49:58
+229,1535464,Qualifier 2,2,Gujarat Titans,16.5,17,Washington Sundar,JC Archer,1,0,1,0,,,2026-05-29 22:50:33,2026-05-29 22:50:35
+230,1535464,Qualifier 2,2,Gujarat Titans,16.6,17,JC Buttler,JC Archer,0,0,0,0,,,2026-05-29 22:51:12,2026-05-29 22:51:14
+231,1535464,Qualifier 2,2,Gujarat Titans,17.1,18,Washington Sundar,N Burger,0,0,0,1,caught,Washington Sundar,2026-05-29 22:52:47,2026-05-29 22:52:50
+232,1535464,Qualifier 2,2,Gujarat Titans,17.2,18,R Tewatia,N Burger,0,0,0,0,,,2026-05-29 22:53:22,2026-05-29 22:53:23
+233,1535464,Qualifier 2,2,Gujarat Titans,17.3,18,R Tewatia,N Burger,0,0,0,0,,,2026-05-29 22:54:05,2026-05-29 22:54:08
+234,1535464,Qualifier 2,2,Gujarat Titans,17.4,18,R Tewatia,N Burger,0,0,0,0,,,2026-05-29 22:54:41,2026-05-29 22:54:42
+235,1535464,Qualifier 2,2,Gujarat Titans,17.5,18,R Tewatia,N Burger,0,1,1,0,,,2026-05-29 22:55:19,2026-05-29 22:55:22
+236,1535464,Qualifier 2,2,Gujarat Titans,17.5,18,R Tewatia,N Burger,2,0,2,0,,,2026-05-29 22:56:03,2026-05-29 22:56:04
+237,1535464,Qualifier 2,2,Gujarat Titans,17.6,18,R Tewatia,N Burger,1,0,1,0,,,2026-05-29 22:56:45,2026-05-29 22:56:47
+238,1535464,Qualifier 2,2,Gujarat Titans,18.1,19,R Tewatia,Brijesh Sharma,4,0,4,0,,,2026-05-29 22:58:16,2026-05-29 22:58:18
+239,1535464,Qualifier 2,2,Gujarat Titans,18.2,19,R Tewatia,Brijesh Sharma,4,0,4,0,,,2026-05-29 22:58:53,2026-05-29 22:58:58
+240,1535464,Qualifier 2,2,Gujarat Titans,18.3,19,R Tewatia,Brijesh Sharma,0,0,0,0,,,2026-05-29 22:59:23,2026-05-29 22:59:28
+241,1535464,Qualifier 2,2,Gujarat Titans,18.4,19,R Tewatia,Brijesh Sharma,6,0,6,0,,,2026-05-29 22:59:56,2026-05-29 22:59:57

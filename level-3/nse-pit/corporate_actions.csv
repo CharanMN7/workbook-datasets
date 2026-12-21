@@ -1,0 +1,3 @@
+symbol,series,action,shares_before,shares_after,announced_on,ex_date,note
+SYNBANK,EQ,bonus,1,2,2024-06-14,2024-07-02,"Bonus 1:1: one new share for each share held"
+SYNTEA,EQ,split,1,5,2024-06-20,2024-07-10,"Split: face value from Rs 10 to Rs 2 a share"

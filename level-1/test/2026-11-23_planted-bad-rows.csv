@@ -1,0 +1,11 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+23/11/2026,Tomato,78,Adilabad,Local,"Adilabad (Rythu Bazar)",3200,3000,3000,Telangana,Local
+23/11/2026,Cabbage,154,Adilabad,Local,"Adilabad (Rythu Bazar) ",5200,5000,5000,Telangana,Cabbage
+23/11/2026,Cotton,15,Adilabad,FAQ,"Adilabad APMC",8550,9080,9080,Telangana,"Cotton (Unginned)"
+23/11/2026,Soyabean,13,Adilabad,Local,"Boath APMC",7000,7000,0,Telangana,Yellow
+23/11/2026,Maize,4,Jagtial,FAQ,"Jagtial APMC",3076,2686,"3,069",Telangana,Fine
+23/11/2026,Soyabean,13,Adilabad,FAQ,"Jainath APMC",7200,,7100,Telangana,Soyabeen
+31/11/2026,Cotton,15,Adilabad,FAQ,"Echoda APMC",9200,8900,9200,Telangana,Bramha
+2026-11-23,Maize,4,Adilabad,Local,"Boath APMC",2800,2800,2800,Telangana,Local
+23/11/2026,Paddy(Common),2,Jagtial,FAQ,"Jagtial APMC",2881,2401,2931,Telangana,HMT
+23/11/2026,Paddy(Common),2,Jagtial,Local,"Medipally APMC",3000,3000,3000,Telangana,Paddy

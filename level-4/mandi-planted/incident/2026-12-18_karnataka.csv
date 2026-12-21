@@ -1,0 +1,757 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+18/12/2026,Tomato,78,Kolar,Local,Kolar APMC,20,3,10,Karnataka,Tomato
+18/12/2026,Ragi(Finger Millet),30,Bengaluru,FAQ,Bengaluru APMC,48,45,47,Karnataka,Fine
+18/12/2026,Ragi(Finger Millet),30,Davangere,Local,HarappanaHalli APMC,33,33,33,Karnataka,Local
+18/12/2026,Ragi(Finger Millet),30,Haveri,Local,Haveri APMC,30,30,30,Karnataka,Medium
+18/12/2026,Soyabean,13,Gadag,FAQ,Gadag APMC,56,56,56,Karnataka,Soyabeen
+18/12/2026,Soyabean,13,Kalaburagi,Non-FAQ,Kalaburagi APMC,72,60,70,Karnataka,Soyabeen
+18/12/2026,Soyabean,13,Haveri,FAQ,Haveri APMC,74,74,74,Karnataka,Soyabeen
+18/12/2026,Black pepper,38,Uttara Kannada,Local,Sirsi APMC,736,700,721,Karnataka,Black Pepper
+18/12/2026,Gur(Jaggery),74,Mysuru,Local,Mysuru APMC,63,59,63,Karnataka,Other
+18/12/2026,Mustard,12,Gadag,Non-FAQ,Laxmeshwar APMC,81,31,59,Karnataka,Other
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Bellary,Non-FAQ,Ballari APMC,37,25,32,Karnataka,Hybrid
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Belagavi,FAQ,Ramdurga APMC,36,36,36,Karnataka,Local
+18/12/2026,Gur(Jaggery),74,Bengaluru,Medium,Bengaluru APMC,65,63,64,Karnataka,Mudde
+18/12/2026,Mousambi(Sweet Lime),77,Bengaluru,Large,Binny Mill (FF&V) Bengaluru APMC,40,30,36,Karnataka,Mousambi
+18/12/2026,Arecanut(Betelnut/Supari),140,Haveri,Medium,Byadagi APMC,280,280,280,Karnataka,Bette
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Sirsi APMC,426,342,380,Karnataka,Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,APMC THIRTHAHALLI,298,225,230,Karnataka,Churu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,291,116,214,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Small,Siddapur APMC,282,230,259,Karnataka,Kempugotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Belthangdi APMC,345,250,275,Karnataka,New Variety
+18/12/2026,Arecanut(Betelnut/Supari),140,Chamarajanagar,Local,Chamarajanagar APMC,247,244,245,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Bhadravathi APMC,246,243,245,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,APMC THIRTHAHALLI,406,350,350,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Small,Hosanagara APMC,452,350,435,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Udupi,Local,Kundapura APMC,345,250,300,Karnataka,Hosa Chali
+18/12/2026,Drumstick,168,Kalaburagi,Local,Kalaburagi APMC,90,70,80,Karnataka,Drumstick
+18/12/2026,Drumstick,168,Kolar,Local,Bangarpet APMC,55,40,53,Karnataka,Drumstick
+18/12/2026,Drumstick,168,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,90,75,80,Karnataka,Drumstick
+18/12/2026,Green Gram(Moong)(Whole),9,Bengaluru,FAQ,Bengaluru APMC,125,90,108,Karnataka,Green (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Bellary,Non-FAQ,Ballari APMC,85,42,73,Karnataka,Ordinary (Split)
+18/12/2026,Rice,3,Bengaluru,Medium,Bengaluru APMC,45,43,44,Karnataka,Dappa
+18/12/2026,Rice,3,Shivamogga,Local,Bhadravathi APMC,30,25,28,Karnataka,Medium
+18/12/2026,Pomegranate,190,Kalaburagi,Local,Kalaburagi APMC,80,70,75,Karnataka,Pomogranate
+18/12/2026,Thogrikai,170,Davangere,Local,Davangere APMC,43,10,32,Karnataka,Thogarikai
+18/12/2026,Beans,94,Shivamogga,Local,Shimoga APMC,40,20,30,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Belagavi,Large,Belgaum APMC,40,30,35,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Davangere,Local,Davangere APMC,36,9,25,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Chikkaballapur,Local,Gauribidanur APMC,35,28,33,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Kolar,Local,Kolar APMC,30,20,26,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Chikkamagaluru,Local,Chikkamagaluru APMC,30,25,28,Karnataka,Beans (Whole)
+18/12/2026,Ridgeguard(Tori),160,Chikkaballapur,Local,Gauribidanur APMC,25,15,20,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,30,26,28,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Kolar,Local,Kolar APMC,35,20,30,Karnataka,Ridgeguard(Tori)
+18/12/2026,Coconut,138,Shivamogga,Local,Bhadravathi APMC,240,240,240,Karnataka,Medium
+18/12/2026,Coconut,138,Dakshina Kannada,Local,Sulya APMC,270,150,210,Karnataka,Small
+18/12/2026,Coconut,138,Hassan,Medium,Arakalgud APMC,250,250,250,Karnataka,Small
+18/12/2026,Red gram/Arhar/Tur(whole),49,Gadag,FAQ,Gadag APMC,86,74,83,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Vijayapura,Local,Vijayapura APMC,100,35,96,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Bidar,Non-FAQ,Bidar APMC,104,66,99,Karnataka,Arhar (Whole)
+18/12/2026,Sunflower/Sunflower Seed,14,Bagalkot,Local,Bagalkot APMC,71,68,69,Karnataka,Sunflower
+18/12/2026,Maize,4,Chitradurga,Local,Holalkere APMC,31,28,30,Karnataka,Yellow
+18/12/2026,Wheat,1,Bidar,FAQ,Basava Kalayana APMC,54,35,35,Karnataka,Mill Quality
+18/12/2026,Chapparad Avare,169,Chikkaballapur,Local,Gauribidanur APMC,30,20,25,Karnataka,Chapparada Avarekai
+18/12/2026,Onion,23,Hassan,Medium,Arakalgud APMC,33,33,33,Karnataka,Onion
+18/12/2026,Onion,23,Vijayanagara,Local,Hospet APMC,35,10,32,Karnataka,Local
+18/12/2026,Peas Wet,174,Bengaluru South,Local,Ramanagara APMC,50,40,44,Karnataka,Peas Wet
+18/12/2026,Sweet Pumpkin,173,Davangere,Local,Davangere APMC,10,4,6,Karnataka,Sweet Pumpkin
+18/12/2026,Sweet Pumpkin,173,Mandya,Local,K.R. Pet APMC,15,15,15,Karnataka,Sweet Pumpkin
+18/12/2026,Groundnut,10,Gadag,FAQ,Gadag APMC,69,47,56,Karnataka,Gejje
+18/12/2026,Groundnut,10,Koppal,Non-FAQ,Koppal APMC,96,75,85,Karnataka,Gejje
+18/12/2026,Groundnut,10,Gadag,Non-FAQ,Laxmeshwar APMC,94,24,60,Karnataka,Gejje
+18/12/2026,Bottle gourd,82,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,24,20,23,Karnataka,Bottle Gourd
+18/12/2026,Guava,185,Kalaburagi,Local,Kalaburagi APMC,40,30,35,Karnataka,Guava
+18/12/2026,Potato,24,Kolar,Local,Bangarpet APMC,27,20,23,Karnataka,Local
+18/12/2026,Turmeric,39,Chamarajanagar,Small,Hanuru APMC,180,180,180,Karnataka,Local
+18/12/2026,Potato,24,Bengaluru,Medium,Bengaluru APMC,40,8,23,Karnataka,Potato
+18/12/2026,Potato,24,Udupi,Local,Udupi APMC,15,10,12,Karnataka,Potato
+18/12/2026,Maize,4,Haveri,FAQ,Ranebennur APMC,32,31,31,Karnataka,Local
+18/12/2026,Maize,4,Haveri,FAQ,Haveri APMC,32,30,31,Karnataka,Local
+18/12/2026,Apple,17,Bengaluru,Large,Binny Mill (FF&V) Bengaluru APMC,180,100,140,Karnataka,Apple
+18/12/2026,Cotton,15,Vijayapura,FAQ,Talikot APMC,99,89,98,Karnataka,Cotton (Ginned)
+18/12/2026,Lime,180,Davangere,Local,Davangere APMC,58,10,32,Karnataka,Lime
+18/12/2026,Knool Khol,177,Chikkaballapur,Local,Gauribidanur APMC,30,25,28,Karnataka,Knool Khol
+18/12/2026,Knool Khol,177,Shivamogga,Local,Shimoga APMC,16,10,13,Karnataka,Knool Khol
+18/12/2026,Knool Khol,177,Bengaluru Rural,Medium,Doddaballapur APMC,28,20,25,Karnataka,Knool Khol
+18/12/2026,Knool Khol,177,Kolar,Local,Kolar APMC,15,10,13,Karnataka,Knool Khol
+18/12/2026,Paddy(Common),2,Davangere,Local,Davangere APMC,42,36,39,Karnataka,Paddy Medium
+18/12/2026,Paddy(Common),2,Bellary,Local,SIRGUPPA APMC,35,30,31,Karnataka,Sona Masuri New
+18/12/2026,Paddy(Common),2,Davangere,Non-FAQ,Harihara APMC,39,34,37,Karnataka,Paddy RNR new
+18/12/2026,Paddy(Common),2,Bellary,Local,SIRGUPPA APMC,55,41,49,Karnataka,Paddy RNR Old
+18/12/2026,Jowar(Sorghum),5,Gadag,FAQ,Gadag APMC,74,27,45,Karnataka,Jowar ( White)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Bengaluru,FAQ,Bengaluru APMC,100,90,95,Karnataka,Average (Whole)
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Gadag,FAQ,Gadag APMC,92,92,92,Karnataka,Black Gram (Whole)
+18/12/2026,Brinjal,35,Chikkaballapur,Local,Chintamani APMC,20,10,15,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Bengaluru South,Local,Ramanagara APMC,20,10,16,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Belagavi,Large,Belgaum APMC,40,30,35,Karnataka,Other
+18/12/2026,Brinjal,35,Chamarajanagar,Local,Chamarajanagar APMC,12,10,11,Karnataka,Other
+18/12/2026,Pineapple,21,Kalaburagi,Local,Kalaburagi APMC,40,20,30,Karnataka,Pine Apple
+18/12/2026,Pineapple,21,Mysuru,Medium,Mysuru APMC,24,24,24,Karnataka,Pine Apple
+18/12/2026,Sunflower/Sunflower Seed,14,Chitradurga,Local,Challakere APMC,70,70,70,Karnataka,Sunflower
+18/12/2026,Rice,3,Mysuru,Small,T. Narasipura APMC,25,25,25,Karnataka,Other
+18/12/2026,Maize,4,Uttara Kannada,Local,Haliyala APMC,30,30,30,Karnataka,Hybrid/Local
+18/12/2026,Wheat,1,Kalaburagi,Local,Kalaburagi APMC,33,26,30,Karnataka,Sharbati
+18/12/2026,Paddy(Common),2,Hassan,FAQ,Belur APMC,50,25,28,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Bellary,Local,Kampli APMC,35,29,32,Karnataka,Paddy
+18/12/2026,Groundnut,10,Bellary,Non-FAQ,Ballari APMC,103,31,81,Karnataka,Hybrid
+18/12/2026,Cotton,15,Vijayapura,Non-FAQ,Indi APMC,98,90,94,Karnataka,Bunny
+18/12/2026,Sunflower/Sunflower Seed,14,Gadag,FAQ,Gadag APMC,74,67,71,Karnataka,Sunflower
+18/12/2026,Paddy(Common),2,Yadgir,Local,Shahapur APMC,34,34,34,Karnataka,Sona
+18/12/2026,Wheat,1,Gadag,FAQ,Gadag APMC,41,41,41,Karnataka,White
+18/12/2026,Wheat,1,Vijayapura,FAQ,Talikot APMC,30,30,30,Karnataka,Local
+18/12/2026,Maize,4,Belagavi,Local,Gokak APMC,30,30,30,Karnataka,Local
+18/12/2026,Maize,4,Chikkaballapur,Local,Chintamani APMC,34,32,33,Karnataka,Local
+18/12/2026,Maize,4,Shivamogga,Local,Bhadravathi APMC,32,24,31,Karnataka,Local
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Maski APMC,32,32,32,Karnataka,Paddy
+18/12/2026,Alasande Gram,281,Gadag,Small,Laxmeshwar APMC,119,15,97,Karnataka,Alasande Gram
+18/12/2026,Garlic,25,Bengaluru,Medium,Bengaluru APMC,230,80,135,Karnataka,Garlic
+18/12/2026,Garlic,25,Shivamogga,Local,Shimoga APMC,260,100,180,Karnataka,Garlic
+18/12/2026,Garlic,25,Hassan,Local,Hassan APMC,115,115,115,Karnataka,Garlic
+18/12/2026,Red gram split/Arhar dal/Tur dal,260,Mysuru,Local,Mysuru APMC,127,105,108,Karnataka,Arhar Dal(Tur)
+18/12/2026,Bunch Beans,224,Davangere,Local,Davangere APMC,30,8,17,Karnataka,Bunch Beans
+18/12/2026,Bunch Beans,224,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,50,40,45,Karnataka,Bunch Beans
+18/12/2026,Calf,215,Hassan,Local,Channarayapatna APMC,150,60,100,Karnataka,Other
+18/12/2026,Bitter gourd,81,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,30,28,29,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Chikkaballapur,Local,Gauribidanur APMC,25,16,21,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Kalaburagi,Local,Kalaburagi APMC,35,30,33,Karnataka,Bitter Gourd
+18/12/2026,Ladies Finger,155,Chikkaballapur,Local,Chintamani APMC,25,15,20,Karnataka,Ladies Finger
+18/12/2026,Green Avare(W),165,Bengaluru South,Local,Ramanagara APMC,55,33,40,Karnataka,Green Avare (W)
+18/12/2026,Capsicum,164,Belagavi,Large,Belgaum APMC,45,35,40,Karnataka,Capsicum
+18/12/2026,Beetroot,157,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,28,26,27,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Chamarajanagar,Local,Chamarajanagar APMC,20,14,17,Karnataka,Beetroot
+18/12/2026,Capsicum,164,Kolar,Local,Bangarpet APMC,20,15,18,Karnataka,Capsicum
+18/12/2026,Capsicum,164,Kalaburagi,Local,Kalaburagi APMC,40,30,35,Karnataka,Capsicum
+18/12/2026,Capsicum,164,Kolar,Local,Kolar APMC,35,20,30,Karnataka,Capsicum
+18/12/2026,Thondekai,162,Kalaburagi,Local,Kalaburagi APMC,35,30,33,Karnataka,Thondekai
+18/12/2026,Cabbage,154,Bengaluru South,Local,Ramanagara APMC,15,10,12,Karnataka,Cabbage
+18/12/2026,Dry Chillies,132,Haveri,Medium,Byadagi APMC,675,58,600,Karnataka,Dabbi
+18/12/2026,Dry Chillies,132,Haveri,Small,Shiggoan APMC,400,120,120,Karnataka,Other
+18/12/2026,Kulthi(Horse Gram),114,Gadag,Small,Laxmeshwar APMC,55,44,52,Karnataka,Horse gram (Whole)
+18/12/2026,Kulthi(Horse Gram),114,Gadag,Medium,Gadag APMC,51,51,51,Karnataka,Horse gram (Whole)
+18/12/2026,Chilly Capsicum,88,Bengaluru South,Local,Ramanagara APMC,65,50,60,Karnataka,Chilly Capsicum
+18/12/2026,Raddish,161,Davangere,Local,Davangere APMC,30,10,20,Karnataka,Raddish
+18/12/2026,Cucumbar(Kheera),159,Kolar,Local,Kolar APMC,15,10,13,Karnataka,Cucumbar
+18/12/2026,Carrot,153,Shivamogga,Local,Shimoga APMC,30,20,25,Karnataka,Carrot
+18/12/2026,Carrot,153,Hassan,Medium,Arakalgud APMC,25,25,25,Karnataka,Carrot
+18/12/2026,Cabbage,154,Davangere,Local,Davangere APMC,23,8,15,Karnataka,Cabbage
+18/12/2026,Cabbage,154,Hassan,Local,Hassan APMC,20,20,20,Karnataka,Cabbage
+18/12/2026,Green Chilli,87,Shivamogga,Local,Shimoga APMC,40,30,35,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Belagavi,Large,Belgaum APMC,45,35,40,Karnataka,Green Chilly
+18/12/2026,Ginger(Green),103,Kodagu,Grade Range-1,APMC Somavarpet Head Quarter Kushalnagar,17,15,17,Karnataka,Green Ginger
+18/12/2026,Maize,4,Gadag,FAQ,Gadag APMC,30,27,29,Karnataka,Local
+18/12/2026,Maize,4,Koppal,Non-FAQ,Kanakagiri APMC,31,31,31,Karnataka,Local
+18/12/2026,Maize,4,Davangere,Grade Range-1,Channagiri APMC,30,26,28,Karnataka,Local
+18/12/2026,Maize,4,Davangere,Local,Davangere APMC,32,31,31,Karnataka,Local
+18/12/2026,Maize,4,Mysuru,Local,Mysuru APMC,33,33,33,Karnataka,Local
+18/12/2026,Maize,4,Shivamogga,FAQ,Shikaripura APMC,32,29,30,Karnataka,Local
+18/12/2026,Maize,4,Dharwad,Local,Kalaghatagi APMC,33,27,30,Karnataka,Local
+18/12/2026,Maize,4,Shivamogga,Local,Shimoga APMC,22,22,22,Karnataka,Local
+18/12/2026,Maize,4,Gadag,Non-FAQ,Mundaragi APMC,31,28,31,Karnataka,Yellow
+18/12/2026,Maize,4,Chitradurga,Local,Challakere APMC,32,29,31,Karnataka,Yellow
+18/12/2026,Maize,4,Kolar,Local,Malur APMC,36,30,34,Karnataka,Yellow
+18/12/2026,Jowar(Sorghum),5,Bengaluru,FAQ,Bengaluru APMC,45,38,42,Karnataka,Jowar ( White)
+18/12/2026,Rice,3,Hassan,Local,Hassan APMC,65,65,65,Karnataka,Other
+18/12/2026,Jowar(Sorghum),5,Vijayapura,Local,Vijayapura APMC,59,59,59,Karnataka,Jowar Hybrid
+18/12/2026,Jowar(Sorghum),5,Vijayanagara,Local,Kottur APMC,38,29,38,Karnataka,Jowar Hybrid
+18/12/2026,Maize,4,Vijayapura,Local,Vijayapura APMC,31,28,30,Karnataka,Hybrid/Local
+18/12/2026,Maize,4,Davangere,FAQ,HarappanaHalli APMC,31,29,30,Karnataka,Hybrid/Local
+18/12/2026,Rice,3,Mysuru,Local,Mysuru APMC,148,148,148,Karnataka,Basmati
+18/12/2026,Rice,3,Mysuru,Small,Santhesargur APMC,30,30,30,Karnataka,Broken Rice
+18/12/2026,Rice,3,Bidar,Small,Bidar APMC,73,46,69,Karnataka,CR 1009 (Coarse) Boiled
+18/12/2026,Rice,3,Mysuru,Small,Santhesargur APMC,36,34,34,Karnataka,IR 20
+18/12/2026,Rice,3,Mandya,Local,Mandya APMC,22,22,22,Karnataka,Jaya
+18/12/2026,Rice,3,Hassan,Medium,Arakalgud APMC,32,32,32,Karnataka,Medium
+18/12/2026,Groundnut,10,Gadag,Non-FAQ,Mundaragi APMC,89,50,78,Karnataka,Gejje
+18/12/2026,Lime,180,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,90,70,80,Karnataka,Lime
+18/12/2026,Knool Khol,177,Bengaluru South,Local,Ramanagara APMC,30,24,28,Karnataka,Knool Khol
+18/12/2026,Bitter gourd,81,Bengaluru South,Local,Ramanagara APMC,40,32,36,Karnataka,Bitter Gourd
+18/12/2026,Bottle gourd,82,Chikkaballapur,Local,Gauribidanur APMC,25,16,21,Karnataka,Bottle Gourd
+18/12/2026,Bottle gourd,82,Kalaburagi,Local,Kalaburagi APMC,30,20,25,Karnataka,Bottle Gourd
+18/12/2026,Bottle gourd,82,Davangere,Local,Davangere APMC,27,10,21,Karnataka,Bottle Gourd
+18/12/2026,Borehannu,189,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,18,10,14,Karnataka,Borehannu
+18/12/2026,Brinjal,35,Hassan,Local,Hassan APMC,30,30,30,Karnataka,Other
+18/12/2026,Potato,24,Dharwad,Local,APMC Hubballi,18,13,15,Karnataka,Potato
+18/12/2026,Potato,24,Kalaburagi,Local,Kalaburagi APMC,14,12,13,Karnataka,Potato
+18/12/2026,Brinjal,35,Davangere,Local,Davangere APMC,15,8,9,Karnataka,Round/Long
+18/12/2026,Potato,24,Bengaluru Rural,Medium,Doddaballapur APMC,26,20,23,Karnataka,Local
+18/12/2026,Brinjal,35,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,28,25,26,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Kolar,Local,Bangarpet APMC,16,10,12,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Kalaburagi,Local,Kalaburagi APMC,35,30,33,Karnataka,Brinjal
+18/12/2026,Potato,24,Haveri,Medium,Ranebennur APMC,17,6,12,Karnataka,Other
+18/12/2026,Cow,212,Hassan,Local,Channarayapatna APMC,650,350,400,Karnataka,Cow
+18/12/2026,He Buffalo,216,Hassan,Local,Channarayapatna APMC,400,250,300,Karnataka,He Baffelo
+18/12/2026,Paddy(Common),2,Koppal,Local,Gangavathi APMC,43,43,43,Karnataka,Sona Masuri (OLD)
+18/12/2026,"Sesamum(Sesame,Gingelly,Til)",11,Kalaburagi,Non-FAQ,Kalaburagi APMC,153,120,140,Karnataka,White
+18/12/2026,Soyabean,13,Dharwad,Local,Kalaghatagi APMC,70,70,70,Karnataka,Soyabeen
+18/12/2026,Orange,18,Davangere,Local,Davangere APMC,40,30,35,Karnataka,Nagpuri
+18/12/2026,Orange,18,Kalaburagi,Local,Kalaburagi APMC,70,60,65,Karnataka,Nagpuri
+18/12/2026,Gur(Jaggery),74,Mandya,Local,Mandya APMC,51,47,49,Karnataka,Achhu
+18/12/2026,Gur(Jaggery),74,Belagavi,Large,Belgaum APMC,60,55,58,Karnataka,Mudde
+18/12/2026,Gur(Jaggery),74,Vijayanagara,Local,Hospet APMC,43,41,43,Karnataka,Yellow
+18/12/2026,Green Peas,50,Bengaluru,Medium,Bengaluru APMC,70,50,60,Karnataka,Green Peas
+18/12/2026,Ragi(Finger Millet),30,Vijayanagara,Local,Kottur APMC,35,33,35,Karnataka,Feeds (Poultry Quality)
+18/12/2026,Ragi(Finger Millet),30,Davangere,Local,Davangere APMC,36,32,34,Karnataka,Local
+18/12/2026,Tender Coconut,200,Mandya,Local,Pandavapura APMC,240,220,230,Karnataka,Tender Coconut
+18/12/2026,Pomegranate,190,Davangere,Local,Davangere APMC,70,50,60,Karnataka,Pomogranate
+18/12/2026,Pomegranate,190,Mysuru,Medium,Mysuru APMC,168,137,165,Karnataka,Pomogranate
+18/12/2026,Drumstick,168,Chikkaballapur,Local,Chintamani APMC,50,30,40,Karnataka,Drumstick
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,251,141,231,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Davangere,Local,Davangere APMC,229,229,229,Karnataka,Gorabalu
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,APMC THIRTHAHALLI,321,270,321,Karnataka,Gorabalu
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Bantwala APMC,345,300,342,Karnataka,New Variety
+18/12/2026,Arecanut(Betelnut/Supari),140,Mysuru,Medium,Hunsur APMC,250,250,250,Karnataka,Raw
+18/12/2026,Arecanut(Betelnut/Supari),140,Mysuru,Local,Mysuru APMC,100,100,100,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Mandya,Local,K.R. Pet APMC,105,105,105,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Bhadravathi APMC,110,61,61,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,310,270,298,Karnataka,Hosa Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Honnavar APMC,370,350,360,Karnataka,Hosa Chali
+18/12/2026,Sweet Potato,152,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,34,30,30,Karnataka,Sweet Potato
+18/12/2026,Thogrikai,170,Bengaluru South,Local,Ramanagara APMC,35,30,32,Karnataka,Thogarikai
+18/12/2026,Copra,129,Dakshina Kannada,Local,Bantwala APMC,125,100,104,Karnataka,Other
+18/12/2026,Copra,129,Mandya,Local,Maddur APMC,170,170,170,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Honnavar APMC,420,400,410,Karnataka,Hale Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,55,54,54,Karnataka,Hannadike
+18/12/2026,Tomato,78,Davangere,Local,Davangere APMC,27,9,14,Karnataka,Tomato
+18/12/2026,Tomato,78,Chikkaballapur,Local,Chintamani APMC,16,3,10,Karnataka,Tomato
+18/12/2026,Tomato,78,Kolar,Local,Mulbagal APMC,17,3,9,Karnataka,Tomato
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Bengaluru,FAQ,Bengaluru APMC,125,115,120,Karnataka,Black Gram (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Gadag,Non-FAQ,Laxmeshwar APMC,89,21,63,Karnataka,Green (Whole)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Bengaluru Rural,FAQ,Doddaballapur APMC,129,90,114,Karnataka,Average (Whole)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Vijayapura,Local,Vijayapura APMC,65,65,65,Karnataka,Average (Whole)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Mysuru,Local,Mysuru APMC,103,103,103,Karnataka,Average (Whole)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Bidar,Non-FAQ,Bidar APMC,71,65,70,Karnataka,Jawari/Local
+18/12/2026,Black pepper,38,Hassan,Local,Sakaleshpura APMC,600,350,600,Karnataka,Black Pepper
+18/12/2026,Black pepper,38,Chikkamagaluru,Local,Mudigere APMC,356,352,356,Karnataka,Black Pepper
+18/12/2026,Ridgeguard(Tori),160,Kolar,Local,Bangarpet APMC,28,23,26,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Shivamogga,Local,Shimoga APMC,50,40,45,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Chikkamagaluru,Local,Chikkamagaluru APMC,32,32,32,Karnataka,Ridgeguard(Tori)
+18/12/2026,Beans,94,Vijayanagara,Local,Hospet APMC,26,26,26,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Chikkaballapur,Local,Chintamani APMC,40,25,30,Karnataka,Beans (Whole)
+18/12/2026,Groundnut,10,Bengaluru,FAQ,Bengaluru APMC,65,50,58,Karnataka,Big (With Shell)
+18/12/2026,Cotton,15,Raichur,FAQ,Sindhanur APMC,97,86,97,Karnataka,N-44
+18/12/2026,Paddy(Common),2,Mandya,Local,Mandya APMC,21,20,21,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Shivamogga,FAQ,Shikaripura APMC,38,35,36,Karnataka,Paddy
+18/12/2026,Banana,19,Udupi,Local,Udupi APMC,58,15,22,Karnataka,Medium
+18/12/2026,Banana,19,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,28,7,18,Karnataka,Nauti Bale
+18/12/2026,Red gram/Arhar/Tur(whole),49,Kalaburagi,Local,Kalaburagi APMC,107,81,98,Karnataka,Arhar (Whole)
+18/12/2026,Black Gram Dal(Urd Dal),264,Bengaluru,Medium,Bengaluru APMC,165,125,145,Karnataka,Black Gram Dal
+18/12/2026,Ground Nut Seed,268,Mysuru,Local,Mysuru APMC,112,112,112,Karnataka,Ground Nut Seed
+18/12/2026,Dry Grapes,278,Vijayapura,Local,Vijayapura APMC,333,310,321,Karnataka,Dry Grapes
+18/12/2026,Avare Dal,269,Bengaluru,Medium,Bengaluru APMC,100,90,95,Karnataka,Avare (Whole)
+18/12/2026,Safflower,59,Gadag,FAQ,Gadag APMC,61,61,61,Karnataka,Safflower
+18/12/2026,Safflower,59,Gadag,Non-FAQ,Laxmeshwar APMC,63,49,62,Karnataka,Safflower
+18/12/2026,Safflower,59,Kalaburagi,Local,Kalaburagi APMC,69,55,65,Karnataka,Safflower
+18/12/2026,Onion,23,Bengaluru Rural,Medium,Doddaballapur APMC,50,35,44,Karnataka,Onion
+18/12/2026,Onion,23,Gadag,Medium,Gadag APMC,30,5,15,Karnataka,Onion
+18/12/2026,Sweet Pumpkin,173,Shivamogga,Local,Shimoga APMC,16,10,13,Karnataka,Sweet Pumpkin
+18/12/2026,Cabbage,154,Chikkamagaluru,Local,Chikkamagaluru APMC,11,11,11,Karnataka,Cabbage
+18/12/2026,Thondekai,162,Shivamogga,Local,Shimoga APMC,50,40,45,Karnataka,Thondekai
+18/12/2026,Chapparad Avare,169,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,35,30,34,Karnataka,Chapparada Avarekai
+18/12/2026,Onion,23,Chikkamagaluru,Local,Chikkamagaluru APMC,38,38,38,Karnataka,Other
+18/12/2026,Cabbage,154,Davangere,Medium,Honnali APMC,6,5,6,Karnataka,Cabbage
+18/12/2026,Carrot,153,Chikkamagaluru,Medium,Kadur APMC,42,42,42,Karnataka,Pusakesar
+18/12/2026,Green Chilli,87,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,30,36,Karnataka,Green Chilly
+18/12/2026,Ginger(Green),103,Mysuru,Medium,Hunsur APMC,23,20,20,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Bengaluru,Medium,Bengaluru APMC,41,33,35,Karnataka,Green Ginger
+18/12/2026,Cowpea(Lobia/Karamani),92,Hassan,Medium,Arasikere APMC,79,79,79,Karnataka,Cowpea (Whole)
+18/12/2026,Ladies Finger,155,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,31,27,28,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Kolar,Local,Mulbagal APMC,14,10,12,Karnataka,Ladies Finger
+18/12/2026,Green Avare(W),165,Davangere,Local,Davangere APMC,44,10,33,Karnataka,Green Avare (W)
+18/12/2026,Green Avare(W),165,Kolar,Local,Kolar APMC,40,15,30,Karnataka,Green Avare (W)
+18/12/2026,Capsicum,164,Bengaluru South,Local,Ramanagara APMC,50,40,45,Karnataka,Capsicum
+18/12/2026,Capsicum,164,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,31,28,30,Karnataka,Capsicum
+18/12/2026,Beetroot,157,Belagavi,Large,Belgaum APMC,40,30,35,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Shivamogga,Local,Shimoga APMC,16,10,13,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Kolar,Local,Kolar APMC,15,10,12,Karnataka,Beetroot
+18/12/2026,Cucumbar(Kheera),159,Davangere,Local,Davangere APMC,40,10,28,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Mysuru,Small,Yarahalli APMC,14,14,14,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Hassan,Medium,Belur APMC,15,15,15,Karnataka,Cucumbar
+18/12/2026,Carrot,153,Chamarajanagar,Local,Chamarajanagar APMC,20,15,17,Karnataka,Carrot
+18/12/2026,Carrot,153,Kalaburagi,Local,Kalaburagi APMC,30,25,28,Karnataka,Carrot
+18/12/2026,Kulthi(Horse Gram),114,Mysuru,Local,Mysuru APMC,54,50,50,Karnataka,Horse gram (Whole)
+18/12/2026,Raddish,161,Chamarajanagar,Local,Chamarajanagar APMC,16,10,13,Karnataka,Raddish
+18/12/2026,Raddish,161,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,18,15,17,Karnataka,Raddish
+18/12/2026,Raddish,161,Kolar,Local,Kolar APMC,6,4,5,Karnataka,Raddish
+18/12/2026,Raddish,161,Chikkamagaluru,Medium,Kadur APMC,21,21,21,Karnataka,Raddish
+18/12/2026,Green Chilli,87,Chamarajanagar,Local,Gundlupet APMC,49,47,48,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Chamarajanagar,Local,Chamarajanagar APMC,48,35,41,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Chikkaballapur,Local,Chintamani APMC,35,20,30,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Kolar,Local,Kolar APMC,40,30,36,Karnataka,Green Chilly
+18/12/2026,Banana - Green,90,Vijayanagara,Local,Hospet APMC,29,20,29,Karnataka,Banana - Green
+18/12/2026,Rice,3,Haveri,Large,Haveri APMC,26,26,26,Karnataka,Coarse
+18/12/2026,Ginger(Green),103,Hassan,Medium,Belur APMC,31,25,25,Karnataka,Green Ginger
+18/12/2026,Tender Coconut,200,Hassan,Medium,Holenarsipura APMC,100,100,100,Karnataka,Tender Coconut
+18/12/2026,Thogrikai,170,Kolar,Local,Kolar APMC,40,30,36,Karnataka,Thogarikai
+18/12/2026,Pomegranate,190,Bengaluru,Large,Binny Mill (FF&V) Bengaluru APMC,160,100,120,Karnataka,Pomogranate
+18/12/2026,Maize,4,Vijayanagara,Local,Kottur APMC,32,29,31,Karnataka,Hybrid/Local
+18/12/2026,Paddy(Common),2,Chikkaballapur,Local,Chintamani APMC,36,34,35,Karnataka,Sona
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Sindhanur APMC,28,26,26,Karnataka,Sona Masuri New
+18/12/2026,Paddy(Common),2,Koppal,Local,Gangavathi APMC,40,35,38,Karnataka,Paddy RNR new
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Sindhanur APMC,55,29,39,Karnataka,Paddy RNR Old
+18/12/2026,Paddy(Common),2,Mysuru,Non-FAQ,Santhesargur APMC,25,25,25,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Davangere,Grade Range-1,Channagiri APMC,44,43,44,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Shivamogga,Local,Sorabha APMC,36,25,30,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Shivamogga,FAQ,Shimoga APMC,41,33,38,Karnataka,Paddy fine
+18/12/2026,Paddy(Common),2,Uttara Kannada,Local,Haliyala APMC,28,28,28,Karnataka,Paddy Medium
+18/12/2026,Green Gram(Moong)(Whole),9,Gadag,FAQ,Gadag APMC,92,32,86,Karnataka,Green (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Dharwad,Local,APMC Hubballi,89,29,75,Karnataka,Green (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Bidar,Non-FAQ,Bidar APMC,102,63,83,Karnataka,Local
+18/12/2026,Tomato,78,Hassan,Medium,Belur APMC,15,15,15,Karnataka,Hybrid
+18/12/2026,Maize,4,Kodagu,Grade Range-1,APMC Somavarpet Head Quarter Kushalnagar,33,33,33,Karnataka,Local
+18/12/2026,Maize,4,Davangere,FAQ,Honnali APMC,32,27,30,Karnataka,Local
+18/12/2026,Maize,4,Belagavi,FAQ,Ramdurga APMC,29,29,29,Karnataka,Local
+18/12/2026,Maize,4,Bagalkot,FAQ,Hungund APMC,28,28,28,Karnataka,Local
+18/12/2026,Pineapple,21,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,30,20,25,Karnataka,Pine Apple
+18/12/2026,Orange,18,Mysuru,Medium,Mysuru APMC,71,63,70,Karnataka,Nagpuri
+18/12/2026,"Sesamum(Sesame,Gingelly,Til)",11,Gadag,Non-FAQ,Laxmeshwar APMC,143,130,137,Karnataka,Black
+18/12/2026,Soyabean,13,Bellary,Non-FAQ,Ballari APMC,76,75,75,Karnataka,Yellow
+18/12/2026,Tomato,78,Vijayanagara,Local,Hospet APMC,12,10,12,Karnataka,Tomato
+18/12/2026,Tomato,78,Chikkamagaluru,Medium,Kadur APMC,25,25,25,Karnataka,Tomato
+18/12/2026,Tomato,78,Chikkamagaluru,Local,Chikkamagaluru APMC,22,4,13,Karnataka,Tomato
+18/12/2026,Beans,94,Kolar,Local,Mulbagal APMC,30,15,20,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Bengaluru South,Local,Ramanagara APMC,50,30,40,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Chikkamagaluru,Medium,Kadur APMC,33,33,33,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Hassan,Medium,Belur APMC,25,20,25,Karnataka,Beans (Whole)
+18/12/2026,Coconut,138,Mandya,Local,K.R. Pet APMC,310,210,220,Karnataka,Small
+18/12/2026,Coconut,138,Chamarajanagar,Local,Gundlupet APMC,280,280,280,Karnataka,Small
+18/12/2026,Coconut,138,Mysuru,Small,T. Narasipura APMC,155,155,155,Karnataka,Small
+18/12/2026,Coconut,138,Chikkamagaluru,Local,Koppa APMC,450,400,440,Karnataka,Small
+18/12/2026,Coconut,138,Mandya,Local,Maddur APMC,240,240,240,Karnataka,Small
+18/12/2026,Tamarind Seed,208,Mysuru,Local,Mysuru APMC,26,20,26,Karnataka,Tamarind Seed
+18/12/2026,Copra,129,Hassan,FAQ,Belur APMC,310,310,310,Karnataka,Copra
+18/12/2026,Copra,129,Mysuru,Local,Mysuru APMC,238,238,238,Karnataka,Copra
+18/12/2026,Copra,129,Tumakuru,Grade Range-1,Turvekere APMC,170,170,170,Karnataka,Other
+18/12/2026,White Pumpkin,158,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,15,13,14,Karnataka,White Pumpkin
+18/12/2026,Ridgeguard(Tori),160,Chamarajanagar,Local,Chamarajanagar APMC,36,24,30,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Kalaburagi,Local,Kalaburagi APMC,40,30,35,Karnataka,Ridgeguard(Tori)
+18/12/2026,Chennangi Dal,295,Bengaluru,Medium,Bengaluru APMC,82,80,81,Karnataka,Chennangi Dal
+18/12/2026,Drumstick,168,Bengaluru South,Local,Ramanagara APMC,100,80,90,Karnataka,Drumstick
+18/12/2026,Drumstick,168,Shivamogga,Local,Shimoga APMC,80,70,75,Karnataka,Drumstick
+18/12/2026,Alasande Gram,281,Chamarajanagar,Local,Gundlupet APMC,80,80,80,Karnataka,Alasande Gram
+18/12/2026,Alasande Gram,281,Bellary,Small,Ballari APMC,118,116,117,Karnataka,Alasande Gram
+18/12/2026,Lint,280,Belagavi,Local,Gokak APMC,170,170,170,Karnataka,Other
+18/12/2026,Knool Khol,177,Kolar,Local,Bangarpet APMC,18,8,10,Karnataka,Knool Khol
+18/12/2026,Seemebadnekai,176,Davangere,Local,Davangere APMC,37,10,27,Karnataka,Seemebadanekai
+18/12/2026,Chikoos(Sapota),71,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,20,30,Karnataka,Sapota
+18/12/2026,Bunch Beans,224,Shivamogga,Local,Shimoga APMC,30,20,25,Karnataka,Bunch Beans
+18/12/2026,Bunch Beans,224,Vijayanagara,Local,Hospet APMC,36,35,36,Karnataka,Bunch Beans
+18/12/2026,Bull,214,Hassan,Local,Channarayapatna APMC,450,250,300,Karnataka,Bull
+18/12/2026,Red gram/Arhar/Tur(whole),49,Belagavi,FAQ,Ramdurga APMC,98,42,92,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Davangere,Local,Davangere APMC,88,85,86,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Bellary,Non-FAQ,Ballari APMC,98,16,92,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Vijayanagara,Local,Kottur APMC,87,86,87,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Yadgir,Local,Shahapur APMC,98,97,97,Karnataka,Arhar (Whole)
+18/12/2026,Red gram split/Arhar dal/Tur dal,260,Bengaluru,Medium,Bengaluru APMC,157,120,139,Karnataka,Arhar Dal(Tur)
+18/12/2026,Red gram split/Arhar dal/Tur dal,260,Bengaluru Rural,Medium,Doddaballapur APMC,159,142,142,Karnataka,Arhar Dal(Tur)
+18/12/2026,Beetroot,157,Bengaluru Rural,Medium,Doddaballapur APMC,30,25,28,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Kolar,Local,Bangarpet APMC,18,13,15,Karnataka,Beetroot
+18/12/2026,Capsicum,164,Davangere,Local,Davangere APMC,60,14,48,Karnataka,Capsicum
+18/12/2026,Capsicum,164,Shivamogga,Local,Shimoga APMC,50,40,45,Karnataka,Capsicum
+18/12/2026,Beetroot,157,Davangere,Local,Davangere APMC,25,8,16,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Davangere,Medium,Honnali APMC,14,12,13,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Kalaburagi,Local,Kalaburagi APMC,30,25,28,Karnataka,Beetroot
+18/12/2026,Papaya,72,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,14,10,12,Karnataka,Papaya
+18/12/2026,Papaya,72,Kalaburagi,Local,Kalaburagi APMC,25,10,18,Karnataka,Papaya
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Koppal,Non-FAQ,Kanakagiri APMC,31,31,31,Karnataka,Local
+18/12/2026,Black pepper,38,Uttara Kannada,Local,Yellapur APMC,713,641,680,Karnataka,Other
+18/12/2026,Ragi(Finger Millet),30,Bagalkot,Local,Bagalkot APMC,33,33,33,Karnataka,Fine
+18/12/2026,Ragi(Finger Millet),30,Mysuru,Local,Mysuru APMC,33,29,32,Karnataka,Local
+18/12/2026,Gur(Jaggery),74,Mandya,Local,Mandya APMC,48,42,45,Karnataka,Kurikatu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Sirsi APMC,405,341,362,Karnataka,Bette
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,381,337,377,Karnataka,Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Shimoga APMC,361,201,291,Karnataka,Gorabalu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Sirsi APMC,202,201,202,Karnataka,Kempugotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Mangaluru APMC,345,200,273,Karnataka,New Variety
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Belthangdi APMC,280,198,220,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Hassan,Medium,Holenarsipura APMC,260,260,260,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Large,Siddapur APMC,418,336,402,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Large,Siddapur APMC,363,247,294,Karnataka,Tattibettee
+18/12/2026,Arecanut(Betelnut/Supari),140,Udupi,Local,Karkala APMC,530,300,400,Karnataka,Old Variety
+18/12/2026,Arecanut(Betelnut/Supari),140,Udupi,Local,Kundapura APMC,445,350,435,Karnataka,Hale Chali
+18/12/2026,Sweet Potato,152,Davangere,Local,Davangere APMC,22,8,12,Karnataka,Sweet Potato
+18/12/2026,Sweet Potato,152,Belagavi,Large,Belgaum APMC,20,10,16,Karnataka,Sweet Potato
+18/12/2026,Corriander seed,108,Bengaluru,Medium,Bengaluru APMC,240,190,215,Karnataka,Coriander Seed
+18/12/2026,Carrot,153,Davangere,Local,Davangere APMC,38,10,28,Karnataka,Carrot
+18/12/2026,Carrot,153,Chikkaballapur,Local,Gauribidanur APMC,34,28,30,Karnataka,Carrot
+18/12/2026,Carrot,153,Vijayanagara,Local,Hospet APMC,26,26,26,Karnataka,Carrot
+18/12/2026,Thondekai,162,Davangere,Local,Davangere APMC,40,10,27,Karnataka,Thondekai
+18/12/2026,Thondekai,162,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,23,21,22,Karnataka,Thondekai
+18/12/2026,Raddish,161,Bengaluru South,Local,Ramanagara APMC,18,10,15,Karnataka,Raddish
+18/12/2026,Thondekai,162,Kolar,Local,Kolar APMC,30,15,24,Karnataka,Thondekai
+18/12/2026,Cabbage,154,Chamarajanagar,Local,Chamarajanagar APMC,10,5,8,Karnataka,Cabbage
+18/12/2026,Cabbage,154,Kolar,Local,Bangarpet APMC,10,4,8,Karnataka,Cabbage
+18/12/2026,Cabbage,154,Shivamogga,Local,Shimoga APMC,8,4,6,Karnataka,Cabbage
+18/12/2026,Cucumbar(Kheera),159,Chikkamagaluru,Local,Chikkamagaluru APMC,10,10,10,Karnataka,Cucumbar
+18/12/2026,Cowpea(Veg),89,Davangere,Medium,Honnali APMC,22,19,21,Karnataka,Cowpea (Veg)
+18/12/2026,Ginger(Green),103,Vijayanagara,Local,Hospet APMC,28,28,28,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Hassan,Medium,Belur APMC,31,21,25,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Shivamogga,Local,Shimoga APMC,40,40,40,Karnataka,Green Ginger
+18/12/2026,Cowpea(Lobia/Karamani),92,Belagavi,Medium,Ramdurga APMC,100,100,100,Karnataka,Cowpea (Whole)
+18/12/2026,Banana - Green,90,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,24,22,23,Karnataka,Banana - Green
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Kalaburagi,Local,Kalaburagi APMC,90,60,80,Karnataka,Black Gram (Whole)
+18/12/2026,Cauliflower,34,Chikkaballapur,Local,Gauribidanur APMC,25,15,20,Karnataka,Local
+18/12/2026,Cauliflower,34,Kolar,Local,Bangarpet APMC,15,9,10,Karnataka,Local
+18/12/2026,Cauliflower,34,Kalaburagi,Local,Kalaburagi APMC,15,10,13,Karnataka,Local
+18/12/2026,Bengal Gram(Gram)(Whole),6,Gadag,Non-FAQ,Laxmeshwar APMC,77,33,71,Karnataka,Jawari/Local
+18/12/2026,Bengal Gram(Gram)(Whole),6,Dharwad,Local,APMC Hubballi,74,54,69,Karnataka,Jawari/Local
+18/12/2026,Soyabean,13,Dharwad,Local,APMC Hubballi,74,74,74,Karnataka,Soyabeen
+18/12/2026,Rice,3,Shivamogga,Large,Shimoga APMC,32,29,32,Karnataka,Dappa
+18/12/2026,Rice,3,Shivamogga,Local,Sorabha APMC,25,25,25,Karnataka,Fine
+18/12/2026,Jowar(Sorghum),5,Bidar,Non-FAQ,Bidar APMC,65,35,60,Karnataka,Jowar ( White)
+18/12/2026,Sunflower/Sunflower Seed,14,Haveri,FAQ,Ranebennur APMC,70,69,70,Karnataka,Sunflower
+18/12/2026,Wheat,1,Bidar,Non-FAQ,Bidar APMC,35,27,31,Karnataka,Red
+18/12/2026,Groundnut,10,Raichur,Grade Range-1,Raichur APMC,64,64,64,Karnataka,Shelled (Bunch)
+18/12/2026,Cotton,15,Haveri,FAQ,Haveri APMC,92,92,92,Karnataka,Narma BT Cotton
+18/12/2026,Rice,3,Chikkaballapur,Local,Chintamani APMC,57,48,50,Karnataka,Sona
+18/12/2026,Banana,19,Davangere,Local,Davangere APMC,25,9,14,Karnataka,Pachha Bale
+18/12/2026,Banana,19,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,82,10,46,Karnataka,Elakki Bale
+18/12/2026,Banana,19,Davangere,Local,Davangere APMC,60,20,45,Karnataka,Elakki Bale
+18/12/2026,Apple,17,Kalaburagi,Local,Kalaburagi APMC,100,80,90,Karnataka,Apple
+18/12/2026,Apple,17,Davangere,Local,Davangere APMC,100,60,80,Karnataka,Apple
+18/12/2026,Potato,24,Bengaluru,Medium,Bengaluru APMC,26,16,20,Karnataka,Local
+18/12/2026,Potato,24,Davangere,Local,Davangere APMC,24,9,13,Karnataka,Potato
+18/12/2026,Potato,24,Shivamogga,Local,Shimoga APMC,26,18,22,Karnataka,Potato
+18/12/2026,Potato,24,Hassan,Local,Hassan APMC,15,15,15,Karnataka,Potato
+18/12/2026,Banana,19,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,37,10,24,Karnataka,Nendra Bale
+18/12/2026,Grapes,22,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,30,35,Karnataka,Espani
+18/12/2026,Grapes,22,Mysuru,Medium,Mysuru APMC,71,71,71,Karnataka,Green
+18/12/2026,Brinjal,35,Kolar,Local,Mulbagal APMC,16,10,13,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Kolar,Local,Kolar APMC,10,8,9,Karnataka,Brinjal
+18/12/2026,Karbuja(Musk Melon),187,Kalaburagi,Local,Kalaburagi APMC,30,15,23,Karnataka,Karbhuja
+18/12/2026,Chapparad Avare,169,Kolar,Local,Kolar APMC,40,25,32,Karnataka,Chapparada Avarekai
+18/12/2026,Ladies Finger,155,Davangere,Local,Davangere APMC,42,10,32,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Chamarajanagar,Local,Chamarajanagar APMC,22,16,19,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Belagavi,Large,Belgaum APMC,40,30,35,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Davangere,Medium,Honnali APMC,45,33,39,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Chikkaballapur,Local,Gauribidanur APMC,35,25,30,Karnataka,Ladies Finger
+18/12/2026,Onion,23,Dharwad,Local,APMC Hubballi,46,10,38,Karnataka,Puna
+18/12/2026,Green Chilli,87,Davangere,Local,Davangere APMC,34,10,22,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Chikkamagaluru,Local,Chikkamagaluru APMC,42,40,41,Karnataka,Green Chilly
+18/12/2026,Chilly Capsicum,88,Kolar,Local,Kolar APMC,50,25,40,Karnataka,Chilly Capsicum
+18/12/2026,Green Chilli,87,Kalaburagi,Local,Kalaburagi APMC,45,35,40,Karnataka,Green Chilly
+18/12/2026,Snakeguard,156,Bengaluru South,Local,Ramanagara APMC,20,12,15,Karnataka,Snakeguard
+18/12/2026,Sweet Potato,152,Udupi,Local,Udupi APMC,38,34,36,Karnataka,Sweet Potato
+18/12/2026,Tender Coconut,200,Mysuru,Medium,Hunsur APMC,340,200,200,Karnataka,Tender Coconut
+18/12/2026,Tender Coconut,200,Chamarajanagar,Local,Chamarajanagar APMC,250,200,200,Karnataka,Tender Coconut
+18/12/2026,Tender Coconut,200,Mandya,Local,Mandya APMC,405,150,180,Karnataka,Tender Coconut
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,307,139,269,Karnataka,Kempugotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Chitradurga,Local,Holalkere APMC,273,220,239,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Hassan,Medium,Arakalgud APMC,190,170,190,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Sirsi APMC,430,402,420,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Chitradurga,Local,Holalkere APMC,428,416,423,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,FAQ,Shikaripura APMC,445,445,445,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Shimoga APMC,770,538,766,Karnataka,Saraku
+18/12/2026,Arecanut(Betelnut/Supari),140,Hassan,Medium,Arakalgud APMC,110,101,101,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,351,289,313,Karnataka,Hosa Chali
+18/12/2026,Ridgeguard(Tori),160,Davangere,Local,Davangere APMC,48,11,36,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Chikkaballapur,Local,Chintamani APMC,25,15,20,Karnataka,Ridgeguard(Tori)
+18/12/2026,Ridgeguard(Tori),160,Bengaluru South,Local,Ramanagara APMC,40,30,35,Karnataka,Ridgeguard(Tori)
+18/12/2026,Coconut,138,Bengaluru,Medium,Bengaluru APMC,400,200,300,Karnataka,Small
+18/12/2026,Coconut,138,Bengaluru South,Local,Ramanagara APMC,239,131,198,Karnataka,Small
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,462,462,462,Karnataka,api
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Shimoga APMC,559,452,528,Karnataka,Bette
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Small,Siddapur APMC,277,197,246,Karnataka,Bilegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Sirsi APMC,277,213,245,Karnataka,Bilegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,407,309,389,Karnataka,Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Tumakuru,Grade Range-1,Turvekere APMC,250,250,250,Karnataka,Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,280,229,256,Karnataka,Chippu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Small,Siddapur APMC,237,157,213,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Davangere,Medium,Honnali APMC,267,230,248,Karnataka,EDI
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Kumta APMC,169,51,148,Karnataka,Factory
+18/12/2026,Arecanut(Betelnut/Supari),140,Chikkamagaluru,Local,Koppa APMC,248,220,247,Karnataka,Gorabalu
+18/12/2026,Copra,129,Udupi,Local,Karkala APMC,120,114,114,Karnataka,Copra
+18/12/2026,Foxtail Millet(Navane),121,Gadag,Medium,Gadag APMC,50,50,50,Karnataka,Other
+18/12/2026,Foxtail Millet(Navane),121,Gadag,Small,Laxmeshwar APMC,54,49,52,Karnataka,Other
+18/12/2026,Beans,94,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,36,32,34,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Kolar,Local,Malur APMC,50,35,40,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Hassan,Local,Hassan APMC,35,25,35,Karnataka,Beans (Whole)
+18/12/2026,Tamarind Seed,208,Chitradurga,Local,Challakere APMC,26,26,26,Karnataka,Tamarind Seed
+18/12/2026,Seetapal,201,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,30,20,25,Karnataka,Seethaphal
+18/12/2026,Gur(Jaggery),74,Mandya,Local,Mandya APMC,47,44,46,Karnataka,Other
+18/12/2026,Tomato,78,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,25,20,24,Karnataka,Tomato
+18/12/2026,Tomato,78,Belagavi,Large,Belgaum APMC,45,35,40,Karnataka,Tomato
+18/12/2026,Tomato,78,Chikkaballapur,Small,Bagepalli APMC,18,2,13,Karnataka,Tomato
+18/12/2026,Tomato,78,Kolar,Local,Bangarpet APMC,20,14,15,Karnataka,Tomato
+18/12/2026,Tomato,78,Bengaluru South,Local,Ramanagara APMC,20,10,16,Karnataka,Tomato
+18/12/2026,Tomato,78,Shivamogga,Local,Shimoga APMC,20,8,14,Karnataka,Tomato
+18/12/2026,Tomato,78,Mandya,Local,K.R. Pet APMC,19,19,19,Karnataka,Tomato
+18/12/2026,Mousambi(Sweet Lime),77,Mysuru,Medium,Mysuru APMC,65,50,57,Karnataka,Mousambi
+18/12/2026,Garlic,25,Davangere,Local,Davangere APMC,163,130,158,Karnataka,Garlic
+18/12/2026,Cotton,15,Koppal,Non-FAQ,Kanakagiri APMC,97,80,90,Karnataka,Narma BT Cotton
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Bidar,Non-FAQ,Bidar APMC,98,50,89,Karnataka,Black Gram (Whole)
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Gadag,Non-FAQ,Laxmeshwar APMC,91,26,61,Karnataka,Black Gram (Whole)
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Mysuru,Local,Mysuru APMC,160,160,160,Karnataka,Black Gram (Whole)
+18/12/2026,Mustard,12,Bengaluru,FAQ,Bengaluru APMC,140,115,128,Karnataka,Other
+18/12/2026,Bengal Gram(Gram)(Whole),6,Gadag,FAQ,Gadag APMC,80,64,79,Karnataka,Average (Whole)
+18/12/2026,Paddy(Common),2,Haveri,Local,Haveri APMC,29,29,29,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Udupi,Local,Karkala APMC,31,26,26,Karnataka,Paddy
+18/12/2026,Elephant Yam(Suran)/Amorphophallus,296,Davangere,Local,Davangere APMC,37,10,23,Karnataka,Elephant Yam (Suran)
+18/12/2026,Alasande Gram,281,Bengaluru,Medium,Bengaluru APMC,125,115,120,Karnataka,Alasande Gram
+18/12/2026,Carrot,153,Bengaluru Rural,Medium,Doddaballapur APMC,31,25,28,Karnataka,Other
+18/12/2026,Cabbage,154,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,12,9,11,Karnataka,Cabbage
+18/12/2026,Cabbage,154,Belagavi,Large,Belgaum APMC,45,35,40,Karnataka,Cabbage
+18/12/2026,Dry Chillies,132,Haveri,Medium,Byadagi APMC,240,22,161,Karnataka,Guntur
+18/12/2026,Dry Chillies,132,Dharwad,Local,APMC Hubballi,391,391,391,Karnataka,Kaddi
+18/12/2026,Dry Chillies,132,Raichur,FAQ,Sindhanur APMC,160,160,160,Karnataka,Local
+18/12/2026,Beetroot,157,Chikkaballapur,Local,Chintamani APMC,20,10,15,Karnataka,Beetroot
+18/12/2026,Beetroot,157,Bengaluru South,Local,Ramanagara APMC,30,24,28,Karnataka,Beetroot
+18/12/2026,Onion,23,Bengaluru,Small,Bengaluru APMC,10,5,8,Karnataka,Bangalore-Samall
+18/12/2026,Beetroot,157,Chikkaballapur,Local,Gauribidanur APMC,25,18,23,Karnataka,Beetroot
+18/12/2026,Seemebadnekai,176,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,16,14,15,Karnataka,Seemebadanekai
+18/12/2026,Onion,23,Bengaluru,Large,Bengaluru APMC,30,20,25,Karnataka,Onion
+18/12/2026,Onion,23,Davangere,Local,Davangere APMC,36,20,32,Karnataka,Onion
+18/12/2026,Onion,23,Udupi,Local,Udupi APMC,30,25,28,Karnataka,Onion
+18/12/2026,Onion,23,Kolar,Local,Bangarpet APMC,45,30,40,Karnataka,Onion
+18/12/2026,Sweet Pumpkin,173,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,11,9,10,Karnataka,Sweet Pumpkin
+18/12/2026,Onion,23,Mysuru,Medium,Mysuru APMC,50,48,49,Karnataka,Other
+18/12/2026,Onion,23,Hassan,Local,Hassan APMC,22,12,22,Karnataka,Other
+18/12/2026,Guava,185,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,20,30,Karnataka,Guava
+18/12/2026,Knool Khol,177,Davangere,Local,Davangere APMC,39,11,30,Karnataka,Knool Khol
+18/12/2026,Knool Khol,177,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,17,15,16,Karnataka,Knool Khol
+18/12/2026,Carrot,153,Bengaluru South,Local,Ramanagara APMC,44,30,40,Karnataka,Carrot
+18/12/2026,Carrot,153,Kolar,Local,Kolar APMC,30,15,26,Karnataka,Carrot
+18/12/2026,Ladies Finger,155,Shivamogga,Local,Shimoga APMC,30,20,25,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Chikkamagaluru,Medium,Kadur APMC,28,28,28,Karnataka,Ladies Finger
+18/12/2026,Green Avare(W),165,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,35,37,Karnataka,Green Avare (W)
+18/12/2026,Brinjal,35,Chamarajanagar,Local,Chamarajanagar APMC,14,10,12,Karnataka,Round/Long
+18/12/2026,Safflower,59,Dharwad,Local,APMC Hubballi,46,39,43,Karnataka,Safflower
+18/12/2026,Jowar(Sorghum),5,Bidar,FAQ,Basava Kalayana APMC,82,31,80,Karnataka,Jowar ( White)
+18/12/2026,Jowar(Sorghum),5,Gadag,Non-FAQ,Laxmeshwar APMC,56,26,38,Karnataka,Jowar ( White)
+18/12/2026,Jowar(Sorghum),5,Kalaburagi,Non-FAQ,Kalaburagi APMC,72,45,60,Karnataka,Jowar ( White)
+18/12/2026,Jowar(Sorghum),5,Dharwad,Local,APMC Hubballi,70,20,24,Karnataka,Jowar ( White)
+18/12/2026,Jowar(Sorghum),5,Belagavi,FAQ,Ramdurga APMC,80,80,80,Karnataka,Yellow
+18/12/2026,Jowar(Sorghum),5,Bellary,Non-FAQ,Ballari APMC,36,23,31,Karnataka,Yellow
+18/12/2026,Brinjal,35,Davangere,Medium,Honnali APMC,14,12,13,Karnataka,Brinjal
+18/12/2026,Brinjal,35,Shivamogga,Local,Shimoga APMC,16,10,13,Karnataka,Brinjal
+18/12/2026,Turmeric,39,Chamarajanagar,Local,Gundlupet APMC,110,110,110,Karnataka,Local
+18/12/2026,Wheat,1,Dharwad,Local,APMC Hubballi,26,26,26,Karnataka,Jawari
+18/12/2026,Groundnut,10,Chitradurga,Local,Challakere APMC,102,35,74,Karnataka,Gejje
+18/12/2026,Bitter gourd,81,Kolar,Local,Bangarpet APMC,25,20,22,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Davangere,Local,Davangere APMC,38,10,28,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Kolar,Local,Kolar APMC,30,15,26,Karnataka,Bitter Gourd
+18/12/2026,Bottle gourd,82,Kolar,Local,Bangarpet APMC,15,10,10,Karnataka,Bottle Gourd
+18/12/2026,Bottle gourd,82,Bengaluru South,Local,Ramanagara APMC,13,8,10,Karnataka,Bottle Gourd
+18/12/2026,Maize,4,Gadag,Non-FAQ,Laxmeshwar APMC,30,28,29,Karnataka,Local
+18/12/2026,Maize,4,Bengaluru,FAQ,Bengaluru APMC,35,34,35,Karnataka,Hybrid/Local
+18/12/2026,Maize,4,Hassan,FAQ,Belur APMC,31,30,31,Karnataka,Hybrid/Local
+18/12/2026,Cotton,15,Yadgir,Local,Shahapur APMC,96,84,92,Karnataka,Bunny
+18/12/2026,Cotton,15,Kalaburagi,Local,Kalaburagi APMC,99,82,92,Karnataka,Other
+18/12/2026,Cotton,15,Shivamogga,Local,Shimoga APMC,137,67,134,Karnataka,Other
+18/12/2026,Water Melon,73,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,14,10,12,Karnataka,Water Melon
+18/12/2026,Water Melon,73,Mysuru,Medium,Mysuru APMC,20,20,20,Karnataka,Water Melon
+18/12/2026,Chikoos(Sapota),71,Davangere,Local,Davangere APMC,30,20,25,Karnataka,Sapota
+18/12/2026,Chikoos(Sapota),71,Kalaburagi,Local,Kalaburagi APMC,50,30,40,Karnataka,Sapota
+18/12/2026,Ginger(Dry),27,Hassan,Medium,Arakalgud APMC,125,125,125,Karnataka,Dry
+18/12/2026,Black pepper,38,Bengaluru Rural,Medium,Doddaballapur APMC,733,696,696,Karnataka,Other
+18/12/2026,Black pepper,38,Uttara Kannada,Small,Siddapur APMC,740,700,725,Karnataka,Black Pepper
+18/12/2026,Soyabean,13,Bidar,FAQ,Basava Kalayana APMC,75,66,73,Karnataka,Soyabeen
+18/12/2026,Soyabean,13,Belagavi,Local,Bailahongal APMC,76,54,76,Karnataka,Soyabeen
+18/12/2026,Cauliflower,34,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,28,24,26,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Bengaluru Rural,Medium,Doddaballapur APMC,18,14,16,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Bengaluru South,Local,Ramanagara APMC,24,10,20,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Shivamogga,Local,Shimoga APMC,15,10,13,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Chikkamagaluru,Medium,Kadur APMC,21,21,21,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Belagavi,Large,Belgaum APMC,45,35,40,Karnataka,Local
+18/12/2026,Pineapple,21,Davangere,Local,Davangere APMC,30,20,25,Karnataka,Pine Apple
+18/12/2026,Orange,18,Bengaluru,Large,Binny Mill (FF&V) Bengaluru APMC,42,32,36,Karnataka,Nagpuri
+18/12/2026,Rice,3,Gadag,Medium,Gadag APMC,43,43,43,Karnataka,Broken Rice
+18/12/2026,Red gram/Arhar/Tur(whole),49,Raichur,FAQ,Raichur APMC,103,82,99,Karnataka,Red
+18/12/2026,Red gram/Arhar/Tur(whole),49,Vijayapura,FAQ,Talikot APMC,103,88,100,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Bidar,FAQ,Basava Kalayana APMC,100,80,95,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Gadag,Non-FAQ,Laxmeshwar APMC,87,25,76,Karnataka,Arhar (Whole)
+18/12/2026,Green Gram Dal(Moong Dal),265,Bengaluru,Medium,Bengaluru APMC,120,105,113,Karnataka,Green Gram Dal
+18/12/2026,Sunflower/Sunflower Seed,14,Vijayanagara,Local,Kottur APMC,90,50,69,Karnataka,Hybrid
+18/12/2026,Sunflower/Sunflower Seed,14,Raichur,Grade Range-1,Raichur APMC,67,67,67,Karnataka,Sunflower
+18/12/2026,Paddy(Common),2,Koppal,Local,Gangavathi APMC,35,28,32,Karnataka,Sona Masuri New
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Sindhanur APMC,28,26,26,Karnataka,Paddy RNR new
+18/12/2026,Apple,17,Mysuru,Local,Mysuru APMC,179,179,179,Karnataka,Kasmir/Shimla - II
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Raichur APMC,40,29,37,Karnataka,Sona Mahsuri
+18/12/2026,Cucumbar(Kheera),159,Kalaburagi,Local,Kalaburagi APMC,40,30,35,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Bengaluru South,Local,Ramanagara APMC,26,22,24,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Chikkaballapur,Local,Gauribidanur APMC,10,6,8,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Mandya,Local,K.R. Pet APMC,18,18,18,Karnataka,Cucumbar
+18/12/2026,Kulthi(Horse Gram),114,Bengaluru,Medium,Bengaluru APMC,64,58,61,Karnataka,Horse gram (Whole)
+18/12/2026,Kulthi(Horse Gram),114,Chamarajanagar,Local,Gundlupet APMC,50,50,50,Karnataka,Horse gram (Whole)
+18/12/2026,Green Chilli,87,Hassan,Medium,Arakalgud APMC,30,30,30,Karnataka,Green Chilly
+18/12/2026,Raddish,161,Chikkaballapur,Local,Chintamani APMC,20,10,15,Karnataka,Raddish
+18/12/2026,Chilly Capsicum,88,Kolar,Local,Bangarpet APMC,20,14,15,Karnataka,Chilly Capsicum
+18/12/2026,Green Chilli,87,Chikkaballapur,Local,Gauribidanur APMC,60,50,55,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Bengaluru South,Local,Ramanagara APMC,50,30,44,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Davangere,Medium,Honnali APMC,46,27,37,Karnataka,Green Chilly
+18/12/2026,Ginger(Green),103,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,130,100,120,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Kolar,Local,Bangarpet APMC,53,40,50,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Hassan,Small,Sakaleshpura APMC,10,10,10,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Hassan,Medium,Arasikere APMC,14,14,14,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Uttara Kannada,Small,Mundgod APMC,12,10,10,Karnataka,Green Ginger
+18/12/2026,Banana,19,Davangere,Local,Davangere APMC,600,20,45,Karnataka,Elakki Bale
+18/12/2026,Maize,4,Haveri,FAQ,Haveri APMC,32,30,31,Karnataka,Local
+18/12/2026,Drumstick,168,Davangere,Local,Davangere APMC,38,10,25,Karnataka,Drumstick
+18/12/2026,Snakeguard,156,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,18,15,17,Karnataka,Snakeguard
+18/12/2026,Thogrikai,170,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,35,37,Karnataka,Thogarikai
+18/12/2026,Ridgeguard(Tori),160,Chikkamagaluru,Medium,Kadur APMC,28,28,28,Karnataka,Ridgeguard(Tori)
+18/12/2026,Coconut,138,Hassan,Medium,Arasikere APMC,330,330,330,Karnataka,Medium
+18/12/2026,Coconut,138,Davangere,Grade Range-1,Channagiri APMC,200,200,200,Karnataka,Small
+18/12/2026,Coconut,138,Davangere,Small,Harihara APMC,200,200,200,Karnataka,Small
+18/12/2026,Copra,129,Dakshina Kannada,Local,Belthangdi APMC,172,100,120,Karnataka,Medium
+18/12/2026,Foxtail Millet(Navane),121,Bellary,Small,Ballari APMC,53,47,51,Karnataka,Navane Hybrid
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,309,129,259,Karnataka,Bilegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Large,Siddapur APMC,390,319,379,Karnataka,Chali
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Puttur APMC,280,200,240,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Sulya APMC,300,180,270,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Dakshina Kannada,Local,Bantwala APMC,300,180,290,Karnataka,Cqca
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Small,Hosanagara APMC,314,253,282,Karnataka,Kempugotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Udupi,Local,Karkala APMC,345,200,300,Karnataka,New Variety
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Shimoga APMC,360,265,268,Karnataka,Other
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,454,402,434,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Shivamogga,Local,Shimoga APMC,461,385,426,Karnataka,Rashi
+18/12/2026,Arecanut(Betelnut/Supari),140,Chamarajanagar,Local,Chamarajanagar APMC,118,118,118,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Chikkamagaluru,Local,Koppa APMC,100,100,100,Karnataka,Sippegotu
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Local,Yellapur APMC,401,319,370,Karnataka,Tattibettee
+18/12/2026,Arecanut(Betelnut/Supari),140,Kodagu,Grade Range-1,APMC Somavarpet Head Quarter Kushalnagar,45,45,45,Karnataka,Hannadike
+18/12/2026,Arecanut(Betelnut/Supari),140,Uttara Kannada,Large,Siddapur APMC,292,267,283,Karnataka,Hosa Chali
+18/12/2026,Beans,94,Chamarajanagar,Local,Chamarajanagar APMC,38,26,32,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Kalaburagi,Local,Kalaburagi APMC,40,30,35,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Kolar,Local,Bangarpet APMC,40,32,35,Karnataka,Beans (Whole)
+18/12/2026,Beans,94,Davangere,Medium,Honnali APMC,35,30,33,Karnataka,Beans (Whole)
+18/12/2026,Brinjal,35,Bengaluru South,Local,Ramanagara APMC,18,10,15,Karnataka,Round
+18/12/2026,Wheat,1,Bengaluru,FAQ,Bengaluru APMC,55,40,48,Karnataka,Local
+18/12/2026,Maize,4,Bengaluru Rural,FAQ,Doddaballapur APMC,31,31,31,Karnataka,Local
+18/12/2026,Maize,4,Bellary,Non-FAQ,Ballari APMC,32,27,30,Karnataka,Local
+18/12/2026,Maize,4,Dharwad,Local,APMC Hubballi,30,30,30,Karnataka,Local
+18/12/2026,Maize,4,Chitradurga,Local,Hiriyur APMC,40,28,34,Karnataka,Popcorn
+18/12/2026,Sunflower/Sunflower Seed,14,Belagavi,FAQ,Ramdurga APMC,72,65,70,Karnataka,Sunflower
+18/12/2026,Sunflower/Sunflower Seed,14,Gadag,Non-FAQ,Mundaragi APMC,72,68,70,Karnataka,Sunflower
+18/12/2026,Groundnut,10,Gadag,Non-FAQ,Laxmeshwar APMC,88,22,58,Karnataka,Balli/Habbu
+18/12/2026,Banana,19,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,28,6,14,Karnataka,Pachha Bale
+18/12/2026,Tamarind Seed,208,Bengaluru South,Local,Ramanagara APMC,38,36,37,Karnataka,Tamarind Seed
+18/12/2026,Ginger(Dry),27,Shivamogga,Local,APMC THIRTHAHALLI,150,150,150,Karnataka,Dry
+18/12/2026,Ginger(Dry),27,Haveri,Medium,Byadagi APMC,150,150,150,Karnataka,Dry
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Bengaluru,FAQ,Bengaluru APMC,40,38,39,Karnataka,Hybrid
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Vijayapura,Local,Vijayapura APMC,31,31,31,Karnataka,Hybrid
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Raichur,Non-FAQ,Lingasugur APMC,35,35,35,Karnataka,Hybrid
+18/12/2026,Bajra(Pearl Millet/Cumbu),28,Bagalkot,Local,Bagalkot APMC,31,29,30,Karnataka,Hybrid
+18/12/2026,Cauliflower,34,Davangere,Local,Davangere APMC,22,8,13,Karnataka,Cauliflower
+18/12/2026,Cauliflower,34,Kolar,Local,Kolar APMC,20,15,17,Karnataka,Local
+18/12/2026,Cauliflower,34,Chikkamagaluru,Local,Chikkamagaluru APMC,10,10,10,Karnataka,Local
+18/12/2026,Ragi(Finger Millet),30,Bengaluru South,Local,Ramanagara APMC,38,36,37,Karnataka,Fine
+18/12/2026,Ragi(Finger Millet),30,Chamarajanagar,Local,Gundlupet APMC,39,39,39,Karnataka,Local
+18/12/2026,Maize,4,Hassan,Local,Hassan APMC,33,28,33,Karnataka,Local
+18/12/2026,Wheat,1,Shivamogga,Local,Shimoga APMC,32,29,32,Karnataka,Medium
+18/12/2026,Sunflower/Sunflower Seed,14,Vijayapura,Local,Vijayapura APMC,71,71,71,Karnataka,Sunflower
+18/12/2026,Sunflower/Sunflower Seed,14,Gadag,Non-FAQ,Laxmeshwar APMC,69,59,66,Karnataka,Sunflower
+18/12/2026,Cotton,15,Tumakuru,Local,Madhugiri APMC,170,150,160,Karnataka,Other
+18/12/2026,Paddy(Common),2,Davangere,FAQ,Honnali APMC,43,32,38,Karnataka,Paddy Medium
+18/12/2026,Paddy(Common),2,Shivamogga,Local,Bhadravathi APMC,45,39,39,Karnataka,Sanna Bhatta
+18/12/2026,Cotton,15,Vijayapura,Local,Vijayapura APMC,99,70,98,Karnataka,Bunny
+18/12/2026,Groundnut,10,Vijayanagara,Local,Kottur APMC,95,58,74,Karnataka,Natte
+18/12/2026,Paddy(Common),2,Mysuru,Local,Mysuru APMC,41,25,37,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Dharwad,Local,Kalaghatagi APMC,30,30,30,Karnataka,Paddy
+18/12/2026,Paddy(Common),2,Raichur,FAQ,Raichur APMC,25,25,25,Karnataka,Rajahamsa
+18/12/2026,Paddy(Common),2,Bellary,Local,SIRGUPPA APMC,40,35,37,Karnataka,Paddy RNR new
+18/12/2026,Wheat,1,Gadag,Non-FAQ,Laxmeshwar APMC,29,27,28,Karnataka,White
+18/12/2026,Cotton,15,Kalaburagi,FAQ,Jevargi APMC,97,77,89,Karnataka,Narma BT Cotton
+18/12/2026,Bengal Gram(Gram)(Whole),6,Bellary,Non-FAQ,Ballari APMC,75,75,75,Karnataka,Average (Whole)
+18/12/2026,Bengal Gram(Gram)(Whole),6,Chamarajanagar,Local,Gundlupet APMC,70,70,70,Karnataka,Jawari/Local
+18/12/2026,Rice,3,Bengaluru,Medium,Bengaluru APMC,90,76,83,Karnataka,Fine
+18/12/2026,Rice,3,Gadag,Medium,Gadag APMC,80,30,43,Karnataka,Fine
+18/12/2026,Rice,3,Bengaluru,Medium,Bengaluru APMC,83,65,74,Karnataka,Medium
+18/12/2026,Rice,3,Bellary,Local,Kampli APMC,60,59,59,Karnataka,Medium
+18/12/2026,Rice,3,Davangere,Local,Davangere APMC,31,30,31,Karnataka,Medium
+18/12/2026,Rice,3,Haveri,Large,Haveri APMC,28,26,27,Karnataka,Coarse
+18/12/2026,Rice,3,Koppal,Local,Gangavathi APMC,33,24,28,Karnataka,Other
+18/12/2026,Rice,3,Dakshina Kannada,Local,Bantwala APMC,35,25,29,Karnataka,Other
+18/12/2026,Rice,3,Chikkamagaluru,Local,Koppa APMC,20,20,20,Karnataka,Other
+18/12/2026,Maize,4,Belagavi,Local,Bailahongal APMC,32,28,31,Karnataka,Hybrid/Local
+18/12/2026,Maize,4,Bagalkot,Local,Bagalkot APMC,31,29,31,Karnataka,Hybrid/Local
+18/12/2026,Maize,4,Haveri,Local,Savanur APMC,34,23,32,Karnataka,Hybrid/Local
+18/12/2026,Cotton,15,Raichur,FAQ,Raichur APMC,98,80,90,Karnataka,H4
+18/12/2026,Black Gram(Urd Beans)(Whole),8,Dharwad,Local,APMC Hubballi,67,67,67,Karnataka,Black Gram (Whole)
+18/12/2026,Potato,24,Belagavi,Large,Belgaum APMC,25,15,20,Karnataka,Local
+18/12/2026,Grapes,22,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,30,20,25,Karnataka,Black
+18/12/2026,Green Gram(Moong)(Whole),9,Bidar,FAQ,Basava Kalayana APMC,82,77,77,Karnataka,Green (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Kalaburagi,Local,Kalaburagi APMC,84,60,76,Karnataka,Green (Whole)
+18/12/2026,Green Gram(Moong)(Whole),9,Belagavi,FAQ,Ramdurga APMC,93,65,74,Karnataka,Local
+18/12/2026,Green Gram(Moong)(Whole),9,Belagavi,Local,Bailahongal APMC,70,56,68,Karnataka,Local
+18/12/2026,Soyabean,13,Gadag,Non-FAQ,Laxmeshwar APMC,73,19,63,Karnataka,Soyabeen
+18/12/2026,Soyabean,13,Bidar,Non-FAQ,Bidar APMC,75,69,74,Karnataka,Yellow
+18/12/2026,Mustard,12,Mysuru,Local,Mysuru APMC,69,56,56,Karnataka,Other
+18/12/2026,Mousambi(Sweet Lime),77,Davangere,Local,Davangere APMC,40,30,35,Karnataka,Mousambi
+18/12/2026,Water Melon,73,Davangere,Local,Davangere APMC,20,10,15,Karnataka,Water Melon
+18/12/2026,Water Melon,73,Kalaburagi,Local,Kalaburagi APMC,30,10,20,Karnataka,Water Melon
+18/12/2026,Karbuja(Musk Melon),187,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,16,12,14,Karnataka,Karbhuja
+18/12/2026,Karbuja(Musk Melon),187,Davangere,Local,Davangere APMC,30,20,25,Karnataka,Karbhuja
+18/12/2026,Elephant Yam(Suran)/Amorphophallus,296,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,40,36,38,Karnataka,Elephant Yam (Suran)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Gadag,Non-FAQ,Mundaragi APMC,84,81,83,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Raichur,Non-FAQ,Lingasugur APMC,103,93,98,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Bagalkot,FAQ,Hungund APMC,93,80,85,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Bagalkot,Local,Bagalkot APMC,100,46,91,Karnataka,Arhar (Whole)
+18/12/2026,Red gram/Arhar/Tur(whole),49,Kalaburagi,FAQ,Jevargi APMC,99,99,99,Karnataka,Arhar (Whole)
+18/12/2026,Ox,213,Hassan,Local,Channarayapatna APMC,500,300,400,Karnataka,Ox
+18/12/2026,She Buffalo,217,Hassan,Local,Channarayapatna APMC,600,400,500,Karnataka,She Baffelo
+18/12/2026,Black Gram Dal(Urd Dal),264,Mysuru,Local,Mysuru APMC,132,132,132,Karnataka,Black Gram Dal
+18/12/2026,Ground Nut Seed,268,Chitradurga,Medium,Hiriyur APMC,145,135,136,Karnataka,Ground Nut Seed
+18/12/2026,Bengal Gram Dal(Chana Dal),263,Bengaluru,Medium,Bengaluru APMC,108,95,102,Karnataka,Bengal Gram Dal
+18/12/2026,Bengal Gram Dal(Chana Dal),263,Mysuru,Local,Mysuru APMC,85,85,85,Karnataka,Bengal Gram Dal
+18/12/2026,Safflower,59,Bellary,Non-FAQ,Ballari APMC,63,62,63,Karnataka,Safflower
+18/12/2026,Red gram split/Arhar dal/Tur dal,260,Vijayapura,Local,Vijayapura APMC,55,55,55,Karnataka,Arhar Dal(Tur)
+18/12/2026,Gur(Jaggery),74,Belagavi,Local,Gokak APMC,58,58,58,Karnataka,Penti
+18/12/2026,Tomato,78,Bengaluru Rural,Medium,Doddaballapur APMC,20,12,16,Karnataka,Tomato
+18/12/2026,Tomato,78,Chikkaballapur,Local,Gauribidanur APMC,25,10,20,Karnataka,Tomato
+18/12/2026,Tomato,78,Chamarajanagar,Local,Gundlupet APMC,23,21,22,Karnataka,Tomato
+18/12/2026,Tomato,78,Chamarajanagar,Local,Chamarajanagar APMC,24,14,19,Karnataka,Tomato
+18/12/2026,Tomato,78,Kalaburagi,Local,Kalaburagi APMC,13,4,8,Karnataka,Tomato
+18/12/2026,Papaya,72,Davangere,Local,Davangere APMC,10,5,8,Karnataka,Papaya
+18/12/2026,Papaya,72,Mysuru,Medium,Mysuru APMC,21,20,21,Karnataka,Papaya
+18/12/2026,Garlic,25,Kolar,Local,Bangarpet APMC,165,150,163,Karnataka,Garlic
+18/12/2026,Potato,24,Chikkaballapur,Local,Gauribidanur APMC,22,16,18,Karnataka,Potato
+18/12/2026,Potato,24,Chikkamagaluru,Local,Chikkamagaluru APMC,18,15,17,Karnataka,Other
+18/12/2026,Brinjal,35,Bengaluru Rural,Medium,Doddaballapur APMC,22,15,19,Karnataka,Brinjal
+18/12/2026,Raddish,161,Chikkaballapur,Local,Gauribidanur APMC,30,20,25,Karnataka,Raddish
+18/12/2026,Raddish,161,Kolar,Local,Bangarpet APMC,20,12,15,Karnataka,Raddish
+18/12/2026,Raddish,161,Kalaburagi,Local,Kalaburagi APMC,1,1,1,Karnataka,Raddish
+18/12/2026,Raddish,161,Hassan,Local,Hassan APMC,30,30,30,Karnataka,Raddish
+18/12/2026,Dry Chillies,132,Haveri,Medium,Byadagi APMC,664,51,590,Karnataka,Kaddi
+18/12/2026,Chilly Capsicum,88,Chikkaballapur,Local,Chintamani APMC,20,10,15,Karnataka,Chilly Capsicum
+18/12/2026,Thondekai,162,Chikkaballapur,Local,Gauribidanur APMC,35,20,30,Karnataka,Thondekai
+18/12/2026,Thondekai,162,Chikkamagaluru,Local,Chikkamagaluru APMC,18,18,18,Karnataka,Thondekai
+18/12/2026,Same/Savi,122,Haveri,Local,Savanur APMC,97,75,86,Karnataka,Same/Savi Local
+18/12/2026,Bitter gourd,81,Vijayanagara,Local,Hospet APMC,40,40,40,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Shivamogga,Local,Shimoga APMC,50,40,45,Karnataka,Bitter Gourd
+18/12/2026,Bitter gourd,81,Belagavi,Large,Belgaum APMC,40,30,35,Karnataka,Bitter Gourd
+18/12/2026,Ladies Finger,155,Kalaburagi,Local,Kalaburagi APMC,35,25,30,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Kolar,Local,Bangarpet APMC,23,10,20,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Bengaluru South,Local,Ramanagara APMC,40,30,35,Karnataka,Ladies Finger
+18/12/2026,Ladies Finger,155,Chikkamagaluru,Local,Chikkamagaluru APMC,25,25,25,Karnataka,Ladies Finger
+18/12/2026,Onion,23,Chikkaballapur,Local,Gauribidanur APMC,40,30,35,Karnataka,Onion
+18/12/2026,Onion,23,Shivamogga,Local,Shimoga APMC,55,20,40,Karnataka,Onion
+18/12/2026,Lime,180,Chikkaballapur,Local,Gauribidanur APMC,50,40,45,Karnataka,Lime
+18/12/2026,Seemebadnekai,176,Bengaluru South,Local,Ramanagara APMC,30,24,28,Karnataka,Seemebadanekai
+18/12/2026,Cucumbar(Kheera),159,Chikkaballapur,Local,Chintamani APMC,6,4,5,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Kolar,Local,Bangarpet APMC,15,8,10,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Shivamogga,Local,Shimoga APMC,20,10,15,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,24,21,23,Karnataka,Cucumbar
+18/12/2026,Cucumbar(Kheera),159,Bengaluru Rural,Medium,Doddaballapur APMC,22,16,19,Karnataka,Cucumbar
+18/12/2026,Cabbage,154,Mysuru,Small,Yarahalli APMC,14,14,14,Karnataka,Cabbage
+18/12/2026,Cabbage,154,Chikkaballapur,Local,Gauribidanur APMC,15,10,12,Karnataka,Cabbage
+18/12/2026,Ginger(Green),103,Hassan,Medium,Arakalgud APMC,20,20,20,Karnataka,Green Ginger
+18/12/2026,Ginger(Green),103,Hassan,Local,Hassan APMC,25,15,25,Karnataka,Green Ginger
+18/12/2026,Peas Wet,174,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,42,35,41,Karnataka,Peas Wet
+18/12/2026,Onion,23,Bengaluru,Medium,Bengaluru APMC,20,15,17,Karnataka,Local
+18/12/2026,Onion,23,Bengaluru,Local,Bengaluru APMC,32,20,28,Karnataka,Puna
+18/12/2026,Knool Khol,177,Chamarajanagar,Local,Chamarajanagar APMC,22,15,19,Karnataka,Knool Khol
+18/12/2026,Knool Khol,177,Chikkaballapur,Local,Chintamani APMC,25,15,20,Karnataka,Knool Khol
+18/12/2026,Alsandikai,166,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,26,24,25,Karnataka,Alsandikai
+18/12/2026,Onion,23,Belagavi,Large,Belgaum APMC,40,10,30,Karnataka,Pusa-Red
+18/12/2026,Capsicum,164,Chikkaballapur,Local,Chintamani APMC,25,15,20,Karnataka,Capsicum
+18/12/2026,Beetroot,157,Chikkamagaluru,Local,Chikkamagaluru APMC,19,19,19,Karnataka,Beetroot
+18/12/2026,Cucumbar(Kheera),159,Chamarajanagar,Local,Chamarajanagar APMC,20,6,13,Karnataka,Cucumbar
+18/12/2026,Carrot,153,Bengaluru,Local,Binny Mill (FF&V) Bengaluru APMC,39,37,38,Karnataka,Carrot
+18/12/2026,Carrot,153,Kolar,Local,Mulbagal APMC,15,8,12,Karnataka,Carrot
+18/12/2026,Carrot,153,Chikkaballapur,Local,Chintamani APMC,35,20,25,Karnataka,Carrot
+18/12/2026,Carrot,153,Kolar,Local,Bangarpet APMC,25,18,20,Karnataka,Carrot
+18/12/2026,Carrot,153,Chikkamagaluru,Local,Chikkamagaluru APMC,34,34,34,Karnataka,Other
+18/12/2026,Dry Chillies,132,Bengaluru,Medium,Bengaluru APMC,380,280,330,Karnataka,Guntur
+18/12/2026,Green Chilli,87,Bengaluru Rural,Medium,Doddaballapur APMC,50,40,45,Karnataka,Green Chilly
+18/12/2026,Green Chilli,87,Kolar,Local,Bangarpet APMC,25,20,22,Karnataka,Green Chilly
+18/12/2026,Ginger(Green),103,Bengaluru South,Local,Ramanagara APMC,65,50,60,Karnataka,Green Ginger

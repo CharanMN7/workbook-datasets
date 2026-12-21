@@ -1,0 +1,28 @@
+# The silver model's contract: the columns gold and every report read.
+# ODCS v3.2.0 shape. physicalType is the DuckDB type DESCRIBE reports.
+apiVersion: v3.2.0
+kind: DataContract
+id: silver-mandi-prices
+name: silver_mandi_prices
+version: 1.0.0
+status: active
+team:
+  name: mandi-pipeline
+  members:
+    - username: you
+      role: Owner
+schema:
+  - name: silver_mandi_prices
+    physicalType: table
+    properties:
+      - {name: price_date, logicalType: date, physicalType: DATE, required: true}
+      - {name: state, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: district, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: market, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: commodity, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: variety, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: grade, logicalType: string, physicalType: VARCHAR, required: true}
+      - {name: min_price, logicalType: number, physicalType: DOUBLE, required: true}
+      - {name: max_price, logicalType: number, physicalType: DOUBLE, required: true}
+      - {name: modal_price, logicalType: number, physicalType: DOUBLE, required: true}
+      - {name: source_file, logicalType: string, physicalType: VARCHAR, required: true}

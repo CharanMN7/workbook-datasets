@@ -1,0 +1,7 @@
+table_name,column_name,ordinal_position,data_type,is_nullable
+orders,order_id,1,bigint,NO
+orders,customer_id,2,bigint,NO
+orders,placed_at,3,timestamp with time zone,NO
+orders,status,4,text,NO
+orders,amount_paise,5,bigint,NO
+orders,delivery_pincode,6,text,YES

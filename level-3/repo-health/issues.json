@@ -1,0 +1,4476 @@
+[
+ {
+  "id": 4000000233,
+  "number": 150,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-065",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-12-15T03:06:21Z",
+  "updated_at": "2026-12-15T03:06:21Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/upi-mock/pulls/150",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000231,
+  "number": 148,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-063",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-25T02:43:38Z",
+  "updated_at": "2026-11-26T10:43:38Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/upi-mock/pulls/148",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000232,
+  "number": 149,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-014",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-11-26T05:01:13Z",
+  "updated_at": "2026-11-26T05:01:13Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000230,
+  "number": 147,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-074",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-11-12T10:39:05Z",
+  "updated_at": "2026-11-12T10:39:05Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/upi-mock/pulls/147",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000229,
+  "number": 146,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-10T12:18:06Z",
+  "updated_at": "2026-11-10T18:08:06Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000228,
+  "number": 145,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-010",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-07T07:31:02Z",
+  "updated_at": "2026-11-07T10:31:02Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000227,
+  "number": 144,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-014",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-10-31T03:24:29Z",
+  "updated_at": "2026-10-31T03:24:29Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000225,
+  "number": 142,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-063",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-10-25T04:16:17Z",
+  "updated_at": "2026-10-25T04:16:17Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000226,
+  "number": 143,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-066",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 0,
+  "created_at": "2026-10-20T16:30:33Z",
+  "updated_at": "2026-10-20T16:30:33Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000223,
+  "number": 140,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-030",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-11T16:33:09Z",
+  "updated_at": "2026-10-12T19:33:09Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock"
+ },
+ {
+  "id": 4000000224,
+  "number": 141,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-082",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-10-12T02:26:14Z",
+  "updated_at": "2026-10-12T02:26:14Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/upi-mock",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/upi-mock/pulls/141",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000176,
+  "number": 186,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-087",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-17T06:05:15Z",
+  "updated_at": "2026-12-18T06:05:15Z",
+  "closed_at": "2026-12-18T06:03:37Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/186",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000177,
+  "number": 187,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-15T22:38:11Z",
+  "updated_at": "2026-12-17T09:47:48Z",
+  "closed_at": "2026-12-17T09:47:48Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/187",
+   "merged_at": "2026-12-17T09:47:48Z"
+  }
+ },
+ {
+  "id": 4000000174,
+  "number": 184,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-12-15T16:03:29Z",
+  "updated_at": "2026-12-16T20:03:29Z",
+  "closed_at": "2026-12-15T18:57:11Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/184",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000175,
+  "number": 185,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-078",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 4,
+  "created_at": "2026-12-15T01:37:12Z",
+  "updated_at": "2026-12-16T16:37:12Z",
+  "closed_at": "2026-12-15T11:22:14Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000167,
+  "number": 177,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-10T22:12:54Z",
+  "updated_at": "2026-12-12T15:58:57Z",
+  "closed_at": "2026-12-12T15:58:57Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/177",
+   "merged_at": "2026-12-12T15:58:57Z"
+  }
+ },
+ {
+  "id": 4000000170,
+  "number": 180,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-11T08:15:59Z",
+  "updated_at": "2026-12-12T10:28:22Z",
+  "closed_at": "2026-12-12T10:28:22Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/180",
+   "merged_at": "2026-12-12T10:28:22Z"
+  }
+ },
+ {
+  "id": 4000000173,
+  "number": 183,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-002",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-12-11T12:29:22Z",
+  "updated_at": "2026-12-11T14:50:23Z",
+  "closed_at": "2026-12-11T14:50:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000172,
+  "number": 182,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 4,
+  "created_at": "2026-12-08T16:59:57Z",
+  "updated_at": "2026-12-10T05:59:57Z",
+  "closed_at": "2026-12-09T19:07:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/182",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000171,
+  "number": 181,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-052",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 0,
+  "created_at": "2026-12-09T16:50:22Z",
+  "updated_at": "2026-12-09T16:50:22Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/181",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000163,
+  "number": 173,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-052",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-01T21:14:06Z",
+  "updated_at": "2026-12-09T16:38:23Z",
+  "closed_at": "2026-12-09T16:38:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000169,
+  "number": 179,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-025",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-07T23:25:17Z",
+  "updated_at": "2026-12-08T19:13:46Z",
+  "closed_at": "2026-12-08T19:13:46Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/179",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000168,
+  "number": 178,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-07T06:45:18Z",
+  "updated_at": "2026-12-08T07:17:05Z",
+  "closed_at": "2026-12-08T07:17:05Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/178",
+   "merged_at": "2026-12-08T07:17:05Z"
+  }
+ },
+ {
+  "id": 4000000165,
+  "number": 175,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-06T04:20:51Z",
+  "updated_at": "2026-12-06T17:12:55Z",
+  "closed_at": "2026-12-06T17:12:55Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/175",
+   "merged_at": "2026-12-06T17:12:55Z"
+  }
+ },
+ {
+  "id": 4000000166,
+  "number": 176,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-12-05T22:49:25Z",
+  "updated_at": "2026-12-06T01:34:52Z",
+  "closed_at": "2026-12-06T01:34:52Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/176",
+   "merged_at": "2026-12-06T01:34:52Z"
+  }
+ },
+ {
+  "id": 4000000164,
+  "number": 174,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-30T22:51:07Z",
+  "updated_at": "2026-12-04T01:06:09Z",
+  "closed_at": "2026-12-04T01:06:09Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/174",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000160,
+  "number": 170,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-11-28T23:24:36Z",
+  "updated_at": "2026-11-30T04:24:36Z",
+  "closed_at": "2026-11-29T15:12:46Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/170",
+   "merged_at": "2026-11-29T15:12:46Z"
+  }
+ },
+ {
+  "id": 4000000162,
+  "number": 172,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-012",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-29T08:45:01Z",
+  "updated_at": "2026-11-30T03:46:25Z",
+  "closed_at": "2026-11-30T03:46:25Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/172",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000161,
+  "number": 171,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-034",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-23T02:44:38Z",
+  "updated_at": "2026-11-23T11:43:50Z",
+  "closed_at": "2026-11-23T11:43:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/171",
+   "merged_at": "2026-11-23T11:43:50Z"
+  }
+ },
+ {
+  "id": 4000000158,
+  "number": 168,
+  "title": "Fix slow export",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-18T03:11:57Z",
+  "updated_at": "2026-11-20T13:58:56Z",
+  "closed_at": "2026-11-20T13:58:56Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/168",
+   "merged_at": "2026-11-20T13:58:56Z"
+  }
+ },
+ {
+  "id": 4000000159,
+  "number": 169,
+  "title": "Fix slow export",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-11-17T16:35:37Z",
+  "updated_at": "2026-11-19T00:04:16Z",
+  "closed_at": "2026-11-19T00:04:16Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/169",
+   "merged_at": "2026-11-19T00:04:16Z"
+  }
+ },
+ {
+  "id": 4000000155,
+  "number": 165,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-076",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-15T03:18:06Z",
+  "updated_at": "2026-11-17T06:11:03Z",
+  "closed_at": "2026-11-16T23:18:17Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/165",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000156,
+  "number": 166,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-018",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-09T14:00:03Z",
+  "updated_at": "2026-11-15T02:21:53Z",
+  "closed_at": "2026-11-15T02:21:53Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/166",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000153,
+  "number": 163,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-11-14T10:41:33Z",
+  "updated_at": "2026-11-14T10:41:33Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/163",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000154,
+  "number": 164,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-10T13:14:34Z",
+  "updated_at": "2026-11-11T22:04:26Z",
+  "closed_at": "2026-11-11T14:31:22Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000157,
+  "number": 167,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-10T05:11:08Z",
+  "updated_at": "2026-11-11T06:11:08Z",
+  "closed_at": "2026-11-11T06:01:08Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/167",
+   "merged_at": "2026-11-11T06:01:08Z"
+  }
+ },
+ {
+  "id": 4000000152,
+  "number": 162,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-08T23:28:09Z",
+  "updated_at": "2026-11-08T23:28:09Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000149,
+  "number": 159,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-085",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-02T22:49:57Z",
+  "updated_at": "2026-11-06T15:34:59Z",
+  "closed_at": "2026-11-06T15:34:59Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/159",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000151,
+  "number": 161,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-04T13:58:42Z",
+  "updated_at": "2026-11-06T12:49:48Z",
+  "closed_at": "2026-11-05T12:36:21Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/161",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000150,
+  "number": 160,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-03T11:09:04Z",
+  "updated_at": "2026-11-04T08:39:55Z",
+  "closed_at": "2026-11-04T08:39:55Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000148,
+  "number": 158,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-066",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-01T00:20:30Z",
+  "updated_at": "2026-11-02T21:20:30Z",
+  "closed_at": "2026-11-01T23:50:20Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/158",
+   "merged_at": "2026-11-01T23:50:20Z"
+  }
+ },
+ {
+  "id": 4000000146,
+  "number": 156,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-009",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-28T14:52:13Z",
+  "updated_at": "2026-10-29T21:52:13Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000147,
+  "number": 157,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-065",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-26T02:30:48Z",
+  "updated_at": "2026-10-27T23:30:48Z",
+  "closed_at": "2026-10-26T14:28:40Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/157",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000141,
+  "number": 151,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-073",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-24T02:03:10Z",
+  "updated_at": "2026-10-24T23:03:10Z",
+  "closed_at": "2026-10-24T14:00:28Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000139,
+  "number": 149,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-086",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-18T13:26:22Z",
+  "updated_at": "2026-10-24T07:53:00Z",
+  "closed_at": "2026-10-24T07:53:00Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000143,
+  "number": 153,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-084",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-22T00:20:36Z",
+  "updated_at": "2026-10-23T12:20:36Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000145,
+  "number": 155,
+  "title": "Fix empty page",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-10-23T10:58:24Z",
+  "updated_at": "2026-10-23T10:58:24Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/155",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000142,
+  "number": 152,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-033",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-22T02:46:08Z",
+  "updated_at": "2026-10-22T09:59:48Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/152",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000129,
+  "number": 139,
+  "title": "Old question 2",
+  "user": {
+   "login": "user-070",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-09T23:00:00Z",
+  "updated_at": "2026-10-21T16:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000144,
+  "number": 154,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-024",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-19T00:42:26Z",
+  "updated_at": "2026-10-19T04:25:08Z",
+  "closed_at": "2026-10-19T04:25:08Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/154",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000138,
+  "number": 148,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-17T06:38:04Z",
+  "updated_at": "2026-10-17T06:38:04Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000140,
+  "number": 150,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-084",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-12T12:35:40Z",
+  "updated_at": "2026-10-16T21:56:08Z",
+  "closed_at": "2026-10-16T21:56:08Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000137,
+  "number": 147,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-12T19:01:45Z",
+  "updated_at": "2026-10-13T11:52:08Z",
+  "closed_at": "2026-10-13T11:52:08Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000136,
+  "number": 146,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-084",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-09T16:05:27Z",
+  "updated_at": "2026-10-11T07:19:59Z",
+  "closed_at": "2026-10-10T04:45:53Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/146",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000134,
+  "number": 144,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-09T13:25:02Z",
+  "updated_at": "2026-10-10T02:16:34Z",
+  "closed_at": "2026-10-10T02:16:34Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000133,
+  "number": 143,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-06T16:04:22Z",
+  "updated_at": "2026-10-09T05:11:05Z",
+  "closed_at": "2026-10-09T05:11:05Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000135,
+  "number": 145,
+  "title": "Fix empty page",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-05T19:53:30Z",
+  "updated_at": "2026-10-07T06:09:18Z",
+  "closed_at": "2026-10-07T06:09:18Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/145",
+   "merged_at": "2026-10-07T06:09:18Z"
+  }
+ },
+ {
+  "id": 4000000132,
+  "number": 142,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-02T17:23:36Z",
+  "updated_at": "2026-10-02T17:23:36Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/142",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000128,
+  "number": 138,
+  "title": "Old question 1",
+  "user": {
+   "login": "user-068",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-18T01:00:00Z",
+  "updated_at": "2026-10-01T22:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000131,
+  "number": 141,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-01T01:47:35Z",
+  "updated_at": "2026-10-01T01:47:35Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api"
+ },
+ {
+  "id": 4000000130,
+  "number": 140,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-09-28T07:07:39Z",
+  "updated_at": "2026-09-30T16:22:20Z",
+  "closed_at": "2026-09-30T16:22:20Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/tiffin-api",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/tiffin-api/pulls/140",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000205,
+  "number": 134,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "COLLABORATOR",
+  "comments": 2,
+  "created_at": "2026-12-17T22:18:28Z",
+  "updated_at": "2026-12-20T08:06:41Z",
+  "closed_at": "2026-12-20T08:06:41Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/134",
+   "merged_at": "2026-12-20T08:06:41Z"
+  }
+ },
+ {
+  "id": 4000000204,
+  "number": 133,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-022",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-16T07:53:15Z",
+  "updated_at": "2026-12-19T12:33:33Z",
+  "closed_at": "2026-12-18T15:37:36Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000206,
+  "number": 135,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-12-16T16:48:08Z",
+  "updated_at": "2026-12-18T14:40:29Z",
+  "closed_at": "2026-12-18T14:40:29Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/135",
+   "merged_at": "2026-12-18T14:40:29Z"
+  }
+ },
+ {
+  "id": 4000000207,
+  "number": 136,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-15T20:17:01Z",
+  "updated_at": "2026-12-17T13:41:48Z",
+  "closed_at": "2026-12-17T04:27:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/136",
+   "merged_at": "2026-12-17T04:27:26Z"
+  }
+ },
+ {
+  "id": 4000000202,
+  "number": 131,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-11T18:00:34Z",
+  "updated_at": "2026-12-14T10:34:35Z",
+  "closed_at": "2026-12-14T10:34:35Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/131",
+   "merged_at": "2026-12-14T10:34:35Z"
+  }
+ },
+ {
+  "id": 4000000203,
+  "number": 132,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "COLLABORATOR",
+  "comments": 1,
+  "created_at": "2026-12-12T18:31:58Z",
+  "updated_at": "2026-12-14T10:01:44Z",
+  "closed_at": "2026-12-14T10:01:44Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/132",
+   "merged_at": "2026-12-14T10:01:44Z"
+  }
+ },
+ {
+  "id": 4000000201,
+  "number": 130,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-051",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 4,
+  "created_at": "2026-12-06T17:17:05Z",
+  "updated_at": "2026-12-08T23:16:47Z",
+  "closed_at": "2026-12-08T23:16:47Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/130",
+   "merged_at": "2026-12-08T23:16:47Z"
+  }
+ },
+ {
+  "id": 4000000200,
+  "number": 129,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-28T09:55:26Z",
+  "updated_at": "2026-11-29T04:14:08Z",
+  "closed_at": "2026-11-28T21:21:45Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/129",
+   "merged_at": "2026-11-28T21:21:45Z"
+  }
+ },
+ {
+  "id": 4000000199,
+  "number": 128,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-24T04:59:13Z",
+  "updated_at": "2026-11-25T02:17:31Z",
+  "closed_at": "2026-11-25T02:17:31Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/128",
+   "merged_at": "2026-11-25T02:17:31Z"
+  }
+ },
+ {
+  "id": 4000000197,
+  "number": 126,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 5,
+  "created_at": "2026-11-20T06:07:38Z",
+  "updated_at": "2026-11-21T13:03:48Z",
+  "closed_at": "2026-11-21T13:03:48Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/126",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000198,
+  "number": 127,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-11-20T07:47:59Z",
+  "updated_at": "2026-11-20T14:52:13Z",
+  "closed_at": "2026-11-20T14:52:13Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/127",
+   "merged_at": "2026-11-20T14:52:13Z"
+  }
+ },
+ {
+  "id": 4000000196,
+  "number": 125,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-10T06:45:41Z",
+  "updated_at": "2026-11-14T05:07:42Z",
+  "closed_at": "2026-11-14T05:07:42Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000195,
+  "number": 124,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-13T19:31:01Z",
+  "updated_at": "2026-11-14T01:49:37Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/124",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000193,
+  "number": 122,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-043",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-06T22:54:51Z",
+  "updated_at": "2026-11-07T20:32:40Z",
+  "closed_at": "2026-11-07T20:32:40Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000190,
+  "number": 119,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 4,
+  "created_at": "2026-10-30T09:22:38Z",
+  "updated_at": "2026-11-05T14:25:02Z",
+  "closed_at": "2026-11-05T14:25:02Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/119",
+   "merged_at": "2026-11-05T14:25:02Z"
+  }
+ },
+ {
+  "id": 4000000194,
+  "number": 123,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-03T15:14:36Z",
+  "updated_at": "2026-11-05T10:22:39Z",
+  "closed_at": "2026-11-05T10:22:39Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/123",
+   "merged_at": "2026-11-05T10:22:39Z"
+  }
+ },
+ {
+  "id": 4000000192,
+  "number": 121,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-029",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-30T22:54:40Z",
+  "updated_at": "2026-10-31T17:53:33Z",
+  "closed_at": "2026-10-31T17:53:33Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/121",
+   "merged_at": "2026-10-31T17:53:33Z"
+  }
+ },
+ {
+  "id": 4000000191,
+  "number": 120,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-056",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-26T08:16:27Z",
+  "updated_at": "2026-10-27T15:24:08Z",
+  "closed_at": "2026-10-27T15:24:08Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000188,
+  "number": 117,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-25T16:09:33Z",
+  "updated_at": "2026-10-26T21:23:12Z",
+  "closed_at": "2026-10-26T21:12:46Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/117",
+   "merged_at": "2026-10-26T21:12:46Z"
+  }
+ },
+ {
+  "id": 4000000189,
+  "number": 118,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-039",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-26T02:02:05Z",
+  "updated_at": "2026-10-26T02:04:05Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/118",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000179,
+  "number": 108,
+  "title": "Old question 2",
+  "user": {
+   "login": "user-073",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-09T07:00:00Z",
+  "updated_at": "2026-10-21T13:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000186,
+  "number": 115,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-10-18T19:07:02Z",
+  "updated_at": "2026-10-18T19:07:02Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000185,
+  "number": 114,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-015",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-15T16:38:39Z",
+  "updated_at": "2026-10-17T19:27:50Z",
+  "closed_at": "2026-10-17T19:27:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/114",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000187,
+  "number": 116,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-10-17T18:31:24Z",
+  "updated_at": "2026-10-17T18:31:24Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000184,
+  "number": 113,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-055",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-11T06:25:56Z",
+  "updated_at": "2026-10-12T10:28:24Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/113",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000182,
+  "number": 111,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-004",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-04T20:01:15Z",
+  "updated_at": "2026-10-07T00:19:33Z",
+  "closed_at": "2026-10-07T00:19:33Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/111",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000183,
+  "number": 112,
+  "title": "Fix slow export",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 2,
+  "created_at": "2026-10-03T11:21:25Z",
+  "updated_at": "2026-10-05T04:21:25Z",
+  "closed_at": "2026-10-03T15:21:06Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/112",
+   "merged_at": "2026-10-03T15:21:06Z"
+  }
+ },
+ {
+  "id": 4000000181,
+  "number": 110,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-062",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-09-30T08:47:04Z",
+  "updated_at": "2026-10-03T14:51:28Z",
+  "closed_at": "2026-10-03T14:51:28Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/110",
+   "merged_at": "2026-10-03T14:51:28Z"
+  }
+ },
+ {
+  "id": 4000000180,
+  "number": 109,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "COLLABORATOR",
+  "comments": 1,
+  "created_at": "2026-10-01T09:37:32Z",
+  "updated_at": "2026-10-02T14:18:26Z",
+  "closed_at": "2026-10-02T14:18:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/rangoli-charts/pulls/109",
+   "merged_at": "2026-10-02T14:18:26Z"
+  }
+ },
+ {
+  "id": 4000000178,
+  "number": 107,
+  "title": "Old question 1",
+  "user": {
+   "login": "user-054",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-18T23:00:00Z",
+  "updated_at": "2026-10-01T18:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/rangoli-charts"
+ },
+ {
+  "id": 4000000222,
+  "number": 146,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-058",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-20T06:49:17Z",
+  "updated_at": "2026-12-20T14:49:17Z",
+  "closed_at": "2026-12-20T13:17:44Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/146",
+   "merged_at": "2026-12-20T13:17:44Z"
+  }
+ },
+ {
+  "id": 4000000221,
+  "number": 145,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-08T14:07:33Z",
+  "updated_at": "2026-12-10T03:36:47Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/145",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000220,
+  "number": 144,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-21T23:38:09Z",
+  "updated_at": "2026-11-22T06:25:56Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/144",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000218,
+  "number": 142,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-15T13:11:47Z",
+  "updated_at": "2026-11-18T02:34:02Z",
+  "closed_at": "2026-11-18T02:34:02Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/142",
+   "merged_at": "2026-11-18T02:34:02Z"
+  }
+ },
+ {
+  "id": 4000000219,
+  "number": 143,
+  "title": "Fix empty page",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-16T12:59:52Z",
+  "updated_at": "2026-11-16T16:40:01Z",
+  "closed_at": "2026-11-16T16:40:01Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/143",
+   "merged_at": "2026-11-16T16:40:01Z"
+  }
+ },
+ {
+  "id": 4000000217,
+  "number": 141,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-040",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-08T02:13:04Z",
+  "updated_at": "2026-11-12T15:38:23Z",
+  "closed_at": "2026-11-12T15:38:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/141",
+   "merged_at": "2026-11-12T15:38:23Z"
+  }
+ },
+ {
+  "id": 4000000215,
+  "number": 139,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-05T05:56:51Z",
+  "updated_at": "2026-11-10T21:05:53Z",
+  "closed_at": "2026-11-10T21:05:53Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/139",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000216,
+  "number": 140,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-075",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-04T14:35:06Z",
+  "updated_at": "2026-11-06T05:50:35Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser"
+ },
+ {
+  "id": 4000000209,
+  "number": 133,
+  "title": "Old question 2",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-09T03:00:00Z",
+  "updated_at": "2026-10-21T12:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser"
+ },
+ {
+  "id": 4000000213,
+  "number": 137,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-042",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-13T05:26:58Z",
+  "updated_at": "2026-10-16T02:54:36Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/137",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000214,
+  "number": 138,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-13T20:09:10Z",
+  "updated_at": "2026-10-15T03:20:52Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/138",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000212,
+  "number": 136,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-016",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-01T07:59:11Z",
+  "updated_at": "2026-10-03T06:57:21Z",
+  "closed_at": "2026-10-03T06:57:21Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/136",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000208,
+  "number": 132,
+  "title": "Old question 1",
+  "user": {
+   "login": "user-044",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-18T11:00:00Z",
+  "updated_at": "2026-10-01T10:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser"
+ },
+ {
+  "id": 4000000211,
+  "number": 135,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-048",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-09-28T08:36:50Z",
+  "updated_at": "2026-09-30T22:23:47Z",
+  "closed_at": "2026-09-30T22:23:47Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/135",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000210,
+  "number": 134,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-086",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-09-28T18:04:17Z",
+  "updated_at": "2026-09-29T23:50:46Z",
+  "closed_at": "2026-09-29T23:50:46Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/mandi-parser",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/mandi-parser/pulls/134",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000126,
+  "number": 155,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-067",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-12T08:02:37Z",
+  "updated_at": "2026-12-17T03:55:23Z",
+  "closed_at": "2026-12-17T03:55:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/155",
+   "merged_at": "2026-12-17T03:55:23Z"
+  }
+ },
+ {
+  "id": 4000000127,
+  "number": 156,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-12-15T18:30:32Z",
+  "updated_at": "2026-12-17T00:30:32Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000120,
+  "number": 149,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-12T10:08:38Z",
+  "updated_at": "2026-12-14T09:05:03Z",
+  "closed_at": "2026-12-14T09:05:03Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/149",
+   "merged_at": "2026-12-14T09:05:03Z"
+  }
+ },
+ {
+  "id": 4000000123,
+  "number": 152,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-064",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-10T15:14:00Z",
+  "updated_at": "2026-12-10T21:14:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000121,
+  "number": 150,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-12-08T19:02:38Z",
+  "updated_at": "2026-12-10T08:02:38Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/150",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000125,
+  "number": 154,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-080",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-12-07T12:18:05Z",
+  "updated_at": "2026-12-09T09:18:05Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/154",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000122,
+  "number": 151,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 0,
+  "created_at": "2026-12-07T18:58:28Z",
+  "updated_at": "2026-12-07T18:58:28Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/151",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000124,
+  "number": 153,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-008",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-07T05:35:40Z",
+  "updated_at": "2026-12-07T08:58:33Z",
+  "closed_at": "2026-12-07T08:58:33Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000118,
+  "number": 147,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-03T03:34:13Z",
+  "updated_at": "2026-12-06T13:30:55Z",
+  "closed_at": "2026-12-05T19:34:49Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000119,
+  "number": 148,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-12-01T23:48:23Z",
+  "updated_at": "2026-12-01T23:48:23Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000117,
+  "number": 146,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-087",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-11-30T19:31:56Z",
+  "updated_at": "2026-11-30T19:31:56Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000115,
+  "number": 144,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-11-29T22:43:10Z",
+  "updated_at": "2026-11-29T22:43:10Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000116,
+  "number": 145,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-26T14:40:47Z",
+  "updated_at": "2026-11-28T10:40:47Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000113,
+  "number": 142,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-27T01:31:41Z",
+  "updated_at": "2026-11-28T06:35:32Z",
+  "closed_at": "2026-11-28T00:54:03Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/142",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000114,
+  "number": 143,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-055",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-11-26T11:09:28Z",
+  "updated_at": "2026-11-26T11:09:28Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000112,
+  "number": 141,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-020",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-17T03:57:33Z",
+  "updated_at": "2026-11-19T21:34:44Z",
+  "closed_at": "2026-11-19T21:34:44Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000111,
+  "number": 140,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-045",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-10T16:07:13Z",
+  "updated_at": "2026-11-18T18:25:16Z",
+  "closed_at": "2026-11-18T18:25:16Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000107,
+  "number": 136,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-074",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-04T04:45:01Z",
+  "updated_at": "2026-11-15T02:27:34Z",
+  "closed_at": "2026-11-15T02:27:34Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000109,
+  "number": 138,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-11-12T11:56:01Z",
+  "updated_at": "2026-11-12T14:09:49Z",
+  "closed_at": "2026-11-12T14:09:49Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/138",
+   "merged_at": "2026-11-12T14:09:49Z"
+  }
+ },
+ {
+  "id": 4000000110,
+  "number": 139,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-10T19:08:29Z",
+  "updated_at": "2026-11-11T13:42:23Z",
+  "closed_at": "2026-11-11T13:42:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/139",
+   "merged_at": "2026-11-11T13:42:23Z"
+  }
+ },
+ {
+  "id": 4000000108,
+  "number": 137,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-020",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-08T01:28:04Z",
+  "updated_at": "2026-11-09T18:28:04Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000105,
+  "number": 134,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-11-06T08:32:31Z",
+  "updated_at": "2026-11-06T13:25:01Z",
+  "closed_at": "2026-11-06T13:25:01Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/134",
+   "merged_at": "2026-11-06T13:25:01Z"
+  }
+ },
+ {
+  "id": 4000000106,
+  "number": 135,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-04T17:36:49Z",
+  "updated_at": "2026-11-05T09:36:49Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/135",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000103,
+  "number": 132,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-066",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-01T19:26:23Z",
+  "updated_at": "2026-11-04T09:14:27Z",
+  "closed_at": "2026-11-04T02:52:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/132",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000104,
+  "number": 133,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-012",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-27T02:18:11Z",
+  "updated_at": "2026-10-31T22:46:27Z",
+  "closed_at": "2026-10-31T22:46:27Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000097,
+  "number": 126,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-16T23:54:07Z",
+  "updated_at": "2026-10-27T10:29:59Z",
+  "closed_at": "2026-10-27T10:29:59Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000100,
+  "number": 129,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-070",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-25T13:24:50Z",
+  "updated_at": "2026-10-26T17:55:04Z",
+  "closed_at": "2026-10-26T17:55:04Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000101,
+  "number": 130,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-035",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 0,
+  "created_at": "2026-10-24T13:19:50Z",
+  "updated_at": "2026-10-24T13:19:50Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000099,
+  "number": 128,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-001",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-22T03:54:23Z",
+  "updated_at": "2026-10-23T21:54:23Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/128",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000102,
+  "number": 131,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-062",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-21T18:57:49Z",
+  "updated_at": "2026-10-22T10:57:49Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000090,
+  "number": 119,
+  "title": "Old question 2",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-09T03:00:00Z",
+  "updated_at": "2026-10-21T00:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000095,
+  "number": 124,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-051",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-11T17:38:40Z",
+  "updated_at": "2026-10-16T20:34:12Z",
+  "closed_at": "2026-10-16T20:34:12Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/124",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000098,
+  "number": 127,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-10-16T08:56:28Z",
+  "updated_at": "2026-10-16T08:56:28Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000096,
+  "number": 125,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-09T04:01:25Z",
+  "updated_at": "2026-10-12T01:56:33Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000094,
+  "number": 123,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-10-06T15:33:45Z",
+  "updated_at": "2026-10-08T01:33:45Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/kirana-ledger/pulls/123",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000093,
+  "number": 122,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-07T06:59:03Z",
+  "updated_at": "2026-10-07T08:09:03Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000092,
+  "number": 121,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-057",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-03T21:30:41Z",
+  "updated_at": "2026-10-04T03:28:41Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000091,
+  "number": 120,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-10-03T18:28:48Z",
+  "updated_at": "2026-10-03T18:28:48Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000089,
+  "number": 118,
+  "title": "Old question 1",
+  "user": {
+   "login": "user-057",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-18T03:00:00Z",
+  "updated_at": "2026-10-01T05:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/kirana-ledger"
+ },
+ {
+  "id": 4000000085,
+  "number": 188,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-033",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-18T12:10:27Z",
+  "updated_at": "2026-12-19T21:44:31Z",
+  "closed_at": "2026-12-19T06:17:58Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000081,
+  "number": 184,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-061",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-17T22:33:06Z",
+  "updated_at": "2026-12-19T16:33:06Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/184",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000088,
+  "number": 191,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-12-18T00:19:42Z",
+  "updated_at": "2026-12-19T16:18:03Z",
+  "closed_at": "2026-12-19T16:18:03Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/191",
+   "merged_at": "2026-12-19T16:18:03Z"
+  }
+ },
+ {
+  "id": 4000000084,
+  "number": 187,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-18T20:35:23Z",
+  "updated_at": "2026-12-19T06:08:32Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/187",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000082,
+  "number": 185,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-12-17T08:30:09Z",
+  "updated_at": "2026-12-19T03:06:07Z",
+  "closed_at": "2026-12-19T03:06:07Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/185",
+   "merged_at": "2026-12-19T03:06:07Z"
+  }
+ },
+ {
+  "id": 4000000080,
+  "number": 183,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-12-16T10:58:27Z",
+  "updated_at": "2026-12-18T22:35:38Z",
+  "closed_at": "2026-12-18T22:35:38Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/183",
+   "merged_at": "2026-12-18T22:35:38Z"
+  }
+ },
+ {
+  "id": 4000000086,
+  "number": 189,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-12-18T00:39:04Z",
+  "updated_at": "2026-12-18T00:39:04Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000087,
+  "number": 190,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-033",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-15T02:07:24Z",
+  "updated_at": "2026-12-16T06:54:27Z",
+  "closed_at": "2026-12-16T06:54:27Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/190",
+   "merged_at": "2026-12-16T06:54:27Z"
+  }
+ },
+ {
+  "id": 4000000076,
+  "number": 179,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-052",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-12-11T14:26:30Z",
+  "updated_at": "2026-12-16T05:32:59Z",
+  "closed_at": "2026-12-16T05:32:59Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000083,
+  "number": 186,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-004",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-14T19:44:30Z",
+  "updated_at": "2026-12-15T11:56:11Z",
+  "closed_at": "2026-12-15T11:56:11Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000079,
+  "number": 182,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-033",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-12-12T02:20:00Z",
+  "updated_at": "2026-12-14T23:12:24Z",
+  "closed_at": "2026-12-14T23:12:24Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000071,
+  "number": 174,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-029",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-12T03:01:01Z",
+  "updated_at": "2026-12-13T14:57:25Z",
+  "closed_at": "2026-12-13T12:21:04Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/174",
+   "merged_at": "2026-12-13T12:21:04Z"
+  }
+ },
+ {
+  "id": 4000000078,
+  "number": 181,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-12-13T01:15:55Z",
+  "updated_at": "2026-12-13T01:15:55Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000075,
+  "number": 178,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-068",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-12-10T22:05:13Z",
+  "updated_at": "2026-12-11T00:43:03Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/178",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000074,
+  "number": 177,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-09T07:26:49Z",
+  "updated_at": "2026-12-10T13:25:22Z",
+  "closed_at": "2026-12-10T13:25:22Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000072,
+  "number": 175,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-041",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-08T10:03:30Z",
+  "updated_at": "2026-12-10T02:53:42Z",
+  "closed_at": "2026-12-10T02:53:42Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/175",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000073,
+  "number": 176,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-071",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-08T12:44:58Z",
+  "updated_at": "2026-12-09T15:50:30Z",
+  "closed_at": "2026-12-09T15:50:30Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/176",
+   "merged_at": "2026-12-09T15:50:30Z"
+  }
+ },
+ {
+  "id": 4000000077,
+  "number": 180,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-083",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-12-07T17:53:28Z",
+  "updated_at": "2026-12-08T18:49:57Z",
+  "closed_at": "2026-12-08T04:57:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000066,
+  "number": 169,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-012",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-04T22:16:05Z",
+  "updated_at": "2026-12-06T23:24:01Z",
+  "closed_at": "2026-12-06T23:24:01Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/169",
+   "merged_at": "2026-12-06T23:24:01Z"
+  }
+ },
+ {
+  "id": 4000000068,
+  "number": 171,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-045",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-12-04T04:09:00Z",
+  "updated_at": "2026-12-05T22:50:15Z",
+  "closed_at": "2026-12-05T22:50:15Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000064,
+  "number": 167,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-037",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-03T01:06:34Z",
+  "updated_at": "2026-12-05T00:03:07Z",
+  "closed_at": "2026-12-05T00:03:07Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000065,
+  "number": 168,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-12-04T00:49:38Z",
+  "updated_at": "2026-12-04T00:49:38Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000070,
+  "number": 173,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-027",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-12-02T21:25:53Z",
+  "updated_at": "2026-12-03T15:22:16Z",
+  "closed_at": "2026-12-03T15:22:16Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000067,
+  "number": 170,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-054",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-12-01T07:51:48Z",
+  "updated_at": "2026-12-02T11:54:04Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000054,
+  "number": 157,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-064",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 4,
+  "created_at": "2026-11-29T13:02:35Z",
+  "updated_at": "2026-12-01T01:22:35Z",
+  "closed_at": "2026-11-30T13:15:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/157",
+   "merged_at": "2026-11-30T13:15:50Z"
+  }
+ },
+ {
+  "id": 4000000069,
+  "number": 172,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-30T11:04:17Z",
+  "updated_at": "2026-11-30T15:34:36Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000063,
+  "number": 166,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-28T03:24:30Z",
+  "updated_at": "2026-11-29T21:21:52Z",
+  "closed_at": "2026-11-29T21:21:52Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/166",
+   "merged_at": "2026-11-29T21:21:52Z"
+  }
+ },
+ {
+  "id": 4000000053,
+  "number": 156,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-28T20:49:07Z",
+  "updated_at": "2026-11-28T22:08:26Z",
+  "closed_at": "2026-11-28T22:08:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/156",
+   "merged_at": "2026-11-28T22:08:26Z"
+  }
+ },
+ {
+  "id": 4000000057,
+  "number": 160,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-048",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-28T06:04:50Z",
+  "updated_at": "2026-11-28T11:36:17Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000058,
+  "number": 161,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-27T22:45:36Z",
+  "updated_at": "2026-11-28T04:33:02Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000061,
+  "number": 164,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-27T17:21:15Z",
+  "updated_at": "2026-11-27T17:21:15Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000062,
+  "number": 165,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-016",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-26T23:27:04Z",
+  "updated_at": "2026-11-27T09:23:18Z",
+  "closed_at": "2026-11-27T09:23:18Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/165",
+   "merged_at": "2026-11-27T09:23:18Z"
+  }
+ },
+ {
+  "id": 4000000055,
+  "number": 158,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-030",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-25T17:36:04Z",
+  "updated_at": "2026-11-27T02:59:41Z",
+  "closed_at": "2026-11-27T02:59:41Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000060,
+  "number": 163,
+  "title": "Fix empty page",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-11-23T08:42:55Z",
+  "updated_at": "2026-11-26T19:01:23Z",
+  "closed_at": "2026-11-26T19:01:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/163",
+   "merged_at": "2026-11-26T19:01:23Z"
+  }
+ },
+ {
+  "id": 4000000059,
+  "number": 162,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-031",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-24T23:26:35Z",
+  "updated_at": "2026-11-26T16:47:30Z",
+  "closed_at": "2026-11-26T16:47:30Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000050,
+  "number": 153,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-22T19:39:20Z",
+  "updated_at": "2026-11-26T13:22:37Z",
+  "closed_at": "2026-11-26T13:22:37Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/153",
+   "merged_at": "2026-11-26T13:22:37Z"
+  }
+ },
+ {
+  "id": 4000000056,
+  "number": 159,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-24T05:04:26Z",
+  "updated_at": "2026-11-24T15:57:31Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000052,
+  "number": 155,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-045",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-21T03:40:09Z",
+  "updated_at": "2026-11-23T08:30:30Z",
+  "closed_at": "2026-11-23T08:30:30Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/155",
+   "merged_at": "2026-11-23T08:30:30Z"
+  }
+ },
+ {
+  "id": 4000000051,
+  "number": 154,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-035",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-18T05:15:29Z",
+  "updated_at": "2026-11-19T13:34:34Z",
+  "closed_at": "2026-11-18T18:31:43Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000049,
+  "number": 152,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 0,
+  "created_at": "2026-11-19T07:31:45Z",
+  "updated_at": "2026-11-19T07:31:45Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000048,
+  "number": 151,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-17T05:02:46Z",
+  "updated_at": "2026-11-17T16:51:31Z",
+  "closed_at": "2026-11-17T16:51:31Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/151",
+   "merged_at": "2026-11-17T16:51:31Z"
+  }
+ },
+ {
+  "id": 4000000047,
+  "number": 150,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-14T03:22:51Z",
+  "updated_at": "2026-11-15T11:33:53Z",
+  "closed_at": "2026-11-14T18:13:30Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/150",
+   "merged_at": "2026-11-14T18:13:30Z"
+  }
+ },
+ {
+  "id": 4000000046,
+  "number": 149,
+  "title": "Fix empty page",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-11-12T17:57:00Z",
+  "updated_at": "2026-11-14T03:57:00Z",
+  "closed_at": "2026-11-13T14:30:57Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/149",
+   "merged_at": "2026-11-13T14:30:57Z"
+  }
+ },
+ {
+  "id": 4000000040,
+  "number": 143,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-007",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-08T17:22:33Z",
+  "updated_at": "2026-11-10T17:18:26Z",
+  "closed_at": "2026-11-10T17:18:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000039,
+  "number": 142,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-08T13:17:14Z",
+  "updated_at": "2026-11-09T23:34:34Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000036,
+  "number": 139,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-063",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-07T17:07:58Z",
+  "updated_at": "2026-11-08T20:11:22Z",
+  "closed_at": "2026-11-08T20:11:22Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000041,
+  "number": 144,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-025",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-07T21:22:43Z",
+  "updated_at": "2026-11-08T15:22:43Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000044,
+  "number": 147,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-071",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-05T13:39:12Z",
+  "updated_at": "2026-11-07T08:37:00Z",
+  "closed_at": "2026-11-07T08:37:00Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/147",
+   "merged_at": "2026-11-07T08:37:00Z"
+  }
+ },
+ {
+  "id": 4000000038,
+  "number": 141,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-022",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-11-04T06:00:36Z",
+  "updated_at": "2026-11-07T04:54:56Z",
+  "closed_at": "2026-11-07T04:54:56Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/141",
+   "merged_at": "2026-11-07T04:54:56Z"
+  }
+ },
+ {
+  "id": 4000000043,
+  "number": 146,
+  "title": "Fix slow export",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-05T00:25:48Z",
+  "updated_at": "2026-11-06T22:25:48Z",
+  "closed_at": "2026-11-05T07:49:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/146",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000037,
+  "number": 140,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-067",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-03T14:03:58Z",
+  "updated_at": "2026-11-06T09:53:06Z",
+  "closed_at": "2026-11-06T09:53:06Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/140",
+   "merged_at": "2026-11-06T09:53:06Z"
+  }
+ },
+ {
+  "id": 4000000045,
+  "number": 148,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-11-05T10:31:19Z",
+  "updated_at": "2026-11-06T09:31:19Z",
+  "closed_at": "2026-11-05T12:14:54Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/148",
+   "merged_at": "2026-11-05T12:14:54Z"
+  }
+ },
+ {
+  "id": 4000000033,
+  "number": 136,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-037",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-11-01T10:20:46Z",
+  "updated_at": "2026-11-05T00:51:21Z",
+  "closed_at": "2026-11-05T00:51:21Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000026,
+  "number": 129,
+  "title": "Bug: slow export",
+  "user": {
+   "login": "user-003",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-11-01T04:59:04Z",
+  "updated_at": "2026-11-04T22:13:32Z",
+  "closed_at": "2026-11-04T22:13:32Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000042,
+  "number": 145,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-11-03T20:38:57Z",
+  "updated_at": "2026-11-03T20:38:57Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000032,
+  "number": 135,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-044",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-01T19:59:45Z",
+  "updated_at": "2026-11-03T11:33:20Z",
+  "closed_at": "2026-11-03T11:33:20Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/135",
+   "merged_at": "2026-11-03T11:33:20Z"
+  }
+ },
+ {
+  "id": 4000000028,
+  "number": 131,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-055",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-11-01T03:19:32Z",
+  "updated_at": "2026-11-02T17:19:32Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000035,
+  "number": 138,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "user-081",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-11-01T18:57:46Z",
+  "updated_at": "2026-11-02T04:14:46Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/138",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000031,
+  "number": 134,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-007",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-11-01T20:17:42Z",
+  "updated_at": "2026-11-01T23:17:50Z",
+  "closed_at": "2026-11-01T23:17:50Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000030,
+  "number": 133,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-30T17:25:45Z",
+  "updated_at": "2026-11-01T01:33:06Z",
+  "closed_at": "2026-11-01T01:33:06Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/133",
+   "merged_at": "2026-11-01T01:33:06Z"
+  }
+ },
+ {
+  "id": 4000000034,
+  "number": 137,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-31T03:12:44Z",
+  "updated_at": "2026-10-31T03:12:44Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000027,
+  "number": 130,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "user-067",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-29T12:59:50Z",
+  "updated_at": "2026-10-30T14:59:50Z",
+  "closed_at": "2026-10-30T02:56:58Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/130",
+   "merged_at": "2026-10-30T02:56:58Z"
+  }
+ },
+ {
+  "id": 4000000029,
+  "number": 132,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-025",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-28T07:01:30Z",
+  "updated_at": "2026-10-30T03:02:28Z",
+  "closed_at": "2026-10-30T03:02:28Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/132",
+   "merged_at": "2026-10-30T03:02:28Z"
+  }
+ },
+ {
+  "id": 4000000024,
+  "number": 127,
+  "title": "Fix date parsing",
+  "user": {
+   "login": "user-089",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "CONTRIBUTOR",
+  "comments": 3,
+  "created_at": "2026-10-25T13:45:50Z",
+  "updated_at": "2026-10-27T05:34:54Z",
+  "closed_at": "2026-10-27T05:34:54Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/127",
+   "merged_at": "2026-10-27T05:34:54Z"
+  }
+ },
+ {
+  "id": 4000000023,
+  "number": 126,
+  "title": "Fix crash on start",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 0,
+  "created_at": "2026-10-23T00:22:56Z",
+  "updated_at": "2026-10-24T13:56:43Z",
+  "closed_at": "2026-10-24T13:56:43Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/126",
+   "merged_at": "2026-10-24T13:56:43Z"
+  }
+ },
+ {
+  "id": 4000000025,
+  "number": 128,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "user-019",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-22T12:02:12Z",
+  "updated_at": "2026-10-23T19:02:12Z",
+  "closed_at": "2026-10-23T12:48:21Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/128",
+   "merged_at": "2026-10-23T12:48:21Z"
+  }
+ },
+ {
+  "id": 4000000016,
+  "number": 119,
+  "title": "Bug: empty page",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-18T06:38:42Z",
+  "updated_at": "2026-10-22T10:53:56Z",
+  "closed_at": "2026-10-22T10:53:56Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000002,
+  "number": 105,
+  "title": "Old question 2",
+  "user": {
+   "login": "user-009",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-09T07:00:00Z",
+  "updated_at": "2026-10-21T07:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000010,
+  "number": 113,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-066",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-16T02:11:58Z",
+  "updated_at": "2026-10-19T05:27:55Z",
+  "closed_at": "2026-10-19T05:27:55Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000020,
+  "number": 123,
+  "title": "Fix empty page",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-10-17T03:18:44Z",
+  "updated_at": "2026-10-18T12:28:21Z",
+  "closed_at": "2026-10-18T12:28:21Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/123",
+   "merged_at": "2026-10-18T12:28:21Z"
+  }
+ },
+ {
+  "id": 4000000012,
+  "number": 115,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-061",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-16T02:43:42Z",
+  "updated_at": "2026-10-18T03:10:57Z",
+  "closed_at": "2026-10-18T03:10:57Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000019,
+  "number": 122,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-019",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-15T04:06:27Z",
+  "updated_at": "2026-10-18T02:26:18Z",
+  "closed_at": "2026-10-18T02:26:18Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000015,
+  "number": 118,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-17T19:51:28Z",
+  "updated_at": "2026-10-17T19:51:28Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000006,
+  "number": 109,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-055",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-11T14:33:52Z",
+  "updated_at": "2026-10-17T03:41:13Z",
+  "closed_at": "2026-10-17T03:41:13Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000017,
+  "number": 120,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-14T08:02:40Z",
+  "updated_at": "2026-10-16T18:54:11Z",
+  "closed_at": "2026-10-16T18:54:11Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000022,
+  "number": 125,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "CONTRIBUTOR",
+  "comments": 2,
+  "created_at": "2026-10-14T16:26:35Z",
+  "updated_at": "2026-10-16T16:08:17Z",
+  "closed_at": "2026-10-16T16:08:17Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000011,
+  "number": 114,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-031",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-10-15T09:08:49Z",
+  "updated_at": "2026-10-16T01:46:10Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000018,
+  "number": 121,
+  "title": "Bug: wrong total",
+  "user": {
+   "login": "user-076",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-13T21:12:14Z",
+  "updated_at": "2026-10-15T07:14:26Z",
+  "closed_at": "2026-10-15T07:14:26Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000014,
+  "number": 117,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "OWNER",
+  "comments": 1,
+  "created_at": "2026-10-12T13:52:34Z",
+  "updated_at": "2026-10-14T02:37:03Z",
+  "closed_at": "2026-10-14T02:37:03Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/117",
+   "merged_at": "2026-10-14T02:37:03Z"
+  }
+ },
+ {
+  "id": 4000000013,
+  "number": 116,
+  "title": "Fix empty page",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-13T20:52:06Z",
+  "updated_at": "2026-10-14T01:52:52Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/116",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000021,
+  "number": 124,
+  "title": "Fix timeout on retry",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 0,
+  "created_at": "2026-10-13T03:30:49Z",
+  "updated_at": "2026-10-13T03:30:49Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/124",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000009,
+  "number": 112,
+  "title": "Bug: date parsing",
+  "user": {
+   "login": "user-016",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-10T21:43:50Z",
+  "updated_at": "2026-10-11T23:27:20Z",
+  "closed_at": "2026-10-11T18:52:23Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000008,
+  "number": 111,
+  "title": "Fix docs typo",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": null,
+  "author_association": "MEMBER",
+  "comments": 1,
+  "created_at": "2026-10-06T15:46:27Z",
+  "updated_at": "2026-10-07T18:30:10Z",
+  "closed_at": "2026-10-07T18:30:10Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/111",
+   "merged_at": "2026-10-07T18:30:10Z"
+  }
+ },
+ {
+  "id": 4000000007,
+  "number": 110,
+  "title": "Fix wrong total",
+  "user": {
+   "login": "user-042",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "comments": 1,
+  "created_at": "2026-10-05T19:22:17Z",
+  "updated_at": "2026-10-06T01:37:36Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue",
+  "pull_request": {
+   "url": "https://api.github.com/repos/wb-synth/chai-queue/pulls/110",
+   "merged_at": null
+  }
+ },
+ {
+  "id": 4000000003,
+  "number": 106,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-014",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-10-04T02:36:34Z",
+  "updated_at": "2026-10-05T19:36:34Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000003,
+  "number": 106,
+  "title": "Bug: crash on start",
+  "user": {
+   "login": "user-014",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 2,
+  "created_at": "2026-10-04T02:36:34Z",
+  "updated_at": "2026-10-05T16:36:34Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000005,
+  "number": 108,
+  "title": "Bug: timeout on retry",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 3,
+  "created_at": "2026-09-29T19:34:43Z",
+  "updated_at": "2026-10-02T18:17:10Z",
+  "closed_at": "2026-10-02T18:17:10Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000004,
+  "number": 107,
+  "title": "Bug: docs typo",
+  "user": {
+   "login": "user-030",
+   "type": "User"
+  },
+  "state": "closed",
+  "state_reason": "completed",
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-09-29T18:49:06Z",
+  "updated_at": "2026-10-01T23:35:17Z",
+  "closed_at": "2026-10-01T23:35:17Z",
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ },
+ {
+  "id": 4000000001,
+  "number": 104,
+  "title": "Old question 1",
+  "user": {
+   "login": "user-010",
+   "type": "User"
+  },
+  "state": "open",
+  "state_reason": null,
+  "author_association": "NONE",
+  "comments": 1,
+  "created_at": "2026-08-18T03:00:00Z",
+  "updated_at": "2026-10-01T21:00:00Z",
+  "closed_at": null,
+  "repository_url": "https://api.github.com/repos/wb-synth/chai-queue"
+ }
+]

@@ -1,0 +1,1650 @@
+[
+ {
+  "number": 95,
+  "title": "Prices missing for Kurnool APMC on 29 Oct",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-31T13:26:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 94,
+  "title": "Rank ties the same way in every report",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-31T02:54:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 93,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-30T04:43:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 92,
+  "title": "Rerunning 28 Oct doubles the rows",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-29T04:49:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 91,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-28T20:26:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 90,
+  "title": "Add a freshness check for Madanapalli APMC",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-27T22:05:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 89,
+  "title": "README: how to get a data.gov.in API key",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-26T22:58:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 88,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-10-26T05:29:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 87,
+  "title": "Market name with a trailing space splits Kurnool APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-25T19:22:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 86,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-24T23:10:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 85,
+  "title": "Add a freshness check for Madanapalli APMC",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-23T22:34:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 84,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-23T14:38:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 83,
+  "title": "Market name with a trailing space splits Mysuru APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-22T16:48:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 82,
+  "title": "Write the daily file as Parquet, not CSV",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-21T16:34:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 81,
+  "title": "Price for Warangal APMC, 19 Oct is 100 times too high",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-20T17:52:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 80,
+  "title": "Typo in the setup steps for Windows",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-19T23:36:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 79,
+  "title": "Price for Bowenpally APMC, 16 Oct is 100 times too high",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-19T01:16:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 78,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-10-18T15:17:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 77,
+  "title": "Market name with a trailing space splits Madanapalli APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-10-17T21:31:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 76,
+  "title": "Rerunning 12 Oct doubles the rows",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-17T15:54:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 75,
+  "title": "Prices missing for Mysuru APMC on 15 Oct",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-16T22:01:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 74,
+  "title": "Price for Mysuru APMC, 11 Oct is 100 times too high",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-16T01:42:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 73,
+  "title": "Rank ties the same way in every report",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-10-15T07:18:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 72,
+  "title": "Write the daily file as Parquet, not CSV",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-14T22:02:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 71,
+  "title": "Add Telangana to the daily fetch",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-14T02:13:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 70,
+  "title": "Add a freshness check for Bowenpally APMC",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-13T13:08:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 69,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-13T02:15:00Z",
+  "closed_at": "2026-10-18T10:15:00Z"
+ },
+ {
+  "number": 68,
+  "title": "Write the daily file as Parquet, not CSV",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-12T16:08:00Z",
+  "closed_at": "2026-10-18T19:08:00Z"
+ },
+ {
+  "number": 67,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-12T06:15:00Z",
+  "closed_at": "2026-10-17T08:15:00Z"
+ },
+ {
+  "number": 66,
+  "title": "Bowenpally APMC appears twice after the 7 Oct load",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-10-11T08:49:00Z",
+  "closed_at": "2026-10-16T22:49:00Z"
+ },
+ {
+  "number": 65,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-10T23:12:00Z",
+  "closed_at": "2026-10-13T22:12:00Z"
+ },
+ {
+  "number": 64,
+  "title": "Market name with a trailing space splits Warangal APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-10T15:04:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 63,
+  "title": "Price for Mysuru APMC, 9 Oct is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-10T09:43:00Z",
+  "closed_at": "2026-10-17T22:43:00Z"
+ },
+ {
+  "number": 62,
+  "title": "Price for Kolar APMC, 5 Oct is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-10T00:01:00Z",
+  "closed_at": "2026-10-11T14:01:00Z"
+ },
+ {
+  "number": 61,
+  "title": "Typo in the setup steps for Windows",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-09T07:58:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 60,
+  "title": "Prices missing for Bowenpally APMC on 3 Oct",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-10-08T07:02:00Z",
+  "closed_at": "2026-10-13T02:02:00Z"
+ },
+ {
+  "number": 59,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-07T08:31:00Z",
+  "closed_at": "2026-10-08T12:31:00Z"
+ },
+ {
+  "number": 58,
+  "title": "Market name with a trailing space splits Kurnool APMC in two",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "closed_at": "2026-10-11T14:58:00Z"
+ },
+ {
+  "number": 57,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-06T02:32:00Z",
+  "closed_at": "2026-10-08T08:32:00Z"
+ },
+ {
+  "number": 56,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-10-05T18:15:00Z",
+  "closed_at": "2026-10-11T06:15:00Z"
+ },
+ {
+  "number": 55,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-05T05:37:00Z",
+  "closed_at": "2026-10-06T15:37:00Z"
+ },
+ {
+  "number": 54,
+  "title": "Market name with a trailing space splits Kurnool APMC in two",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-10-04T14:51:00Z",
+  "closed_at": "2026-10-07T14:51:00Z"
+ },
+ {
+  "number": 53,
+  "title": "Price for Bowenpally APMC, 29 Sep is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-03T17:30:00Z",
+  "closed_at": "2026-10-11T10:30:00Z"
+ },
+ {
+  "number": 52,
+  "title": "Market name with a trailing space splits Mysuru APMC in two",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-10-03T03:48:00Z",
+  "closed_at": "2026-10-11T10:48:00Z"
+ },
+ {
+  "number": 51,
+  "title": "README: how to get a data.gov.in API key",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-10-02T18:56:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 50,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-10-02T08:52:00Z",
+  "closed_at": "2026-10-09T17:52:00Z"
+ },
+ {
+  "number": 49,
+  "title": "Prices missing for Madanapalli APMC on 28 Sep",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-10-01T13:07:00Z",
+  "closed_at": "2026-10-09T05:07:00Z"
+ },
+ {
+  "number": 48,
+  "title": "Price for Kurnool APMC, 26 Sep is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-30T23:41:00Z",
+  "closed_at": "2026-10-03T08:41:00Z"
+ },
+ {
+  "number": 47,
+  "title": "Market name with a trailing space splits Bowenpally APMC in two",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-30T10:24:00Z",
+  "closed_at": "2026-10-08T02:24:00Z"
+ },
+ {
+  "number": 46,
+  "title": "Price for Kolar APMC, 26 Sep is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-29T10:42:00Z",
+  "closed_at": "2026-10-02T04:42:00Z"
+ },
+ {
+  "number": 45,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-09-28T16:08:00Z",
+  "closed_at": "2026-10-04T04:08:00Z"
+ },
+ {
+  "number": 44,
+  "title": "Prices missing for Warangal APMC on 27 Sep",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-28T08:05:00Z",
+  "closed_at": "2026-10-02T00:05:00Z"
+ },
+ {
+  "number": 43,
+  "title": "Warangal APMC appears twice after the 24 Sep load",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-27T11:11:00Z",
+  "closed_at": "2026-10-04T11:11:00Z"
+ },
+ {
+  "number": 42,
+  "title": "Rerunning 21 Sep doubles the rows",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-26T19:25:00Z",
+  "closed_at": "2026-10-03T02:25:00Z"
+ },
+ {
+  "number": 41,
+  "title": "Add a freshness check for Bowenpally APMC",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-26T10:10:00Z",
+  "closed_at": "2026-10-04T07:10:00Z"
+ },
+ {
+  "number": 40,
+  "title": "Rerunning 22 Sep doubles the rows",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-09-25T09:25:00Z",
+  "closed_at": "2026-09-26T09:25:00Z"
+ },
+ {
+  "number": 39,
+  "title": "README: how to get a data.gov.in API key",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-25T02:17:00Z",
+  "closed_at": "2026-09-30T19:17:00Z"
+ },
+ {
+  "number": 38,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-24T12:55:00Z",
+  "closed_at": "2026-09-28T10:55:00Z"
+ },
+ {
+  "number": 37,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-23T13:20:00Z",
+  "closed_at": "2026-09-24T00:20:00Z"
+ },
+ {
+  "number": 36,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-09-23T07:05:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 35,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-22T14:26:00Z",
+  "closed_at": "2026-09-29T01:26:00Z"
+ },
+ {
+  "number": 34,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-21T14:21:00Z",
+  "closed_at": "2026-09-29T10:21:00Z"
+ },
+ {
+  "number": 33,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-09-20T15:33:00Z",
+  "closed_at": "2026-09-25T00:33:00Z"
+ },
+ {
+  "number": 32,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-09-19T20:24:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 31,
+  "title": "Rank ties the same way in every report",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-09-18T23:41:00Z",
+  "closed_at": "2026-09-22T08:41:00Z"
+ },
+ {
+  "number": 30,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-18T07:53:00Z",
+  "closed_at": "2026-09-22T09:53:00Z"
+ },
+ {
+  "number": 29,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-17T10:17:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 28,
+  "title": "Rerunning 13 Sep doubles the rows",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-17T04:13:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 27,
+  "title": "Add a freshness check for Warangal APMC",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-16T22:54:00Z",
+  "closed_at": "2026-09-21T04:54:00Z"
+ },
+ {
+  "number": 26,
+  "title": "Rerunning 11 Sep doubles the rows",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-09-16T12:32:00Z",
+  "closed_at": "2026-09-22T15:32:00Z"
+ },
+ {
+  "number": 25,
+  "title": "Market name with a trailing space splits Madanapalli APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-16T07:27:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 24,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 2,
+  "created_at": "2026-09-15T09:49:00Z",
+  "closed_at": "2026-09-16T15:49:00Z"
+ },
+ {
+  "number": 23,
+  "title": "Docs: explain modal price, minimum and maximum",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-14T17:47:00Z",
+  "closed_at": "2026-09-16T11:47:00Z"
+ },
+ {
+  "number": 22,
+  "title": "Add Telangana to the daily fetch",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-14T07:44:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 21,
+  "title": "Sunday volume check raises a false alarm",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-13T06:55:00Z",
+  "closed_at": "2026-09-19T11:55:00Z"
+ },
+ {
+  "number": 20,
+  "title": "Madanapalli APMC appears twice after the 7 Sep load",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-12T19:11:00Z",
+  "closed_at": "2026-09-17T16:11:00Z"
+ },
+ {
+  "number": 19,
+  "title": "Add a freshness check for Kolar APMC",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-12T12:12:00Z",
+  "closed_at": "2026-09-15T23:12:00Z"
+ },
+ {
+  "number": 18,
+  "title": "Add Telangana to the daily fetch",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-11T19:10:00Z",
+  "closed_at": "2026-09-15T05:10:00Z"
+ },
+ {
+  "number": 17,
+  "title": "Price for Bowenpally APMC, 7 Sep is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-11T05:08:00Z",
+  "closed_at": "2026-09-14T05:08:00Z"
+ },
+ {
+  "number": 16,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-10T08:01:00Z",
+  "closed_at": "2026-09-14T00:01:00Z"
+ },
+ {
+  "number": 15,
+  "title": "Price for Mysuru APMC, 7 Sep is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-09T13:38:00Z",
+  "closed_at": "2026-09-11T01:38:00Z"
+ },
+ {
+  "number": 14,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "open",
+  "user": {
+   "login": "practice-meena"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-08T23:17:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 13,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-08T11:56:00Z",
+  "closed_at": "2026-09-13T01:56:00Z"
+ },
+ {
+  "number": 12,
+  "title": "Write the daily file as Parquet, not CSV",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-07T15:31:00Z",
+  "closed_at": "2026-09-09T05:31:00Z"
+ },
+ {
+  "number": 11,
+  "title": "Kolar APMC appears twice after the 6 Sep load",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-07T09:44:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 10,
+  "title": "Add a freshness check for Warangal APMC",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-06T12:52:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 9,
+  "title": "Add a freshness check for Kolar APMC",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-05T21:37:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 8,
+  "title": "Retry the fetch when the API answers 429",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 0,
+  "created_at": "2026-09-05T15:30:00Z",
+  "closed_at": "2026-09-11T14:30:00Z"
+ },
+ {
+  "number": 7,
+  "title": "Add Telangana to the daily fetch",
+  "state": "open",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "enhancement"
+   }
+  ],
+  "comments": 3,
+  "created_at": "2026-09-05T02:43:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 6,
+  "title": "Rank ties the same way in every report",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   }
+  ],
+  "comments": 4,
+  "created_at": "2026-09-04T17:38:00Z",
+  "closed_at": "2026-09-10T03:38:00Z"
+ },
+ {
+  "number": 5,
+  "title": "Typo in the setup steps for Windows",
+  "state": "closed",
+  "user": {
+   "login": "practice-asha"
+  },
+  "labels": [
+   {
+    "name": "docs"
+   },
+   {
+    "name": "good first issue"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-04T11:37:00Z",
+  "closed_at": "2026-09-05T15:37:00Z"
+ },
+ {
+  "number": 4,
+  "title": "Market name with a trailing space splits Madanapalli APMC in two",
+  "state": "open",
+  "user": {
+   "login": "practice-ravi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 5,
+  "created_at": "2026-09-03T14:22:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 3,
+  "title": "Price for Madanapalli APMC, 30 Aug is 100 times too high",
+  "state": "closed",
+  "user": {
+   "login": "practice-farhan"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "created_at": "yesterday",
+  "closed_at": "2026-09-03T19:00:00Z"
+ },
+ {
+  "number": 2,
+  "title": "Bowenpally APMC appears twice after the 31 Aug load",
+  "state": "open",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 6,
+  "created_at": "2026-09-02T19:27:00Z",
+  "closed_at": null
+ },
+ {
+  "number": 1,
+  "title": "Market name with a trailing space splits Mysuru APMC in two",
+  "state": "closed",
+  "user": {
+   "login": "practice-lakshmi"
+  },
+  "labels": [
+   {
+    "name": "bug"
+   },
+   {
+    "name": "data"
+   }
+  ],
+  "comments": 1,
+  "created_at": "2026-09-02T01:21:00Z",
+  "closed_at": "2026-09-07T16:21:00Z"
+ }
+]

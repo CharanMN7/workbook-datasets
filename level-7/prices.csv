@@ -1,0 +1,5 @@
+model,valid_from,valid_to,usd_per_m_input,usd_per_m_cached_input,usd_per_m_output
+saaral-lite-2026-10-01,2026-10-01,,0.2,0.02,0.8
+saaral-pro-2026-09-15,2026-09-15,2026-11-16,1.0,0.1,4.0
+saaral-pro-2026-09-15,2026-11-16,,1.25,0.125,5.0
+saaral-embed-2026-06-01,2026-06-01,,0.02,0.02,0.0

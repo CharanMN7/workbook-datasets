@@ -1,0 +1,37 @@
+# The data.gov.in mandi price history feed, as the mandi pipeline relies on it.
+# Open Data Contract Standard (ODCS) v3.2.0 shape, cut down to what session 4.2 checks.
+# data.gov.in hasn't signed this: it records what our pipeline expects, and who to call.
+apiVersion: v3.2.0
+kind: DataContract
+id: mandi-prices-history
+name: mandi_prices
+version: 1.0.0
+status: active
+description:
+  purpose: Daily wholesale prices from data.gov.in resource 35985678-0d79-46b4-9ed6-6f13308a1d24, one CSV file per state per day.
+team:
+  name: mandi-pipeline
+  members:
+    - username: you
+      role: Owner
+schema:
+  - name: mandi_prices
+    physicalType: file
+    dataGranularityDescription: One row per market, commodity, variety and grade, for one day.
+    properties:
+      - {name: Arrival_Date, logicalType: date, logicalTypeOptions: {format: dd/MM/yyyy}, required: true, primaryKey: true, primaryKeyPosition: 1}
+      - {name: State, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 2}
+      - {name: District, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 3}
+      - {name: Market, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 4}
+      - {name: Commodity, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 5}
+      - {name: Variety, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 6}
+      - {name: Grade, logicalType: string, required: true, primaryKey: true, primaryKeyPosition: 7}
+      - {name: Commodity_Code, logicalType: string, required: false}
+      - {name: Min_Price, logicalType: number, required: true}
+      - {name: Max_Price, logicalType: number, required: true}
+      - {name: Modal_Price, logicalType: number, required: true}
+slaProperties:
+  - property: latency
+    value: 2
+    unit: d
+    element: mandi_prices.Arrival_Date

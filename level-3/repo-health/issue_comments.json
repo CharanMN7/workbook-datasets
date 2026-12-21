@@ -1,0 +1,3764 @@
+[
+ {
+  "id": 9000000001,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/104",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-01T21:00:00Z",
+  "updated_at": "2026-10-01T21:00:00Z"
+ },
+ {
+  "id": 9000000002,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/105",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-21T07:00:00Z",
+  "updated_at": "2026-10-21T07:00:00Z"
+ },
+ {
+  "id": 9000000003,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/106",
+  "user": {
+   "login": "user-051",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-05T19:36:34Z",
+  "updated_at": "2026-10-05T19:36:34Z"
+ },
+ {
+  "id": 9000000004,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/106",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-04T03:51:11Z",
+  "updated_at": "2026-10-04T03:51:11Z"
+ },
+ {
+  "id": 9000000005,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/106",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-04T10:51:11Z",
+  "updated_at": "2026-10-04T10:51:11Z"
+ },
+ {
+  "id": 9000000006,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/107",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-09-29T19:15:32Z",
+  "updated_at": "2026-09-29T19:15:32Z"
+ },
+ {
+  "id": 9000000007,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/108",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-09-30T04:13:43Z",
+  "updated_at": "2026-09-30T04:13:43Z"
+ },
+ {
+  "id": 9000000008,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/108",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-09-29T21:24:34Z",
+  "updated_at": "2026-09-29T21:24:34Z"
+ },
+ {
+  "id": 9000000009,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/108",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-09-30T19:24:34Z",
+  "updated_at": "2026-09-30T19:24:34Z"
+ },
+ {
+  "id": 9000000010,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/109",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-12T02:52:02Z",
+  "updated_at": "2026-10-12T02:52:02Z"
+ },
+ {
+  "id": 9000000011,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/110",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-06T01:37:36Z",
+  "updated_at": "2026-10-06T01:37:36Z"
+ },
+ {
+  "id": 9000000012,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/111",
+  "user": {
+   "login": "user-073",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-07T02:46:27Z",
+  "updated_at": "2026-10-07T02:46:27Z"
+ },
+ {
+  "id": 9000000013,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/112",
+  "user": {
+   "login": "user-016",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-11T01:50:50Z",
+  "updated_at": "2026-10-11T01:50:50Z"
+ },
+ {
+  "id": 9000000014,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/112",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-11T01:27:20Z",
+  "updated_at": "2026-10-11T01:27:20Z"
+ },
+ {
+  "id": 9000000015,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/112",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-11T23:27:20Z",
+  "updated_at": "2026-10-11T23:27:20Z"
+ },
+ {
+  "id": 9000000016,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/113",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-16T14:11:58Z",
+  "updated_at": "2026-10-16T14:11:58Z"
+ },
+ {
+  "id": 9000000017,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/113",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-16T02:13:39Z",
+  "updated_at": "2026-10-16T02:13:39Z"
+ },
+ {
+  "id": 9000000018,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/114",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-16T01:46:10Z",
+  "updated_at": "2026-10-16T01:46:10Z"
+ },
+ {
+  "id": 9000000019,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/115",
+  "user": {
+   "login": "user-061",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-10-16T08:20:42Z",
+  "updated_at": "2026-10-16T08:20:42Z"
+ },
+ {
+  "id": 9000000020,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/115",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-16T03:32:08Z",
+  "updated_at": "2026-10-16T03:32:08Z"
+ },
+ {
+  "id": 9000000021,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/116",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-14T01:52:52Z",
+  "updated_at": "2026-10-14T01:52:52Z"
+ },
+ {
+  "id": 9000000022,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/117",
+  "user": {
+   "login": "user-009",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-12T23:52:34Z",
+  "updated_at": "2026-10-12T23:52:34Z"
+ },
+ {
+  "id": 9000000023,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/119",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-18T11:19:34Z",
+  "updated_at": "2026-10-18T11:19:34Z"
+ },
+ {
+  "id": 9000000024,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/119",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-19T03:19:34Z",
+  "updated_at": "2026-10-19T03:19:34Z"
+ },
+ {
+  "id": 9000000025,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/120",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-14T10:42:40Z",
+  "updated_at": "2026-10-14T10:42:40Z"
+ },
+ {
+  "id": 9000000026,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/120",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-14T19:46:42Z",
+  "updated_at": "2026-10-14T19:46:42Z"
+ },
+ {
+  "id": 9000000027,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/121",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-13T22:22:17Z",
+  "updated_at": "2026-10-13T22:22:17Z"
+ },
+ {
+  "id": 9000000028,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/121",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-14T06:22:17Z",
+  "updated_at": "2026-10-14T06:22:17Z"
+ },
+ {
+  "id": 9000000029,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/122",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-15T16:12:53Z",
+  "updated_at": "2026-10-15T16:12:53Z"
+ },
+ {
+  "id": 9000000030,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/123",
+  "user": {
+   "login": "user-027",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-18T10:18:44Z",
+  "updated_at": "2026-10-18T10:18:44Z"
+ },
+ {
+  "id": 9000000031,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/125",
+  "user": {
+   "login": "user-005",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-10-14T20:00:35Z",
+  "updated_at": "2026-10-14T20:00:35Z"
+ },
+ {
+  "id": 9000000032,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/125",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-15T12:23:02Z",
+  "updated_at": "2026-10-15T12:23:02Z"
+ },
+ {
+  "id": 9000000033,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/127",
+  "user": {
+   "login": "user-089",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-10-25T17:00:50Z",
+  "updated_at": "2026-10-25T17:00:50Z"
+ },
+ {
+  "id": 9000000034,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/127",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-25T21:06:21Z",
+  "updated_at": "2026-10-25T21:06:21Z"
+ },
+ {
+  "id": 9000000035,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/127",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-26T01:06:21Z",
+  "updated_at": "2026-10-26T01:06:21Z"
+ },
+ {
+  "id": 9000000036,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/128",
+  "user": {
+   "login": "user-003",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-23T19:02:12Z",
+  "updated_at": "2026-10-23T19:02:12Z"
+ },
+ {
+  "id": 9000000037,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/128",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-22T15:23:54Z",
+  "updated_at": "2026-10-22T15:23:54Z"
+ },
+ {
+  "id": 9000000038,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/129",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-02T10:59:04Z",
+  "updated_at": "2026-11-02T10:59:04Z"
+ },
+ {
+  "id": 9000000039,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/129",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-01T09:04:08Z",
+  "updated_at": "2026-11-01T09:04:08Z"
+ },
+ {
+  "id": 9000000040,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/129",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-02T04:04:08Z",
+  "updated_at": "2026-11-02T04:04:08Z"
+ },
+ {
+  "id": 9000000041,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/130",
+  "user": {
+   "login": "user-032",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-30T14:59:50Z",
+  "updated_at": "2026-10-30T14:59:50Z"
+ },
+ {
+  "id": 9000000042,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/130",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-29T18:35:18Z",
+  "updated_at": "2026-10-29T18:35:18Z"
+ },
+ {
+  "id": 9000000043,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/130",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-30T11:35:18Z",
+  "updated_at": "2026-10-30T11:35:18Z"
+ },
+ {
+  "id": 9000000044,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/131",
+  "user": {
+   "login": "user-055",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-02T17:19:32Z",
+  "updated_at": "2026-11-02T17:19:32Z"
+ },
+ {
+  "id": 9000000045,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/131",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-01T03:34:24Z",
+  "updated_at": "2026-11-01T03:34:24Z"
+ },
+ {
+  "id": 9000000046,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/132",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-28T10:13:38Z",
+  "updated_at": "2026-10-28T10:13:38Z"
+ },
+ {
+  "id": 9000000047,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/132",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-29T14:13:38Z",
+  "updated_at": "2026-10-29T14:13:38Z"
+ },
+ {
+  "id": 9000000048,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/133",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-31T09:45:51Z",
+  "updated_at": "2026-10-31T09:45:51Z"
+ },
+ {
+  "id": 9000000049,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/134",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-01T20:44:02Z",
+  "updated_at": "2026-11-01T20:44:02Z"
+ },
+ {
+  "id": 9000000050,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/135",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-02T04:59:45Z",
+  "updated_at": "2026-11-02T04:59:45Z"
+ },
+ {
+  "id": 9000000051,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/135",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-02T04:18:24Z",
+  "updated_at": "2026-11-02T04:18:24Z"
+ },
+ {
+  "id": 9000000052,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/136",
+  "user": {
+   "login": "user-063",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-03T08:20:46Z",
+  "updated_at": "2026-11-03T08:20:46Z"
+ },
+ {
+  "id": 9000000053,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/136",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-01T15:26:14Z",
+  "updated_at": "2026-11-01T15:26:14Z"
+ },
+ {
+  "id": 9000000054,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/136",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-02T00:26:14Z",
+  "updated_at": "2026-11-02T00:26:14Z"
+ },
+ {
+  "id": 9000000055,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/138",
+  "user": {
+   "login": "user-081",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-11-02T04:14:46Z",
+  "updated_at": "2026-11-02T04:14:46Z"
+ },
+ {
+  "id": 9000000056,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/139",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-08T06:30:34Z",
+  "updated_at": "2026-11-08T06:30:34Z"
+ },
+ {
+  "id": 9000000057,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/139",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-08T12:30:34Z",
+  "updated_at": "2026-11-08T12:30:34Z"
+ },
+ {
+  "id": 9000000058,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/140",
+  "user": {
+   "login": "user-067",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-03T15:12:58Z",
+  "updated_at": "2026-11-03T15:12:58Z"
+ },
+ {
+  "id": 9000000059,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/140",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-04T08:42:39Z",
+  "updated_at": "2026-11-04T08:42:39Z"
+ },
+ {
+  "id": 9000000060,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/140",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-04T21:42:39Z",
+  "updated_at": "2026-11-04T21:42:39Z"
+ },
+ {
+  "id": 9000000061,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/141",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-04T20:51:18Z",
+  "updated_at": "2026-11-04T20:51:18Z"
+ },
+ {
+  "id": 9000000062,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/141",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-05T23:51:18Z",
+  "updated_at": "2026-11-05T23:51:18Z"
+ },
+ {
+  "id": 9000000063,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/142",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-08T17:34:34Z",
+  "updated_at": "2026-11-08T17:34:34Z"
+ },
+ {
+  "id": 9000000064,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/142",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-09T23:34:34Z",
+  "updated_at": "2026-11-09T23:34:34Z"
+ },
+ {
+  "id": 9000000065,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/143",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-08T18:22:46Z",
+  "updated_at": "2026-11-08T18:22:46Z"
+ },
+ {
+  "id": 9000000066,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/143",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-09T22:22:46Z",
+  "updated_at": "2026-11-09T22:22:46Z"
+ },
+ {
+  "id": 9000000067,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/144",
+  "user": {
+   "login": "user-001",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-08T15:22:43Z",
+  "updated_at": "2026-11-08T15:22:43Z"
+ },
+ {
+  "id": 9000000068,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/146",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-11-05T06:37:48Z",
+  "updated_at": "2026-11-05T06:37:48Z"
+ },
+ {
+  "id": 9000000069,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/146",
+  "user": {
+   "login": "user-003",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-06T22:25:48Z",
+  "updated_at": "2026-11-06T22:25:48Z"
+ },
+ {
+  "id": 9000000070,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/146",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-05T01:50:41Z",
+  "updated_at": "2026-11-05T01:50:41Z"
+ },
+ {
+  "id": 9000000071,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/147",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-05T15:45:04Z",
+  "updated_at": "2026-11-05T15:45:04Z"
+ },
+ {
+  "id": 9000000072,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/147",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-06T09:45:04Z",
+  "updated_at": "2026-11-06T09:45:04Z"
+ },
+ {
+  "id": 9000000073,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/148",
+  "user": {
+   "login": "user-034",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-06T09:31:19Z",
+  "updated_at": "2026-11-06T09:31:19Z"
+ },
+ {
+  "id": 9000000074,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/149",
+  "user": {
+   "login": "user-080",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-14T03:57:00Z",
+  "updated_at": "2026-11-14T03:57:00Z"
+ },
+ {
+  "id": 9000000075,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/150",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-14T08:04:51Z",
+  "updated_at": "2026-11-14T08:04:51Z"
+ },
+ {
+  "id": 9000000076,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/150",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-14T04:33:53Z",
+  "updated_at": "2026-11-14T04:33:53Z"
+ },
+ {
+  "id": 9000000077,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/150",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-15T11:33:53Z",
+  "updated_at": "2026-11-15T11:33:53Z"
+ },
+ {
+  "id": 9000000078,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/153",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-23T10:41:45Z",
+  "updated_at": "2026-11-23T10:41:45Z"
+ },
+ {
+  "id": 9000000079,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/154",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-18T13:34:34Z",
+  "updated_at": "2026-11-18T13:34:34Z"
+ },
+ {
+  "id": 9000000080,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/154",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-19T13:34:34Z",
+  "updated_at": "2026-11-19T13:34:34Z"
+ },
+ {
+  "id": 9000000081,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/155",
+  "user": {
+   "login": "user-045",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-21T05:56:09Z",
+  "updated_at": "2026-11-21T05:56:09Z"
+ },
+ {
+  "id": 9000000082,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/155",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-21T05:26:03Z",
+  "updated_at": "2026-11-21T05:26:03Z"
+ },
+ {
+  "id": 9000000083,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/155",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-21T09:26:03Z",
+  "updated_at": "2026-11-21T09:26:03Z"
+ },
+ {
+  "id": 9000000084,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/157",
+  "user": {
+   "login": "user-064",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-11-29T14:20:35Z",
+  "updated_at": "2026-11-29T14:20:35Z"
+ },
+ {
+  "id": 9000000085,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/157",
+  "user": {
+   "login": "user-079",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-01T01:02:35Z",
+  "updated_at": "2026-12-01T01:02:35Z"
+ },
+ {
+  "id": 9000000086,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/157",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-29T23:22:35Z",
+  "updated_at": "2026-11-29T23:22:35Z"
+ },
+ {
+  "id": 9000000087,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/157",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-01T01:22:35Z",
+  "updated_at": "2026-12-01T01:22:35Z"
+ },
+ {
+  "id": 9000000088,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/158",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-25T20:29:44Z",
+  "updated_at": "2026-11-25T20:29:44Z"
+ },
+ {
+  "id": 9000000089,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/159",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-24T15:57:31Z",
+  "updated_at": "2026-11-24T15:57:31Z"
+ },
+ {
+  "id": 9000000090,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/160",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-28T11:36:17Z",
+  "updated_at": "2026-11-28T11:36:17Z"
+ },
+ {
+  "id": 9000000091,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/161",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-28T04:33:02Z",
+  "updated_at": "2026-11-28T04:33:02Z"
+ },
+ {
+  "id": 9000000092,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/162",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-25T10:26:35Z",
+  "updated_at": "2026-11-25T10:26:35Z"
+ },
+ {
+  "id": 9000000093,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/162",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-25T17:47:11Z",
+  "updated_at": "2026-11-25T17:47:11Z"
+ },
+ {
+  "id": 9000000094,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/162",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-26T15:47:11Z",
+  "updated_at": "2026-11-26T15:47:11Z"
+ },
+ {
+  "id": 9000000095,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/163",
+  "user": {
+   "login": "user-042",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-23T23:42:55Z",
+  "updated_at": "2026-11-23T23:42:55Z"
+ },
+ {
+  "id": 9000000096,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/165",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-27T01:10:35Z",
+  "updated_at": "2026-11-27T01:10:35Z"
+ },
+ {
+  "id": 9000000097,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/167",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-03T05:42:50Z",
+  "updated_at": "2026-12-03T05:42:50Z"
+ },
+ {
+  "id": 9000000098,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/169",
+  "user": {
+   "login": "user-071",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-05T01:16:05Z",
+  "updated_at": "2026-12-05T01:16:05Z"
+ },
+ {
+  "id": 9000000099,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/169",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-05T04:50:25Z",
+  "updated_at": "2026-12-05T04:50:25Z"
+ },
+ {
+  "id": 9000000100,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/169",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-05T11:50:25Z",
+  "updated_at": "2026-12-05T11:50:25Z"
+ },
+ {
+  "id": 9000000101,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/170",
+  "user": {
+   "login": "user-026",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-01T17:51:48Z",
+  "updated_at": "2026-12-01T17:51:48Z"
+ },
+ {
+  "id": 9000000102,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/170",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-01T07:54:04Z",
+  "updated_at": "2026-12-01T07:54:04Z"
+ },
+ {
+  "id": 9000000103,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/170",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-02T11:54:04Z",
+  "updated_at": "2026-12-02T11:54:04Z"
+ },
+ {
+  "id": 9000000104,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/171",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-04T10:10:43Z",
+  "updated_at": "2026-12-04T10:10:43Z"
+ },
+ {
+  "id": 9000000105,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/171",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-04T16:10:43Z",
+  "updated_at": "2026-12-04T16:10:43Z"
+ },
+ {
+  "id": 9000000106,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/172",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-30T15:34:36Z",
+  "updated_at": "2026-11-30T15:34:36Z"
+ },
+ {
+  "id": 9000000107,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/173",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-03T02:00:23Z",
+  "updated_at": "2026-12-03T02:00:23Z"
+ },
+ {
+  "id": 9000000108,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/174",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-12T08:57:25Z",
+  "updated_at": "2026-12-12T08:57:25Z"
+ },
+ {
+  "id": 9000000109,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/174",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-13T14:57:25Z",
+  "updated_at": "2026-12-13T14:57:25Z"
+ },
+ {
+  "id": 9000000110,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/175",
+  "user": {
+   "login": "user-041",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-12-08T15:00:30Z",
+  "updated_at": "2026-12-08T15:00:30Z"
+ },
+ {
+  "id": 9000000111,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/175",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-08T17:14:30Z",
+  "updated_at": "2026-12-08T17:14:30Z"
+ },
+ {
+  "id": 9000000112,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/175",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-09T09:14:30Z",
+  "updated_at": "2026-12-09T09:14:30Z"
+ },
+ {
+  "id": 9000000113,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/176",
+  "user": {
+   "login": "user-071",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-12-08T13:38:58Z",
+  "updated_at": "2026-12-08T13:38:58Z"
+ },
+ {
+  "id": 9000000114,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/176",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-09T07:44:58Z",
+  "updated_at": "2026-12-09T07:44:58Z"
+ },
+ {
+  "id": 9000000115,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/176",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-08T21:02:24Z",
+  "updated_at": "2026-12-08T21:02:24Z"
+ },
+ {
+  "id": 9000000116,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/177",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-09T13:19:39Z",
+  "updated_at": "2026-12-09T13:19:39Z"
+ },
+ {
+  "id": 9000000117,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/178",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-11T00:43:03Z",
+  "updated_at": "2026-12-11T00:43:03Z"
+ },
+ {
+  "id": 9000000118,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/179",
+  "user": {
+   "login": "user-052",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-11T22:07:30Z",
+  "updated_at": "2026-12-11T22:07:30Z"
+ },
+ {
+  "id": 9000000119,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/179",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-12T04:03:04Z",
+  "updated_at": "2026-12-12T04:03:04Z"
+ },
+ {
+  "id": 9000000120,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/179",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-13T10:03:04Z",
+  "updated_at": "2026-12-13T10:03:04Z"
+ },
+ {
+  "id": 9000000121,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/180",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-08T01:49:57Z",
+  "updated_at": "2026-12-08T01:49:57Z"
+ },
+ {
+  "id": 9000000122,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/180",
+  "user": {
+   "login": "anil-k",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-08T18:49:57Z",
+  "updated_at": "2026-12-08T18:49:57Z"
+ },
+ {
+  "id": 9000000123,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/182",
+  "user": {
+   "login": "user-002",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-12T19:20:00Z",
+  "updated_at": "2026-12-12T19:20:00Z"
+ },
+ {
+  "id": 9000000124,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/182",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-13T05:14:56Z",
+  "updated_at": "2026-12-13T05:14:56Z"
+ },
+ {
+  "id": 9000000125,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/182",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-13T15:14:56Z",
+  "updated_at": "2026-12-13T15:14:56Z"
+ },
+ {
+  "id": 9000000126,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/183",
+  "user": {
+   "login": "user-028",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-18T10:58:27Z",
+  "updated_at": "2026-12-18T10:58:27Z"
+ },
+ {
+  "id": 9000000127,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/184",
+  "user": {
+   "login": "user-061",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-12-18T04:30:06Z",
+  "updated_at": "2026-12-18T04:30:06Z"
+ },
+ {
+  "id": 9000000128,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/184",
+  "user": {
+   "login": "user-015",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-19T16:33:06Z",
+  "updated_at": "2026-12-19T16:33:06Z"
+ },
+ {
+  "id": 9000000129,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/185",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-17T17:32:26Z",
+  "updated_at": "2026-12-17T17:32:26Z"
+ },
+ {
+  "id": 9000000130,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/186",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-14T19:46:15Z",
+  "updated_at": "2026-12-14T19:46:15Z"
+ },
+ {
+  "id": 9000000131,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/187",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-19T06:08:32Z",
+  "updated_at": "2026-12-19T06:08:32Z"
+ },
+ {
+  "id": 9000000132,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/188",
+  "user": {
+   "login": "user-002",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-19T21:10:27Z",
+  "updated_at": "2026-12-19T21:10:27Z"
+ },
+ {
+  "id": 9000000133,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/188",
+  "user": {
+   "login": "dana-r",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-18T14:44:31Z",
+  "updated_at": "2026-12-18T14:44:31Z"
+ },
+ {
+  "id": 9000000134,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/188",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-19T21:44:31Z",
+  "updated_at": "2026-12-19T21:44:31Z"
+ },
+ {
+  "id": 9000000135,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/190",
+  "user": {
+   "login": "chen-w",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-15T15:01:25Z",
+  "updated_at": "2026-12-15T15:01:25Z"
+ },
+ {
+  "id": 9000000136,
+  "issue_url": "https://api.github.com/repos/wb-synth/chai-queue/issues/190",
+  "user": {
+   "login": "bela-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-15T22:01:25Z",
+  "updated_at": "2026-12-15T22:01:25Z"
+ },
+ {
+  "id": 9000000137,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/118",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-01T05:00:00Z",
+  "updated_at": "2026-10-01T05:00:00Z"
+ },
+ {
+  "id": 9000000138,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/119",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-21T00:00:00Z",
+  "updated_at": "2026-10-21T00:00:00Z"
+ },
+ {
+  "id": 9000000139,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/121",
+  "user": {
+   "login": "user-057",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-04T03:28:41Z",
+  "updated_at": "2026-10-04T03:28:41Z"
+ },
+ {
+  "id": 9000000140,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/121",
+  "user": {
+   "login": "user-007",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-03T22:30:41Z",
+  "updated_at": "2026-10-03T22:30:41Z"
+ },
+ {
+  "id": 9000000141,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/122",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-07T08:09:03Z",
+  "updated_at": "2026-10-07T08:09:03Z"
+ },
+ {
+  "id": 9000000142,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/123",
+  "user": {
+   "login": "user-088",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-08T01:33:45Z",
+  "updated_at": "2026-10-08T01:33:45Z"
+ },
+ {
+  "id": 9000000143,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/124",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-15T19:51:00Z",
+  "updated_at": "2026-10-15T19:51:00Z"
+ },
+ {
+  "id": 9000000144,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/124",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-16T19:51:00Z",
+  "updated_at": "2026-10-16T19:51:00Z"
+ },
+ {
+  "id": 9000000145,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/125",
+  "user": {
+   "login": "user-017",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-09T10:01:25Z",
+  "updated_at": "2026-10-09T10:01:25Z"
+ },
+ {
+  "id": 9000000146,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/125",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-10T22:56:33Z",
+  "updated_at": "2026-10-10T22:56:33Z"
+ },
+ {
+  "id": 9000000147,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/125",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-12T01:56:33Z",
+  "updated_at": "2026-10-12T01:56:33Z"
+ },
+ {
+  "id": 9000000148,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/126",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-17T06:17:07Z",
+  "updated_at": "2026-10-17T06:17:07Z"
+ },
+ {
+  "id": 9000000149,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/126",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-26T07:16:02Z",
+  "updated_at": "2026-10-26T07:16:02Z"
+ },
+ {
+  "id": 9000000150,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/126",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-26T11:16:02Z",
+  "updated_at": "2026-10-26T11:16:02Z"
+ },
+ {
+  "id": 9000000151,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/128",
+  "user": {
+   "login": "user-082",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-23T21:54:23Z",
+  "updated_at": "2026-10-23T21:54:23Z"
+ },
+ {
+  "id": 9000000152,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/129",
+  "user": {
+   "login": "user-008",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-25T17:24:50Z",
+  "updated_at": "2026-10-25T17:24:50Z"
+ },
+ {
+  "id": 9000000153,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/129",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-26T06:43:34Z",
+  "updated_at": "2026-10-26T06:43:34Z"
+ },
+ {
+  "id": 9000000154,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/131",
+  "user": {
+   "login": "user-062",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-10-21T20:46:49Z",
+  "updated_at": "2026-10-21T20:46:49Z"
+ },
+ {
+  "id": 9000000155,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/131",
+  "user": {
+   "login": "user-078",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-22T10:57:49Z",
+  "updated_at": "2026-10-22T10:57:49Z"
+ },
+ {
+  "id": 9000000156,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/132",
+  "user": {
+   "login": "user-018",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-02T17:26:23Z",
+  "updated_at": "2026-11-02T17:26:23Z"
+ },
+ {
+  "id": 9000000157,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/132",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-03T02:14:27Z",
+  "updated_at": "2026-11-03T02:14:27Z"
+ },
+ {
+  "id": 9000000158,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/132",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-04T09:14:27Z",
+  "updated_at": "2026-11-04T09:14:27Z"
+ },
+ {
+  "id": 9000000159,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/133",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-31T18:55:15Z",
+  "updated_at": "2026-10-31T18:55:15Z"
+ },
+ {
+  "id": 9000000160,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/135",
+  "user": {
+   "login": "user-033",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-05T09:36:49Z",
+  "updated_at": "2026-11-05T09:36:49Z"
+ },
+ {
+  "id": 9000000161,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/136",
+  "user": {
+   "login": "user-069",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-04T18:45:01Z",
+  "updated_at": "2026-11-04T18:45:01Z"
+ },
+ {
+  "id": 9000000162,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/136",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-11T19:28:53Z",
+  "updated_at": "2026-11-11T19:28:53Z"
+ },
+ {
+  "id": 9000000163,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/137",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-09T18:28:04Z",
+  "updated_at": "2026-11-09T18:28:04Z"
+ },
+ {
+  "id": 9000000164,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/137",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-08T06:29:57Z",
+  "updated_at": "2026-11-08T06:29:57Z"
+ },
+ {
+  "id": 9000000165,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/137",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-08T10:29:57Z",
+  "updated_at": "2026-11-08T10:29:57Z"
+ },
+ {
+  "id": 9000000166,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/139",
+  "user": {
+   "login": "user-039",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-11T04:08:29Z",
+  "updated_at": "2026-11-11T04:08:29Z"
+ },
+ {
+  "id": 9000000167,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/140",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-14T19:24:00Z",
+  "updated_at": "2026-11-14T19:24:00Z"
+ },
+ {
+  "id": 9000000168,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/140",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-15T18:24:00Z",
+  "updated_at": "2026-11-15T18:24:00Z"
+ },
+ {
+  "id": 9000000169,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/141",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-19T02:50:26Z",
+  "updated_at": "2026-11-19T02:50:26Z"
+ },
+ {
+  "id": 9000000170,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/142",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-27T23:35:32Z",
+  "updated_at": "2026-11-27T23:35:32Z"
+ },
+ {
+  "id": 9000000171,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/142",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-28T06:35:32Z",
+  "updated_at": "2026-11-28T06:35:32Z"
+ },
+ {
+  "id": 9000000172,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/145",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-28T10:40:47Z",
+  "updated_at": "2026-11-28T10:40:47Z"
+ },
+ {
+  "id": 9000000173,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/147",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-05T12:30:55Z",
+  "updated_at": "2026-12-05T12:30:55Z"
+ },
+ {
+  "id": 9000000174,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/147",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-06T13:30:55Z",
+  "updated_at": "2026-12-06T13:30:55Z"
+ },
+ {
+  "id": 9000000175,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/150",
+  "user": {
+   "login": "user-001",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-10T08:02:38Z",
+  "updated_at": "2026-12-10T08:02:38Z"
+ },
+ {
+  "id": 9000000176,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/152",
+  "user": {
+   "login": "user-064",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-10T19:50:00Z",
+  "updated_at": "2026-12-10T19:50:00Z"
+ },
+ {
+  "id": 9000000177,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/152",
+  "user": {
+   "login": "user-022",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-10T21:14:00Z",
+  "updated_at": "2026-12-10T21:14:00Z"
+ },
+ {
+  "id": 9000000178,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/153",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-07T07:30:10Z",
+  "updated_at": "2026-12-07T07:30:10Z"
+ },
+ {
+  "id": 9000000179,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/154",
+  "user": {
+   "login": "user-001",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-09T09:18:05Z",
+  "updated_at": "2026-12-09T09:18:05Z"
+ },
+ {
+  "id": 9000000180,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/155",
+  "user": {
+   "login": "user-032",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-14T01:02:37Z",
+  "updated_at": "2026-12-14T01:02:37Z"
+ },
+ {
+  "id": 9000000181,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/155",
+  "user": {
+   "login": "farid-n",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-16T06:12:02Z",
+  "updated_at": "2026-12-16T06:12:02Z"
+ },
+ {
+  "id": 9000000182,
+  "issue_url": "https://api.github.com/repos/wb-synth/kirana-ledger/issues/156",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-17T00:30:32Z",
+  "updated_at": "2026-12-17T00:30:32Z"
+ },
+ {
+  "id": 9000000183,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/138",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-01T22:00:00Z",
+  "updated_at": "2026-10-01T22:00:00Z"
+ },
+ {
+  "id": 9000000184,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/139",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-21T16:00:00Z",
+  "updated_at": "2026-10-21T16:00:00Z"
+ },
+ {
+  "id": 9000000185,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/140",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-09-28T14:48:39Z",
+  "updated_at": "2026-09-28T14:48:39Z"
+ },
+ {
+  "id": 9000000186,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/140",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-09-28T21:07:24Z",
+  "updated_at": "2026-09-28T21:07:24Z"
+ },
+ {
+  "id": 9000000187,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/143",
+  "user": {
+   "login": "user-086",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-07T23:04:22Z",
+  "updated_at": "2026-10-07T23:04:22Z"
+ },
+ {
+  "id": 9000000188,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/143",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-07T10:49:57Z",
+  "updated_at": "2026-10-07T10:49:57Z"
+ },
+ {
+  "id": 9000000189,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/144",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-09T15:32:21Z",
+  "updated_at": "2026-10-09T15:32:21Z"
+ },
+ {
+  "id": 9000000190,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/146",
+  "user": {
+   "login": "user-059",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-10T05:05:27Z",
+  "updated_at": "2026-10-10T05:05:27Z"
+ },
+ {
+  "id": 9000000191,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/146",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-10T00:19:59Z",
+  "updated_at": "2026-10-10T00:19:59Z"
+ },
+ {
+  "id": 9000000192,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/146",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-11T07:19:59Z",
+  "updated_at": "2026-10-11T07:19:59Z"
+ },
+ {
+  "id": 9000000193,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/147",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-13T00:13:40Z",
+  "updated_at": "2026-10-13T00:13:40Z"
+ },
+ {
+  "id": 9000000194,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/149",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-18T14:35:08Z",
+  "updated_at": "2026-10-18T14:35:08Z"
+ },
+ {
+  "id": 9000000195,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/150",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-13T11:02:40Z",
+  "updated_at": "2026-10-13T11:02:40Z"
+ },
+ {
+  "id": 9000000196,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/150",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-14T12:02:40Z",
+  "updated_at": "2026-10-14T12:02:40Z"
+ },
+ {
+  "id": 9000000197,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/151",
+  "user": {
+   "login": "user-053",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-24T23:03:10Z",
+  "updated_at": "2026-10-24T23:03:10Z"
+ },
+ {
+  "id": 9000000198,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/151",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-24T06:04:33Z",
+  "updated_at": "2026-10-24T06:04:33Z"
+ },
+ {
+  "id": 9000000199,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/151",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-24T09:04:33Z",
+  "updated_at": "2026-10-24T09:04:33Z"
+ },
+ {
+  "id": 9000000200,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/152",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-22T09:59:48Z",
+  "updated_at": "2026-10-22T09:59:48Z"
+ },
+ {
+  "id": 9000000201,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/153",
+  "user": {
+   "login": "user-090",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-23T12:20:36Z",
+  "updated_at": "2026-10-23T12:20:36Z"
+ },
+ {
+  "id": 9000000202,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/153",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-22T07:16:49Z",
+  "updated_at": "2026-10-22T07:16:49Z"
+ },
+ {
+  "id": 9000000203,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/153",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-22T13:16:49Z",
+  "updated_at": "2026-10-22T13:16:49Z"
+ },
+ {
+  "id": 9000000204,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/154",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-19T03:04:37Z",
+  "updated_at": "2026-10-19T03:04:37Z"
+ },
+ {
+  "id": 9000000205,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/156",
+  "user": {
+   "login": "user-011",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-29T21:52:13Z",
+  "updated_at": "2026-10-29T21:52:13Z"
+ },
+ {
+  "id": 9000000206,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/156",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-28T17:27:23Z",
+  "updated_at": "2026-10-28T17:27:23Z"
+ },
+ {
+  "id": 9000000207,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/157",
+  "user": {
+   "login": "user-012",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-27T23:30:48Z",
+  "updated_at": "2026-10-27T23:30:48Z"
+ },
+ {
+  "id": 9000000208,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/157",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-26T03:25:38Z",
+  "updated_at": "2026-10-26T03:25:38Z"
+ },
+ {
+  "id": 9000000209,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/158",
+  "user": {
+   "login": "user-076",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-02T21:20:30Z",
+  "updated_at": "2026-11-02T21:20:30Z"
+ },
+ {
+  "id": 9000000210,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/158",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-01T10:54:36Z",
+  "updated_at": "2026-11-01T10:54:36Z"
+ },
+ {
+  "id": 9000000211,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/158",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-01T15:54:36Z",
+  "updated_at": "2026-11-01T15:54:36Z"
+ },
+ {
+  "id": 9000000212,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/159",
+  "user": {
+   "login": "user-085",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-11-03T08:36:57Z",
+  "updated_at": "2026-11-03T08:36:57Z"
+ },
+ {
+  "id": 9000000213,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/159",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-03T00:04:18Z",
+  "updated_at": "2026-11-03T00:04:18Z"
+ },
+ {
+  "id": 9000000214,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/159",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-03T02:04:18Z",
+  "updated_at": "2026-11-03T02:04:18Z"
+ },
+ {
+  "id": 9000000215,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/160",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-03T12:38:29Z",
+  "updated_at": "2026-11-03T12:38:29Z"
+ },
+ {
+  "id": 9000000216,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/161",
+  "user": {
+   "login": "user-037",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-05T01:58:42Z",
+  "updated_at": "2026-11-05T01:58:42Z"
+ },
+ {
+  "id": 9000000217,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/161",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-05T09:49:48Z",
+  "updated_at": "2026-11-05T09:49:48Z"
+ },
+ {
+  "id": 9000000218,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/161",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-06T12:49:48Z",
+  "updated_at": "2026-11-06T12:49:48Z"
+ },
+ {
+  "id": 9000000219,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/164",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-10T16:04:26Z",
+  "updated_at": "2026-11-10T16:04:26Z"
+ },
+ {
+  "id": 9000000220,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/164",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-11T22:04:26Z",
+  "updated_at": "2026-11-11T22:04:26Z"
+ },
+ {
+  "id": 9000000221,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/165",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-16T11:11:03Z",
+  "updated_at": "2026-11-16T11:11:03Z"
+ },
+ {
+  "id": 9000000222,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/165",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-17T06:11:03Z",
+  "updated_at": "2026-11-17T06:11:03Z"
+ },
+ {
+  "id": 9000000223,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/166",
+  "user": {
+   "login": "user-018",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-09T21:55:03Z",
+  "updated_at": "2026-11-09T21:55:03Z"
+ },
+ {
+  "id": 9000000224,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/166",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-09T22:35:31Z",
+  "updated_at": "2026-11-09T22:35:31Z"
+ },
+ {
+  "id": 9000000225,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/167",
+  "user": {
+   "login": "user-032",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-11T06:11:08Z",
+  "updated_at": "2026-11-11T06:11:08Z"
+ },
+ {
+  "id": 9000000226,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/168",
+  "user": {
+   "login": "user-068",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-19T05:11:57Z",
+  "updated_at": "2026-11-19T05:11:57Z"
+ },
+ {
+  "id": 9000000227,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/169",
+  "user": {
+   "login": "user-075",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-18T14:35:37Z",
+  "updated_at": "2026-11-18T14:35:37Z"
+ },
+ {
+  "id": 9000000228,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/170",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-30T04:24:36Z",
+  "updated_at": "2026-11-30T04:24:36Z"
+ },
+ {
+  "id": 9000000229,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/171",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-23T09:53:17Z",
+  "updated_at": "2026-11-23T09:53:17Z"
+ },
+ {
+  "id": 9000000230,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/172",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-29T19:40:57Z",
+  "updated_at": "2026-11-29T19:40:57Z"
+ },
+ {
+  "id": 9000000231,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/172",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-30T01:40:57Z",
+  "updated_at": "2026-11-30T01:40:57Z"
+ },
+ {
+  "id": 9000000232,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/173",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-02T06:22:19Z",
+  "updated_at": "2026-12-02T06:22:19Z"
+ },
+ {
+  "id": 9000000233,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/173",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-03T09:22:19Z",
+  "updated_at": "2026-12-03T09:22:19Z"
+ },
+ {
+  "id": 9000000234,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/174",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-02T13:14:01Z",
+  "updated_at": "2026-12-02T13:14:01Z"
+ },
+ {
+  "id": 9000000235,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/174",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-03T16:14:01Z",
+  "updated_at": "2026-12-03T16:14:01Z"
+ },
+ {
+  "id": 9000000236,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/179",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-08T01:59:58Z",
+  "updated_at": "2026-12-08T01:59:58Z"
+ },
+ {
+  "id": 9000000237,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/182",
+  "user": {
+   "login": "user-046",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-09T03:05:57Z",
+  "updated_at": "2026-12-09T03:05:57Z"
+ },
+ {
+  "id": 9000000238,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/182",
+  "user": {
+   "login": "user-034",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-10T05:59:57Z",
+  "updated_at": "2026-12-10T05:59:57Z"
+ },
+ {
+  "id": 9000000239,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/182",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-08T17:06:07Z",
+  "updated_at": "2026-12-08T17:06:07Z"
+ },
+ {
+  "id": 9000000240,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/182",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-10T00:06:07Z",
+  "updated_at": "2026-12-10T00:06:07Z"
+ },
+ {
+  "id": 9000000241,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/183",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-11T13:31:55Z",
+  "updated_at": "2026-12-11T13:31:55Z"
+ },
+ {
+  "id": 9000000242,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/184",
+  "user": {
+   "login": "user-077",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-16T20:03:29Z",
+  "updated_at": "2026-12-16T20:03:29Z"
+ },
+ {
+  "id": 9000000243,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/185",
+  "user": {
+   "login": "user-078",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-15T02:39:12Z",
+  "updated_at": "2026-12-15T02:39:12Z"
+ },
+ {
+  "id": 9000000244,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/185",
+  "user": {
+   "login": "user-006",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-16T16:37:12Z",
+  "updated_at": "2026-12-16T16:37:12Z"
+ },
+ {
+  "id": 9000000245,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/185",
+  "user": {
+   "login": "gita-p",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-15T08:22:42Z",
+  "updated_at": "2026-12-15T08:22:42Z"
+ },
+ {
+  "id": 9000000246,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/185",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-15T15:22:42Z",
+  "updated_at": "2026-12-15T15:22:42Z"
+ },
+ {
+  "id": 9000000247,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/186",
+  "user": {
+   "login": "user-031",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-18T06:05:15Z",
+  "updated_at": "2026-12-18T06:05:15Z"
+ },
+ {
+  "id": 9000000248,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/186",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-17T08:17:47Z",
+  "updated_at": "2026-12-17T08:17:47Z"
+ },
+ {
+  "id": 9000000249,
+  "issue_url": "https://api.github.com/repos/wb-synth/tiffin-api/issues/186",
+  "user": {
+   "login": "hari-v",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-17T16:17:47Z",
+  "updated_at": "2026-12-17T16:17:47Z"
+ },
+ {
+  "id": 9000000250,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/107",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-10-01T18:00:00Z",
+  "updated_at": "2026-10-01T18:00:00Z"
+ },
+ {
+  "id": 9000000251,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/108",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-21T13:00:00Z",
+  "updated_at": "2026-10-21T13:00:00Z"
+ },
+ {
+  "id": 9000000252,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/109",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-01T09:40:32Z",
+  "updated_at": "2026-10-01T09:40:32Z"
+ },
+ {
+  "id": 9000000253,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/110",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-09-30T08:52:04Z",
+  "updated_at": "2026-09-30T08:52:04Z"
+ },
+ {
+  "id": 9000000254,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/110",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-02T16:20:41Z",
+  "updated_at": "2026-10-02T16:20:41Z"
+ },
+ {
+  "id": 9000000255,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/111",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-04T20:07:15Z",
+  "updated_at": "2026-10-04T20:07:15Z"
+ },
+ {
+  "id": 9000000256,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/111",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-10-05T05:53:58Z",
+  "updated_at": "2026-10-05T05:53:58Z"
+ },
+ {
+  "id": 9000000257,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/112",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-03T11:26:25Z",
+  "updated_at": "2026-10-03T11:26:25Z"
+ },
+ {
+  "id": 9000000258,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/112",
+  "user": {
+   "login": "user-072",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-05T04:21:25Z",
+  "updated_at": "2026-10-05T04:21:25Z"
+ },
+ {
+  "id": 9000000259,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/113",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-11T06:29:56Z",
+  "updated_at": "2026-10-11T06:29:56Z"
+ },
+ {
+  "id": 9000000260,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/113",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-10-12T10:28:24Z",
+  "updated_at": "2026-10-12T10:28:24Z"
+ },
+ {
+  "id": 9000000261,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/114",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-15T16:44:39Z",
+  "updated_at": "2026-10-15T16:44:39Z"
+ },
+ {
+  "id": 9000000262,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/114",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-15T21:35:43Z",
+  "updated_at": "2026-10-15T21:35:43Z"
+ },
+ {
+  "id": 9000000263,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/114",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-10-16T04:35:43Z",
+  "updated_at": "2026-10-16T04:35:43Z"
+ },
+ {
+  "id": 9000000264,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/117",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-25T16:13:33Z",
+  "updated_at": "2026-10-25T16:13:33Z"
+ },
+ {
+  "id": 9000000265,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/117",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-26T11:23:12Z",
+  "updated_at": "2026-10-26T11:23:12Z"
+ },
+ {
+  "id": 9000000266,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/117",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-10-26T21:23:12Z",
+  "updated_at": "2026-10-26T21:23:12Z"
+ },
+ {
+  "id": 9000000267,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/118",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-26T02:06:05Z",
+  "updated_at": "2026-10-26T02:06:05Z"
+ },
+ {
+  "id": 9000000268,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/119",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-30T09:28:38Z",
+  "updated_at": "2026-10-30T09:28:38Z"
+ },
+ {
+  "id": 9000000269,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/119",
+  "user": {
+   "login": "user-068",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-31T19:22:38Z",
+  "updated_at": "2026-10-31T19:22:38Z"
+ },
+ {
+  "id": 9000000270,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/119",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-30T10:01:37Z",
+  "updated_at": "2026-10-30T10:01:37Z"
+ },
+ {
+  "id": 9000000271,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/119",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-31T03:01:37Z",
+  "updated_at": "2026-10-31T03:01:37Z"
+ },
+ {
+  "id": 9000000272,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/120",
+  "user": {
+   "login": "user-071",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-26T13:16:27Z",
+  "updated_at": "2026-10-26T13:16:27Z"
+ },
+ {
+  "id": 9000000273,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/120",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-26T17:17:18Z",
+  "updated_at": "2026-10-26T17:17:18Z"
+ },
+ {
+  "id": 9000000274,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/121",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-30T22:58:40Z",
+  "updated_at": "2026-10-30T22:58:40Z"
+ },
+ {
+  "id": 9000000275,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/121",
+  "user": {
+   "login": "user-029",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-10-31T00:28:40Z",
+  "updated_at": "2026-10-31T00:28:40Z"
+ },
+ {
+  "id": 9000000276,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/121",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-31T12:47:11Z",
+  "updated_at": "2026-10-31T12:47:11Z"
+ },
+ {
+  "id": 9000000277,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/122",
+  "user": {
+   "login": "user-043",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-07T07:25:51Z",
+  "updated_at": "2026-11-07T07:25:51Z"
+ },
+ {
+  "id": 9000000278,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/122",
+  "user": {
+   "login": "user-036",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-07T08:54:51Z",
+  "updated_at": "2026-11-07T08:54:51Z"
+ },
+ {
+  "id": 9000000279,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/122",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-11-07T01:52:53Z",
+  "updated_at": "2026-11-07T01:52:53Z"
+ },
+ {
+  "id": 9000000280,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/123",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-03T15:17:36Z",
+  "updated_at": "2026-11-03T15:17:36Z"
+ },
+ {
+  "id": 9000000281,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/124",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-13T19:33:01Z",
+  "updated_at": "2026-11-13T19:33:01Z"
+ },
+ {
+  "id": 9000000282,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/124",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-11-13T21:49:37Z",
+  "updated_at": "2026-11-13T21:49:37Z"
+ },
+ {
+  "id": 9000000283,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/124",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-11-14T01:49:37Z",
+  "updated_at": "2026-11-14T01:49:37Z"
+ },
+ {
+  "id": 9000000284,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/125",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-11-12T16:24:40Z",
+  "updated_at": "2026-11-12T16:24:40Z"
+ },
+ {
+  "id": 9000000285,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/126",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-20T06:09:38Z",
+  "updated_at": "2026-11-20T06:09:38Z"
+ },
+ {
+  "id": 9000000286,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/126",
+  "user": {
+   "login": "user-047",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-20T14:23:38Z",
+  "updated_at": "2026-11-20T14:23:38Z"
+ },
+ {
+  "id": 9000000287,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/126",
+  "user": {
+   "login": "user-070",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-20T20:07:38Z",
+  "updated_at": "2026-11-20T20:07:38Z"
+ },
+ {
+  "id": 9000000288,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/126",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-20T10:41:46Z",
+  "updated_at": "2026-11-20T10:41:46Z"
+ },
+ {
+  "id": 9000000289,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/126",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-20T21:41:46Z",
+  "updated_at": "2026-11-20T21:41:46Z"
+ },
+ {
+  "id": 9000000290,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/127",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-20T07:52:59Z",
+  "updated_at": "2026-11-20T07:52:59Z"
+ },
+ {
+  "id": 9000000291,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/128",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-24T05:05:13Z",
+  "updated_at": "2026-11-24T05:05:13Z"
+ },
+ {
+  "id": 9000000292,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/129",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-28T09:58:26Z",
+  "updated_at": "2026-11-28T09:58:26Z"
+ },
+ {
+  "id": 9000000293,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/129",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-11-28T19:14:08Z",
+  "updated_at": "2026-11-28T19:14:08Z"
+ },
+ {
+  "id": 9000000294,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/129",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-29T04:14:08Z",
+  "updated_at": "2026-11-29T04:14:08Z"
+ },
+ {
+  "id": 9000000295,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/130",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-06T17:22:05Z",
+  "updated_at": "2026-12-06T17:22:05Z"
+ },
+ {
+  "id": 9000000296,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/130",
+  "user": {
+   "login": "user-051",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-12-06T20:09:05Z",
+  "updated_at": "2026-12-06T20:09:05Z"
+ },
+ {
+  "id": 9000000297,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/130",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-07T05:10:43Z",
+  "updated_at": "2026-12-07T05:10:43Z"
+ },
+ {
+  "id": 9000000298,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/130",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-07T15:10:43Z",
+  "updated_at": "2026-12-07T15:10:43Z"
+ },
+ {
+  "id": 9000000299,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/131",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-11T18:05:34Z",
+  "updated_at": "2026-12-11T18:05:34Z"
+ },
+ {
+  "id": 9000000300,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/131",
+  "user": {
+   "login": "kiran-s",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-12T22:26:25Z",
+  "updated_at": "2026-12-12T22:26:25Z"
+ },
+ {
+  "id": 9000000301,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/132",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-12T18:34:58Z",
+  "updated_at": "2026-12-12T18:34:58Z"
+ },
+ {
+  "id": 9000000302,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/133",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-12-18T13:33:33Z",
+  "updated_at": "2026-12-18T13:33:33Z"
+ },
+ {
+  "id": 9000000303,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/133",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-19T12:33:33Z",
+  "updated_at": "2026-12-19T12:33:33Z"
+ },
+ {
+  "id": 9000000304,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/134",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-17T22:22:28Z",
+  "updated_at": "2026-12-17T22:22:28Z"
+ },
+ {
+  "id": 9000000305,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/134",
+  "user": {
+   "login": "user-057",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-18T10:18:28Z",
+  "updated_at": "2026-12-18T10:18:28Z"
+ },
+ {
+  "id": 9000000306,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/135",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-16T16:54:08Z",
+  "updated_at": "2026-12-16T16:54:08Z"
+ },
+ {
+  "id": 9000000307,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/136",
+  "user": {
+   "login": "github-actions[bot]",
+   "type": "Bot"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-15T20:19:01Z",
+  "updated_at": "2026-12-15T20:19:01Z"
+ },
+ {
+  "id": 9000000308,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/136",
+  "user": {
+   "login": "jay-t",
+   "type": "User"
+  },
+  "author_association": "COLLABORATOR",
+  "created_at": "2026-12-17T00:41:48Z",
+  "updated_at": "2026-12-17T00:41:48Z"
+ },
+ {
+  "id": 9000000309,
+  "issue_url": "https://api.github.com/repos/wb-synth/rangoli-charts/issues/136",
+  "user": {
+   "login": "ira-m",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-12-17T13:41:48Z",
+  "updated_at": "2026-12-17T13:41:48Z"
+ },
+ {
+  "id": 9000000310,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/132",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-01T10:00:00Z",
+  "updated_at": "2026-10-01T10:00:00Z"
+ },
+ {
+  "id": 9000000311,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/133",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-21T12:00:00Z",
+  "updated_at": "2026-10-21T12:00:00Z"
+ },
+ {
+  "id": 9000000312,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/134",
+  "user": {
+   "login": "kavi-l",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-09-29T15:32:20Z",
+  "updated_at": "2026-09-29T15:32:20Z"
+ },
+ {
+  "id": 9000000313,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/135",
+  "user": {
+   "login": "user-056",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-09-29T10:36:50Z",
+  "updated_at": "2026-09-29T10:36:50Z"
+ },
+ {
+  "id": 9000000314,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/135",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-09-29T10:37:51Z",
+  "updated_at": "2026-09-29T10:37:51Z"
+ },
+ {
+  "id": 9000000315,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/135",
+  "user": {
+   "login": "kavi-l",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-09-29T18:37:51Z",
+  "updated_at": "2026-09-29T18:37:51Z"
+ },
+ {
+  "id": 9000000316,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/136",
+  "user": {
+   "login": "user-078",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-01T10:59:11Z",
+  "updated_at": "2026-10-01T10:59:11Z"
+ },
+ {
+  "id": 9000000317,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/136",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-02T05:09:33Z",
+  "updated_at": "2026-10-02T05:09:33Z"
+ },
+ {
+  "id": 9000000318,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/137",
+  "user": {
+   "login": "user-042",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-10-13T05:45:58Z",
+  "updated_at": "2026-10-13T05:45:58Z"
+ },
+ {
+  "id": 9000000319,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/137",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-14T21:54:36Z",
+  "updated_at": "2026-10-14T21:54:36Z"
+ },
+ {
+  "id": 9000000320,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/137",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-16T02:54:36Z",
+  "updated_at": "2026-10-16T02:54:36Z"
+ },
+ {
+  "id": 9000000321,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/138",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-10-14T02:20:52Z",
+  "updated_at": "2026-10-14T02:20:52Z"
+ },
+ {
+  "id": 9000000322,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/138",
+  "user": {
+   "login": "kavi-l",
+   "type": "User"
+  },
+  "author_association": "OWNER",
+  "created_at": "2026-10-15T03:20:52Z",
+  "updated_at": "2026-10-15T03:20:52Z"
+ },
+ {
+  "id": 9000000323,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/139",
+  "user": {
+   "login": "user-031",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-05T16:56:51Z",
+  "updated_at": "2026-11-05T16:56:51Z"
+ },
+ {
+  "id": 9000000324,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/139",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-06T12:16:27Z",
+  "updated_at": "2026-11-06T12:16:27Z"
+ },
+ {
+  "id": 9000000325,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/140",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-05T12:50:35Z",
+  "updated_at": "2026-11-05T12:50:35Z"
+ },
+ {
+  "id": 9000000326,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/140",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-06T05:50:35Z",
+  "updated_at": "2026-11-06T05:50:35Z"
+ },
+ {
+  "id": 9000000327,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/141",
+  "user": {
+   "login": "user-081",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-09T09:13:04Z",
+  "updated_at": "2026-11-09T09:13:04Z"
+ },
+ {
+  "id": 9000000328,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/141",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-10T15:30:02Z",
+  "updated_at": "2026-11-10T15:30:02Z"
+ },
+ {
+  "id": 9000000329,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/142",
+  "user": {
+   "login": "user-060",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-16T04:11:47Z",
+  "updated_at": "2026-11-16T04:11:47Z"
+ },
+ {
+  "id": 9000000330,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/142",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-16T09:08:16Z",
+  "updated_at": "2026-11-16T09:08:16Z"
+ },
+ {
+  "id": 9000000331,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/142",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-16T16:08:16Z",
+  "updated_at": "2026-11-16T16:08:16Z"
+ },
+ {
+  "id": 9000000332,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/144",
+  "user": {
+   "login": "user-023",
+   "type": "User"
+  },
+  "author_association": "CONTRIBUTOR",
+  "created_at": "2026-11-22T02:41:09Z",
+  "updated_at": "2026-11-22T02:41:09Z"
+ },
+ {
+  "id": 9000000333,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/144",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-11-22T06:25:56Z",
+  "updated_at": "2026-11-22T06:25:56Z"
+ },
+ {
+  "id": 9000000334,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/145",
+  "user": {
+   "login": "user-038",
+   "type": "User"
+  },
+  "author_association": "FIRST_TIME_CONTRIBUTOR",
+  "created_at": "2026-12-08T19:15:33Z",
+  "updated_at": "2026-12-08T19:15:33Z"
+ },
+ {
+  "id": 9000000335,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/145",
+  "user": {
+   "login": "user-060",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-09T02:07:33Z",
+  "updated_at": "2026-12-09T02:07:33Z"
+ },
+ {
+  "id": 9000000336,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/145",
+  "user": {
+   "login": "lata-d",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-10T03:36:47Z",
+  "updated_at": "2026-12-10T03:36:47Z"
+ },
+ {
+  "id": 9000000337,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/146",
+  "user": {
+   "login": "user-081",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-12-20T14:49:17Z",
+  "updated_at": "2026-12-20T14:49:17Z"
+ },
+ {
+  "id": 9000000338,
+  "issue_url": "https://api.github.com/repos/wb-synth/mandi-parser/issues/146",
+  "user": {
+   "login": "mohan-b",
+   "type": "User"
+  },
+  "author_association": "MEMBER",
+  "created_at": "2026-12-20T10:15:03Z",
+  "updated_at": "2026-12-20T10:15:03Z"
+ },
+ {
+  "id": 9000000339,
+  "issue_url": "https://api.github.com/repos/wb-synth/upi-mock/issues/140",
+  "user": {
+   "login": "user-063",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-10-12T19:33:09Z",
+  "updated_at": "2026-10-12T19:33:09Z"
+ },
+ {
+  "id": 9000000340,
+  "issue_url": "https://api.github.com/repos/wb-synth/upi-mock/issues/145",
+  "user": {
+   "login": "user-028",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-07T10:31:02Z",
+  "updated_at": "2026-11-07T10:31:02Z"
+ },
+ {
+  "id": 9000000341,
+  "issue_url": "https://api.github.com/repos/wb-synth/upi-mock/issues/146",
+  "user": {
+   "login": "user-013",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-10T18:08:06Z",
+  "updated_at": "2026-11-10T18:08:06Z"
+ },
+ {
+  "id": 9000000342,
+  "issue_url": "https://api.github.com/repos/wb-synth/upi-mock/issues/148",
+  "user": {
+   "login": "user-029",
+   "type": "User"
+  },
+  "author_association": "NONE",
+  "created_at": "2026-11-26T10:43:38Z",
+  "updated_at": "2026-11-26T10:43:38Z"
+ }
+]

@@ -1,0 +1,234 @@
+seq,match_id,stage,innings,batting_team,ball,over_no,batter,bowler,runs_batter,runs_extras,runs_total,is_wicket,wicket_kind,player_out,event_time,arrival_time
+1,1535465,Final,1,Gujarat Titans,0.1,1,B Sai Sudharsan,JA Duffy,0,0,0,0,,,2026-05-31 19:30:00,2026-05-31 19:30:01
+2,1535465,Final,1,Gujarat Titans,0.2,1,B Sai Sudharsan,JA Duffy,0,0,0,0,,,2026-05-31 19:30:45,2026-05-31 19:30:46
+3,1535465,Final,1,Gujarat Titans,0.3,1,B Sai Sudharsan,JA Duffy,4,0,4,0,,,2026-05-31 19:31:27,2026-05-31 19:31:30
+4,1535465,Final,1,Gujarat Titans,0.4,1,B Sai Sudharsan,JA Duffy,4,0,4,0,,,2026-05-31 19:32:08,2026-05-31 19:32:10
+5,1535465,Final,1,Gujarat Titans,0.5,1,B Sai Sudharsan,JA Duffy,0,1,1,0,,,2026-05-31 19:32:44,2026-05-31 19:32:47
+6,1535465,Final,1,Gujarat Titans,0.5,1,B Sai Sudharsan,JA Duffy,0,1,1,0,,,2026-05-31 19:33:30,2026-05-31 19:33:32
+7,1535465,Final,1,Gujarat Titans,0.5,1,B Sai Sudharsan,JA Duffy,1,0,1,0,,,2026-05-31 19:34:08,2026-05-31 19:34:10
+8,1535465,Final,1,Gujarat Titans,0.6,1,Shubman Gill,JA Duffy,0,1,1,0,,,2026-05-31 19:34:45,2026-05-31 19:34:48
+9,1535465,Final,1,Gujarat Titans,0.6,1,Shubman Gill,JA Duffy,1,0,1,0,,,2026-05-31 19:35:22,2026-05-31 19:35:24
+10,1535465,Final,1,Gujarat Titans,1.1,2,Shubman Gill,B Kumar,0,0,0,0,,,2026-05-31 19:37:04,2026-05-31 19:37:05
+11,1535465,Final,1,Gujarat Titans,1.2,2,Shubman Gill,B Kumar,0,0,0,0,,,2026-05-31 19:37:38,2026-05-31 19:37:41
+12,1535465,Final,1,Gujarat Titans,1.3,2,Shubman Gill,B Kumar,4,0,4,0,,,2026-05-31 19:38:17,2026-05-31 19:38:21
+13,1535465,Final,1,Gujarat Titans,1.4,2,Shubman Gill,B Kumar,0,0,0,0,,,2026-05-31 19:38:48,2026-05-31 19:38:49
+14,1535465,Final,1,Gujarat Titans,1.5,2,Shubman Gill,B Kumar,1,0,1,0,,,2026-05-31 19:39:26,2026-05-31 19:39:29
+15,1535465,Final,1,Gujarat Titans,1.6,2,B Sai Sudharsan,B Kumar,0,0,0,0,,,2026-05-31 19:39:59,2026-05-31 19:40:02
+16,1535465,Final,1,Gujarat Titans,2.1,3,Shubman Gill,JR Hazlewood,4,0,4,0,,,2026-05-31 19:41:32,2026-05-31 19:41:36
+17,1535465,Final,1,Gujarat Titans,2.2,3,Shubman Gill,JR Hazlewood,0,0,0,1,caught,Shubman Gill,2026-05-31 19:42:04,2026-05-31 19:42:09
+18,1535465,Final,1,Gujarat Titans,2.3,3,N Sindhu,JR Hazlewood,1,0,1,0,,,2026-05-31 19:42:38,2026-05-31 19:42:40
+19,1535465,Final,1,Gujarat Titans,2.4,3,B Sai Sudharsan,JR Hazlewood,0,0,0,0,,,2026-05-31 19:43:12,2026-05-31 19:43:14
+20,1535465,Final,1,Gujarat Titans,2.5,3,B Sai Sudharsan,JR Hazlewood,1,0,1,0,,,2026-05-31 19:43:55,2026-05-31 19:43:57
+21,1535465,Final,1,Gujarat Titans,2.6,3,N Sindhu,JR Hazlewood,0,0,0,0,,,2026-05-31 19:44:34,2026-05-31 19:44:36
+22,1535465,Final,1,Gujarat Titans,3.1,4,B Sai Sudharsan,B Kumar,2,0,2,0,,,2026-05-31 19:46:02,2026-05-31 19:46:04
+23,1535465,Final,1,Gujarat Titans,3.2,4,B Sai Sudharsan,B Kumar,0,0,0,0,,,2026-05-31 19:46:38,2026-05-31 19:46:40
+24,1535465,Final,1,Gujarat Titans,3.3,4,B Sai Sudharsan,B Kumar,0,0,0,0,,,2026-05-31 19:47:18,2026-05-31 19:47:19
+25,1535465,Final,1,Gujarat Titans,3.4,4,B Sai Sudharsan,B Kumar,0,0,0,1,caught,B Sai Sudharsan,2026-05-31 19:48:01,2026-05-31 19:48:05
+26,1535465,Final,1,Gujarat Titans,3.5,4,JC Buttler,B Kumar,0,0,0,0,,,2026-05-31 19:48:35,2026-05-31 19:48:38
+27,1535465,Final,1,Gujarat Titans,3.6,4,JC Buttler,B Kumar,4,0,4,0,,,2026-05-31 19:49:16,2026-05-31 19:49:18
+28,1535465,Final,1,Gujarat Titans,4.1,5,N Sindhu,JR Hazlewood,0,0,0,0,,,2026-05-31 19:50:42,2026-05-31 19:50:44
+29,1535465,Final,1,Gujarat Titans,4.2,5,N Sindhu,JR Hazlewood,4,0,4,0,,,2026-05-31 19:51:19,2026-05-31 19:51:21
+30,1535465,Final,1,Gujarat Titans,4.3,5,N Sindhu,JR Hazlewood,4,0,4,0,,,2026-05-31 19:51:57,2026-05-31 19:51:59
+32,1535465,Final,1,Gujarat Titans,4.5,5,JC Buttler,JR Hazlewood,0,0,0,0,,,2026-05-31 19:53:08,2026-05-31 19:53:10
+33,1535465,Final,1,Gujarat Titans,4.6,5,JC Buttler,JR Hazlewood,0,0,0,0,,,2026-05-31 19:53:41,2026-05-31 19:53:42
+34,1535465,Final,1,Gujarat Titans,5.1,6,N Sindhu,Rasikh Salam,0,0,0,0,,,2026-05-31 19:55:32,2026-05-31 19:55:35
+35,1535465,Final,1,Gujarat Titans,5.2,6,N Sindhu,Rasikh Salam,0,0,0,0,,,2026-05-31 19:56:08,2026-05-31 19:56:10
+36,1535465,Final,1,Gujarat Titans,5.3,6,N Sindhu,Rasikh Salam,1,0,1,0,,,2026-05-31 19:56:49,2026-05-31 19:56:52
+37,1535465,Final,1,Gujarat Titans,5.4,6,JC Buttler,Rasikh Salam,1,0,1,0,,,2026-05-31 19:57:30,2026-05-31 19:57:31
+38,1535465,Final,1,Gujarat Titans,5.5,6,N Sindhu,Rasikh Salam,4,0,4,0,,,2026-05-31 19:58:11,2026-05-31 19:58:12
+39,1535465,Final,1,Gujarat Titans,5.6,6,N Sindhu,Rasikh Salam,0,0,0,0,,,2026-05-31 19:58:46,2026-05-31 19:58:48
+31,1535465,Final,1,Gujarat Titans,4.4,5,N Sindhu,JR Hazlewood,1,0,1,0,,,2026-05-31 19:52:29,2026-05-31 19:59:41
+40,1535465,Final,1,Gujarat Titans,6.1,7,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:00:30,2026-05-31 20:00:32
+41,1535465,Final,1,Gujarat Titans,6.2,7,N Sindhu,KH Pandya,1,0,1,0,,,2026-05-31 20:01:03,2026-05-31 20:01:08
+42,1535465,Final,1,Gujarat Titans,6.3,7,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:01:37,2026-05-31 20:01:39
+43,1535465,Final,1,Gujarat Titans,6.4,7,N Sindhu,KH Pandya,1,0,1,0,,,2026-05-31 20:02:18,2026-05-31 20:02:21
+44,1535465,Final,1,Gujarat Titans,6.5,7,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:02:55,2026-05-31 20:02:57
+45,1535465,Final,1,Gujarat Titans,6.6,7,N Sindhu,KH Pandya,0,0,0,0,,,2026-05-31 20:03:25,2026-05-31 20:03:32
+46,1535465,Final,1,Gujarat Titans,7.1,8,JC Buttler,Rasikh Salam,1,0,1,0,,,2026-05-31 20:05:06,2026-05-31 20:05:07
+47,1535465,Final,1,Gujarat Titans,7.2,8,N Sindhu,Rasikh Salam,1,0,1,0,,,2026-05-31 20:05:44,2026-05-31 20:05:46
+48,1535465,Final,1,Gujarat Titans,7.3,8,JC Buttler,Rasikh Salam,1,0,1,0,,,2026-05-31 20:06:20,2026-05-31 20:06:21
+49,1535465,Final,1,Gujarat Titans,7.4,8,N Sindhu,Rasikh Salam,2,0,2,0,,,2026-05-31 20:06:53,2026-05-31 20:06:57
+50,1535465,Final,1,Gujarat Titans,7.5,8,N Sindhu,Rasikh Salam,0,0,0,0,,,2026-05-31 20:07:27,2026-05-31 20:07:29
+51,1535465,Final,1,Gujarat Titans,7.6,8,N Sindhu,Rasikh Salam,0,0,0,1,caught,N Sindhu,2026-05-31 20:08:08,2026-05-31 20:08:09
+52,1535465,Final,1,Gujarat Titans,8.1,9,JC Buttler,KH Pandya,0,0,0,0,,,2026-05-31 20:09:50,2026-05-31 20:09:56
+53,1535465,Final,1,Gujarat Titans,8.2,9,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:10:24,2026-05-31 20:10:26
+54,1535465,Final,1,Gujarat Titans,8.3,9,Washington Sundar,KH Pandya,1,0,1,0,,,2026-05-31 20:11:00,2026-05-31 20:11:01
+55,1535465,Final,1,Gujarat Titans,8.4,9,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:11:36,2026-05-31 20:11:38
+56,1535465,Final,1,Gujarat Titans,8.5,9,Washington Sundar,KH Pandya,0,0,0,0,,,2026-05-31 20:12:13,2026-05-31 20:12:17
+57,1535465,Final,1,Gujarat Titans,8.6,9,Washington Sundar,KH Pandya,1,0,1,0,,,2026-05-31 20:12:48,2026-05-31 20:12:49
+58,1535465,Final,1,Gujarat Titans,9.1,10,Washington Sundar,JA Duffy,0,0,0,0,,,2026-05-31 20:14:29,2026-05-31 20:14:30
+59,1535465,Final,1,Gujarat Titans,9.2,10,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:15:11,2026-05-31 20:15:14
+60,1535465,Final,1,Gujarat Titans,9.3,10,JC Buttler,JA Duffy,1,0,1,0,,,2026-05-31 20:15:51,2026-05-31 20:15:55
+61,1535465,Final,1,Gujarat Titans,9.4,10,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:16:25,2026-05-31 20:16:29
+63,1535465,Final,1,Gujarat Titans,9.6,10,Washington Sundar,JA Duffy,0,0,0,0,,,2026-05-31 20:17:47,2026-05-31 20:17:49
+64,1535465,Final,1,Gujarat Titans,10.1,11,JC Buttler,KH Pandya,0,0,0,0,,,2026-05-31 20:19:29,2026-05-31 20:19:32
+65,1535465,Final,1,Gujarat Titans,10.2,11,JC Buttler,KH Pandya,0,0,0,0,,,2026-05-31 20:20:07,2026-05-31 20:20:08
+66,1535465,Final,1,Gujarat Titans,10.3,11,JC Buttler,KH Pandya,1,0,1,0,,,2026-05-31 20:20:42,2026-05-31 20:20:45
+67,1535465,Final,1,Gujarat Titans,10.4,11,Washington Sundar,KH Pandya,0,0,0,0,,,2026-05-31 20:21:13,2026-05-31 20:21:14
+68,1535465,Final,1,Gujarat Titans,10.5,11,Washington Sundar,KH Pandya,1,0,1,0,,,2026-05-31 20:21:57,2026-05-31 20:22:00
+69,1535465,Final,1,Gujarat Titans,10.6,11,JC Buttler,KH Pandya,2,0,2,0,,,2026-05-31 20:22:31,2026-05-31 20:22:33
+70,1535465,Final,1,Gujarat Titans,11.1,12,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:24:13,2026-05-31 20:24:14
+71,1535465,Final,1,Gujarat Titans,11.2,12,JC Buttler,JA Duffy,1,0,1,0,,,2026-05-31 20:24:51,2026-05-31 20:24:59
+62,1535465,Final,1,Gujarat Titans,9.5,10,JC Buttler,JA Duffy,1,0,1,0,,,2026-05-31 20:17:01,2026-05-31 20:25:07
+72,1535465,Final,1,Gujarat Titans,11.3,12,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:25:32,2026-05-31 20:25:34
+73,1535465,Final,1,Gujarat Titans,11.4,12,JC Buttler,JA Duffy,1,0,1,0,,,2026-05-31 20:26:03,2026-05-31 20:26:05
+74,1535465,Final,1,Gujarat Titans,11.5,12,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:26:33,2026-05-31 20:26:39
+75,1535465,Final,1,Gujarat Titans,11.6,12,JC Buttler,JA Duffy,0,1,1,0,,,2026-05-31 20:27:11,2026-05-31 20:27:14
+76,1535465,Final,1,Gujarat Titans,12.1,13,JC Buttler,KH Pandya,0,0,0,1,stumped,JC Buttler,2026-05-31 20:28:43,2026-05-31 20:28:47
+77,1535465,Final,1,Gujarat Titans,12.2,13,Arshad Khan,KH Pandya,1,0,1,0,,,2026-05-31 20:29:24,2026-05-31 20:29:25
+78,1535465,Final,1,Gujarat Titans,12.3,13,Washington Sundar,KH Pandya,1,0,1,0,,,2026-05-31 20:30:09,2026-05-31 20:30:13
+79,1535465,Final,1,Gujarat Titans,12.4,13,Arshad Khan,KH Pandya,6,0,6,0,,,2026-05-31 20:30:55,2026-05-31 20:30:56
+80,1535465,Final,1,Gujarat Titans,12.5,13,Arshad Khan,KH Pandya,1,0,1,0,,,2026-05-31 20:31:39,2026-05-31 20:31:43
+81,1535465,Final,1,Gujarat Titans,12.6,13,Washington Sundar,KH Pandya,1,0,1,0,,,2026-05-31 20:32:13,2026-05-31 20:32:14
+82,1535465,Final,1,Gujarat Titans,13.1,14,Washington Sundar,JA Duffy,4,0,4,0,,,2026-05-31 20:33:45,2026-05-31 20:33:48
+83,1535465,Final,1,Gujarat Titans,13.2,14,Washington Sundar,JA Duffy,4,0,4,0,,,2026-05-31 20:34:28,2026-05-31 20:34:30
+84,1535465,Final,1,Gujarat Titans,13.3,14,Washington Sundar,JA Duffy,1,0,1,0,,,2026-05-31 20:35:04,2026-05-31 20:35:05
+85,1535465,Final,1,Gujarat Titans,13.4,14,Arshad Khan,JA Duffy,6,0,6,0,,,2026-05-31 20:35:35,2026-05-31 20:35:37
+86,1535465,Final,1,Gujarat Titans,13.5,14,Arshad Khan,JA Duffy,1,0,1,0,,,2026-05-31 20:36:14,2026-05-31 20:36:18
+87,1535465,Final,1,Gujarat Titans,13.6,14,Washington Sundar,JA Duffy,0,0,0,0,,,2026-05-31 20:37:00,2026-05-31 20:37:01
+88,1535465,Final,1,Gujarat Titans,14.1,15,Arshad Khan,JR Hazlewood,0,0,0,1,caught,Arshad Khan,2026-05-31 20:38:41,2026-05-31 20:38:43
+89,1535465,Final,1,Gujarat Titans,14.2,15,R Tewatia,JR Hazlewood,1,0,1,0,,,2026-05-31 20:39:24,2026-05-31 20:39:29
+90,1535465,Final,1,Gujarat Titans,14.3,15,Washington Sundar,JR Hazlewood,2,0,2,0,,,2026-05-31 20:40:08,2026-05-31 20:40:10
+91,1535465,Final,1,Gujarat Titans,14.4,15,Washington Sundar,JR Hazlewood,1,0,1,0,,,2026-05-31 20:40:49,2026-05-31 20:40:53
+92,1535465,Final,1,Gujarat Titans,14.5,15,R Tewatia,JR Hazlewood,1,0,1,0,,,2026-05-31 20:41:21,2026-05-31 20:41:23
+93,1535465,Final,1,Gujarat Titans,14.6,15,Washington Sundar,JR Hazlewood,1,0,1,0,,,2026-05-31 20:42:03,2026-05-31 20:42:05
+94,1535465,Final,1,Gujarat Titans,15.1,16,Washington Sundar,B Kumar,0,0,0,0,,,2026-05-31 20:43:55,2026-05-31 20:43:58
+95,1535465,Final,1,Gujarat Titans,15.2,16,Washington Sundar,B Kumar,2,0,2,0,,,2026-05-31 20:44:34,2026-05-31 20:44:37
+97,1535465,Final,1,Gujarat Titans,15.4,16,Washington Sundar,B Kumar,1,0,1,0,,,2026-05-31 20:45:50,2026-05-31 20:45:53
+98,1535465,Final,1,Gujarat Titans,15.5,16,R Tewatia,B Kumar,4,0,4,0,,,2026-05-31 20:46:34,2026-05-31 20:46:36
+99,1535465,Final,1,Gujarat Titans,15.6,16,R Tewatia,B Kumar,1,0,1,0,,,2026-05-31 20:47:11,2026-05-31 20:47:12
+100,1535465,Final,1,Gujarat Titans,16.1,17,R Tewatia,Rasikh Salam,0,0,0,1,caught,R Tewatia,2026-05-31 20:49:01,2026-05-31 20:49:08
+101,1535465,Final,1,Gujarat Titans,16.2,17,JO Holder,Rasikh Salam,1,0,1,0,,,2026-05-31 20:49:41,2026-05-31 20:49:45
+102,1535465,Final,1,Gujarat Titans,16.3,17,Washington Sundar,Rasikh Salam,1,0,1,0,,,2026-05-31 20:50:15,2026-05-31 20:50:18
+103,1535465,Final,1,Gujarat Titans,16.4,17,JO Holder,Rasikh Salam,1,0,1,0,,,2026-05-31 20:50:47,2026-05-31 20:50:48
+104,1535465,Final,1,Gujarat Titans,16.5,17,Washington Sundar,Rasikh Salam,2,0,2,0,,,2026-05-31 20:51:24,2026-05-31 20:51:26
+105,1535465,Final,1,Gujarat Titans,16.6,17,Washington Sundar,Rasikh Salam,1,0,1,0,,,2026-05-31 20:52:10,2026-05-31 20:52:12
+106,1535465,Final,1,Gujarat Titans,17.1,18,Washington Sundar,JR Hazlewood,4,0,4,0,,,2026-05-31 20:53:47,2026-05-31 20:53:50
+96,1535465,Final,1,Gujarat Titans,15.3,16,Washington Sundar,B Kumar,2,0,2,0,,,2026-05-31 20:45:19,2026-05-31 20:54:19
+107,1535465,Final,1,Gujarat Titans,17.2,18,Washington Sundar,JR Hazlewood,1,0,1,0,,,2026-05-31 20:54:31,2026-05-31 20:54:36
+108,1535465,Final,1,Gujarat Titans,17.3,18,JO Holder,JR Hazlewood,1,0,1,0,,,2026-05-31 20:55:13,2026-05-31 20:55:15
+109,1535465,Final,1,Gujarat Titans,17.4,18,Washington Sundar,JR Hazlewood,4,0,4,0,,,2026-05-31 20:55:54,2026-05-31 20:55:55
+110,1535465,Final,1,Gujarat Titans,17.5,18,Washington Sundar,JR Hazlewood,0,1,1,0,,,2026-05-31 20:56:30,2026-05-31 20:56:32
+111,1535465,Final,1,Gujarat Titans,17.5,18,Washington Sundar,JR Hazlewood,1,0,1,0,,,2026-05-31 20:57:12,2026-05-31 20:57:13
+112,1535465,Final,1,Gujarat Titans,17.6,18,JO Holder,JR Hazlewood,4,0,4,0,,,2026-05-31 20:57:45,2026-05-31 20:57:46
+113,1535465,Final,1,Gujarat Titans,18.1,19,Washington Sundar,B Kumar,4,0,4,0,,,2026-05-31 20:59:17,2026-05-31 20:59:25
+114,1535465,Final,1,Gujarat Titans,18.2,19,Washington Sundar,B Kumar,1,0,1,0,,,2026-05-31 20:59:53,2026-05-31 20:59:54
+115,1535465,Final,1,Gujarat Titans,18.3,19,JO Holder,B Kumar,0,0,0,1,caught,JO Holder,2026-05-31 21:00:23,2026-05-31 21:00:26
+116,1535465,Final,1,Gujarat Titans,18.4,19,Rashid Khan,B Kumar,1,0,1,0,,,2026-05-31 21:00:59,2026-05-31 21:01:07
+117,1535465,Final,1,Gujarat Titans,18.5,19,Washington Sundar,B Kumar,0,0,0,0,,,2026-05-31 21:01:33,2026-05-31 21:01:40
+118,1535465,Final,1,Gujarat Titans,18.6,19,Washington Sundar,B Kumar,2,0,2,0,,,2026-05-31 21:02:08,2026-05-31 21:02:15
+119,1535465,Final,1,Gujarat Titans,19.1,20,Rashid Khan,Rasikh Salam,6,0,6,0,,,2026-05-31 21:03:51,2026-05-31 21:03:52
+120,1535465,Final,1,Gujarat Titans,19.2,20,Rashid Khan,Rasikh Salam,0,0,0,1,caught,Rashid Khan,2026-05-31 21:04:31,2026-05-31 21:04:33
+121,1535465,Final,1,Gujarat Titans,19.3,20,K Rabada,Rasikh Salam,0,0,0,0,,,2026-05-31 21:05:11,2026-05-31 21:05:13
+122,1535465,Final,1,Gujarat Titans,19.4,20,K Rabada,Rasikh Salam,1,0,1,0,,,2026-05-31 21:05:55,2026-05-31 21:05:56
+123,1535465,Final,1,Gujarat Titans,19.5,20,Washington Sundar,Rasikh Salam,1,0,1,0,,,2026-05-31 21:06:30,2026-05-31 21:06:31
+124,1535465,Final,1,Gujarat Titans,19.6,20,K Rabada,Rasikh Salam,2,0,2,0,,,2026-05-31 21:07:00,2026-05-31 21:07:02
+125,1535465,Final,2,Royal Challengers Bengaluru,0.1,1,VR Iyer,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:28:28,2026-05-31 21:28:31
+126,1535465,Final,2,Royal Challengers Bengaluru,0.2,1,V Kohli,Mohammed Siraj,0,1,1,0,,,2026-05-31 21:29:11,2026-05-31 21:29:12
+127,1535465,Final,2,Royal Challengers Bengaluru,0.3,1,VR Iyer,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:29:44,2026-05-31 21:29:47
+128,1535465,Final,2,Royal Challengers Bengaluru,0.4,1,VR Iyer,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:30:20,2026-05-31 21:30:28
+129,1535465,Final,2,Royal Challengers Bengaluru,0.5,1,VR Iyer,Mohammed Siraj,2,0,2,0,,,2026-05-31 21:31:03,2026-05-31 21:31:06
+130,1535465,Final,2,Royal Challengers Bengaluru,0.6,1,VR Iyer,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:31:37,2026-05-31 21:31:40
+131,1535465,Final,2,Royal Challengers Bengaluru,1.1,2,VR Iyer,K Rabada,4,0,4,0,,,2026-05-31 21:33:09,2026-05-31 21:33:10
+132,1535465,Final,2,Royal Challengers Bengaluru,1.2,2,VR Iyer,K Rabada,0,0,0,0,,,2026-05-31 21:33:47,2026-05-31 21:33:50
+133,1535465,Final,2,Royal Challengers Bengaluru,1.3,2,VR Iyer,K Rabada,6,0,6,0,,,2026-05-31 21:34:21,2026-05-31 21:34:22
+134,1535465,Final,2,Royal Challengers Bengaluru,1.4,2,VR Iyer,K Rabada,4,0,4,0,,,2026-05-31 21:35:00,2026-05-31 21:35:03
+135,1535465,Final,2,Royal Challengers Bengaluru,1.5,2,VR Iyer,K Rabada,0,0,0,0,,,2026-05-31 21:35:42,2026-05-31 21:35:46
+136,1535465,Final,2,Royal Challengers Bengaluru,1.6,2,VR Iyer,K Rabada,4,0,4,0,,,2026-05-31 21:36:15,2026-05-31 21:36:21
+137,1535465,Final,2,Royal Challengers Bengaluru,2.1,3,V Kohli,Mohammed Siraj,4,0,4,0,,,2026-05-31 21:37:54,2026-05-31 21:37:56
+138,1535465,Final,2,Royal Challengers Bengaluru,2.2,3,V Kohli,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:38:36,2026-05-31 21:38:38
+139,1535465,Final,2,Royal Challengers Bengaluru,2.3,3,V Kohli,Mohammed Siraj,4,0,4,0,,,2026-05-31 21:39:15,2026-05-31 21:39:19
+140,1535465,Final,2,Royal Challengers Bengaluru,2.4,3,V Kohli,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:39:57,2026-05-31 21:40:00
+141,1535465,Final,2,Royal Challengers Bengaluru,2.5,3,VR Iyer,Mohammed Siraj,4,0,4,0,,,2026-05-31 21:40:42,2026-05-31 21:40:43
+142,1535465,Final,2,Royal Challengers Bengaluru,2.6,3,VR Iyer,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:41:16,2026-05-31 21:41:19
+143,1535465,Final,2,Royal Challengers Bengaluru,3.1,4,V Kohli,K Rabada,4,0,4,0,,,2026-05-31 21:42:50,2026-05-31 21:42:57
+144,1535465,Final,2,Royal Challengers Bengaluru,3.2,4,V Kohli,K Rabada,4,0,4,0,,,2026-05-31 21:43:35,2026-05-31 21:43:38
+145,1535465,Final,2,Royal Challengers Bengaluru,3.3,4,V Kohli,K Rabada,6,0,6,0,,,2026-05-31 21:44:12,2026-05-31 21:44:15
+146,1535465,Final,2,Royal Challengers Bengaluru,3.4,4,V Kohli,K Rabada,4,0,4,0,,,2026-05-31 21:44:48,2026-05-31 21:44:50
+147,1535465,Final,2,Royal Challengers Bengaluru,3.5,4,V Kohli,K Rabada,1,0,1,0,,,2026-05-31 21:45:31,2026-05-31 21:45:34
+148,1535465,Final,2,Royal Challengers Bengaluru,3.6,4,VR Iyer,K Rabada,0,0,0,0,,,2026-05-31 21:46:13,2026-05-31 21:46:14
+149,1535465,Final,2,Royal Challengers Bengaluru,4.1,5,V Kohli,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:47:50,2026-05-31 21:47:51
+150,1535465,Final,2,Royal Challengers Bengaluru,4.2,5,VR Iyer,Mohammed Siraj,6,0,6,0,,,2026-05-31 21:48:34,2026-05-31 21:48:35
+151,1535465,Final,2,Royal Challengers Bengaluru,4.3,5,VR Iyer,Mohammed Siraj,0,0,0,1,caught,VR Iyer,2026-05-31 21:49:11,2026-05-31 21:49:14
+152,1535465,Final,2,Royal Challengers Bengaluru,4.4,5,D Padikkal,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:49:51,2026-05-31 21:49:52
+153,1535465,Final,2,Royal Challengers Bengaluru,4.5,5,D Padikkal,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:50:24,2026-05-31 21:50:26
+154,1535465,Final,2,Royal Challengers Bengaluru,4.6,5,D Padikkal,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:51:05,2026-05-31 21:51:06
+155,1535465,Final,2,Royal Challengers Bengaluru,5.1,6,D Padikkal,K Rabada,0,0,0,1,caught,D Padikkal,2026-05-31 21:52:51,2026-05-31 21:52:55
+156,1535465,Final,2,Royal Challengers Bengaluru,5.2,6,RM Patidar,K Rabada,0,0,0,0,,,2026-05-31 21:53:37,2026-05-31 21:53:39
+157,1535465,Final,2,Royal Challengers Bengaluru,5.3,6,RM Patidar,K Rabada,0,0,0,0,,,2026-05-31 21:54:16,2026-05-31 21:54:18
+158,1535465,Final,2,Royal Challengers Bengaluru,5.4,6,RM Patidar,K Rabada,0,0,0,0,,,2026-05-31 21:54:55,2026-05-31 21:54:58
+159,1535465,Final,2,Royal Challengers Bengaluru,5.5,6,RM Patidar,K Rabada,1,0,1,0,,,2026-05-31 21:55:30,2026-05-31 21:55:32
+160,1535465,Final,2,Royal Challengers Bengaluru,5.6,6,V Kohli,K Rabada,6,0,6,0,,,2026-05-31 21:56:12,2026-05-31 21:56:13
+161,1535465,Final,2,Royal Challengers Bengaluru,6.1,7,RM Patidar,Mohammed Siraj,6,0,6,0,,,2026-05-31 21:57:45,2026-05-31 21:57:47
+162,1535465,Final,2,Royal Challengers Bengaluru,6.2,7,RM Patidar,Mohammed Siraj,0,0,0,0,,,2026-05-31 21:58:20,2026-05-31 21:58:24
+163,1535465,Final,2,Royal Challengers Bengaluru,6.3,7,RM Patidar,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:59:03,2026-05-31 21:59:09
+164,1535465,Final,2,Royal Challengers Bengaluru,6.4,7,V Kohli,Mohammed Siraj,1,0,1,0,,,2026-05-31 21:59:42,2026-05-31 21:59:45
+165,1535465,Final,2,Royal Challengers Bengaluru,6.5,7,RM Patidar,Mohammed Siraj,2,0,2,0,,,2026-05-31 22:00:16,2026-05-31 22:00:19
+166,1535465,Final,2,Royal Challengers Bengaluru,6.6,7,RM Patidar,Mohammed Siraj,0,1,1,0,,,2026-05-31 22:00:55,2026-05-31 22:00:56
+167,1535465,Final,2,Royal Challengers Bengaluru,6.6,7,RM Patidar,Mohammed Siraj,0,0,0,0,,,2026-05-31 22:01:35,2026-05-31 22:01:38
+168,1535465,Final,2,Royal Challengers Bengaluru,7.1,8,V Kohli,JO Holder,1,0,1,0,,,2026-05-31 22:03:14,2026-05-31 22:03:15
+169,1535465,Final,2,Royal Challengers Bengaluru,7.2,8,RM Patidar,JO Holder,1,0,1,0,,,2026-05-31 22:03:58,2026-05-31 22:04:00
+170,1535465,Final,2,Royal Challengers Bengaluru,7.3,8,V Kohli,JO Holder,0,0,0,0,,,2026-05-31 22:04:42,2026-05-31 22:04:45
+171,1535465,Final,2,Royal Challengers Bengaluru,7.4,8,V Kohli,JO Holder,1,0,1,0,,,2026-05-31 22:05:17,2026-05-31 22:05:19
+172,1535465,Final,2,Royal Challengers Bengaluru,7.5,8,RM Patidar,JO Holder,0,0,0,0,,,2026-05-31 22:05:55,2026-05-31 22:05:57
+173,1535465,Final,2,Royal Challengers Bengaluru,7.6,8,RM Patidar,JO Holder,4,0,4,0,,,2026-05-31 22:06:35,2026-05-31 22:06:37
+174,1535465,Final,2,Royal Challengers Bengaluru,8.1,9,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:08:01,2026-05-31 22:08:04
+175,1535465,Final,2,Royal Challengers Bengaluru,8.2,9,RM Patidar,Rashid Khan,0,0,0,1,caught,RM Patidar,2026-05-31 22:08:42,2026-05-31 22:08:44
+176,1535465,Final,2,Royal Challengers Bengaluru,8.3,9,KH Pandya,Rashid Khan,1,0,1,0,,,2026-05-31 22:09:21,2026-05-31 22:09:23
+177,1535465,Final,2,Royal Challengers Bengaluru,8.4,9,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:10:03,2026-05-31 22:10:06
+178,1535465,Final,2,Royal Challengers Bengaluru,8.5,9,KH Pandya,Rashid Khan,0,0,0,1,lbw,KH Pandya,2026-05-31 22:10:38,2026-05-31 22:10:39
+179,1535465,Final,2,Royal Challengers Bengaluru,8.6,9,TH David,Rashid Khan,0,0,0,0,,,2026-05-31 22:11:24,2026-05-31 22:11:25
+180,1535465,Final,2,Royal Challengers Bengaluru,9.1,10,V Kohli,JO Holder,4,0,4,0,,,2026-05-31 22:12:56,2026-05-31 22:12:58
+181,1535465,Final,2,Royal Challengers Bengaluru,9.2,10,V Kohli,JO Holder,0,0,0,0,,,2026-05-31 22:13:29,2026-05-31 22:13:33
+182,1535465,Final,2,Royal Challengers Bengaluru,9.3,10,V Kohli,JO Holder,1,0,1,0,,,2026-05-31 22:14:07,2026-05-31 22:14:08
+183,1535465,Final,2,Royal Challengers Bengaluru,9.4,10,TH David,JO Holder,0,0,0,0,,,2026-05-31 22:14:38,2026-05-31 22:14:40
+184,1535465,Final,2,Royal Challengers Bengaluru,9.5,10,TH David,JO Holder,4,0,4,0,,,2026-05-31 22:15:12,2026-05-31 22:15:15
+185,1535465,Final,2,Royal Challengers Bengaluru,9.6,10,TH David,JO Holder,0,0,0,0,,,2026-05-31 22:15:51,2026-05-31 22:15:54
+186,1535465,Final,2,Royal Challengers Bengaluru,10.1,11,V Kohli,Rashid Khan,2,0,2,0,,,2026-05-31 22:17:19,2026-05-31 22:17:22
+187,1535465,Final,2,Royal Challengers Bengaluru,10.2,11,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:18:04,2026-05-31 22:18:06
+188,1535465,Final,2,Royal Challengers Bengaluru,10.3,11,TH David,Rashid Khan,0,0,0,0,,,2026-05-31 22:18:42,2026-05-31 22:18:44
+189,1535465,Final,2,Royal Challengers Bengaluru,10.4,11,TH David,Rashid Khan,2,0,2,0,,,2026-05-31 22:19:14,2026-05-31 22:19:15
+190,1535465,Final,2,Royal Challengers Bengaluru,10.5,11,TH David,Rashid Khan,0,0,0,0,,,2026-05-31 22:19:45,2026-05-31 22:19:46
+191,1535465,Final,2,Royal Challengers Bengaluru,10.6,11,TH David,Rashid Khan,4,0,4,0,,,2026-05-31 22:20:21,2026-05-31 22:20:22
+192,1535465,Final,2,Royal Challengers Bengaluru,11.1,12,V Kohli,Arshad Khan,0,0,0,0,,,2026-05-31 22:22:12,2026-05-31 22:22:18
+193,1535465,Final,2,Royal Challengers Bengaluru,11.2,12,V Kohli,Arshad Khan,4,0,4,0,,,2026-05-31 22:22:42,2026-05-31 22:22:46
+194,1535465,Final,2,Royal Challengers Bengaluru,11.3,12,V Kohli,Arshad Khan,1,0,1,0,,,2026-05-31 22:23:24,2026-05-31 22:23:27
+195,1535465,Final,2,Royal Challengers Bengaluru,11.4,12,TH David,Arshad Khan,1,0,1,0,,,2026-05-31 22:23:55,2026-05-31 22:24:01
+196,1535465,Final,2,Royal Challengers Bengaluru,11.5,12,V Kohli,Arshad Khan,0,0,0,0,,,2026-05-31 22:24:41,2026-05-31 22:24:44
+197,1535465,Final,2,Royal Challengers Bengaluru,11.6,12,V Kohli,Arshad Khan,1,0,1,0,,,2026-05-31 22:25:22,2026-05-31 22:25:24
+198,1535465,Final,2,Royal Challengers Bengaluru,12.1,13,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:26:58,2026-05-31 22:27:00
+199,1535465,Final,2,Royal Challengers Bengaluru,12.2,13,TH David,Rashid Khan,0,0,0,0,,,2026-05-31 22:27:42,2026-05-31 22:27:43
+200,1535465,Final,2,Royal Challengers Bengaluru,12.3,13,TH David,Rashid Khan,6,0,6,0,,,2026-05-31 22:28:19,2026-05-31 22:28:22
+201,1535465,Final,2,Royal Challengers Bengaluru,12.4,13,TH David,Rashid Khan,1,0,1,0,,,2026-05-31 22:28:49,2026-05-31 22:28:51
+202,1535465,Final,2,Royal Challengers Bengaluru,12.5,13,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:29:32,2026-05-31 22:29:38
+203,1535465,Final,2,Royal Challengers Bengaluru,12.6,13,TH David,Rashid Khan,1,0,1,0,,,2026-05-31 22:30:04,2026-05-31 22:30:05
+210,1535465,Final,2,Royal Challengers Bengaluru,14.1,15,V Kohli,M Prasidh Krishna,1,0,1,0,,,2026-05-31 22:36:18,2026-05-31 22:36:19
+211,1535465,Final,2,Royal Challengers Bengaluru,14.2,15,JM Sharma,M Prasidh Krishna,0,0,0,0,,,2026-05-31 22:36:56,2026-05-31 22:37:01
+212,1535465,Final,2,Royal Challengers Bengaluru,14.3,15,JM Sharma,M Prasidh Krishna,4,0,4,0,,,2026-05-31 22:37:33,2026-05-31 22:37:34
+204,1535465,Final,2,Royal Challengers Bengaluru,13.1,14,TH David,Arshad Khan,1,0,1,0,,,2026-05-31 22:31:40,2026-05-31 22:37:36
+205,1535465,Final,2,Royal Challengers Bengaluru,13.2,14,V Kohli,Arshad Khan,0,0,0,0,,,2026-05-31 22:32:10,2026-05-31 22:37:37
+206,1535465,Final,2,Royal Challengers Bengaluru,13.3,14,V Kohli,Arshad Khan,1,0,1,0,,,2026-05-31 22:32:49,2026-05-31 22:37:38
+207,1535465,Final,2,Royal Challengers Bengaluru,13.4,14,TH David,Arshad Khan,4,0,4,0,,,2026-05-31 22:33:30,2026-05-31 22:37:39
+208,1535465,Final,2,Royal Challengers Bengaluru,13.5,14,TH David,Arshad Khan,0,0,0,0,,,2026-05-31 22:34:04,2026-05-31 22:37:40
+209,1535465,Final,2,Royal Challengers Bengaluru,13.6,14,TH David,Arshad Khan,0,0,0,1,caught,TH David,2026-05-31 22:34:38,2026-05-31 22:37:41
+213,1535465,Final,2,Royal Challengers Bengaluru,14.4,15,JM Sharma,M Prasidh Krishna,0,0,0,0,,,2026-05-31 22:38:15,2026-05-31 22:38:19
+214,1535465,Final,2,Royal Challengers Bengaluru,14.5,15,JM Sharma,M Prasidh Krishna,2,0,2,0,,,2026-05-31 22:38:47,2026-05-31 22:38:50
+215,1535465,Final,2,Royal Challengers Bengaluru,14.6,15,JM Sharma,M Prasidh Krishna,0,0,0,0,,,2026-05-31 22:39:31,2026-05-31 22:39:34
+216,1535465,Final,2,Royal Challengers Bengaluru,15.1,16,V Kohli,Arshad Khan,0,0,0,0,,,2026-05-31 22:41:21,2026-05-31 22:41:24
+217,1535465,Final,2,Royal Challengers Bengaluru,15.2,16,V Kohli,Arshad Khan,4,0,4,0,,,2026-05-31 22:41:53,2026-05-31 22:41:58
+218,1535465,Final,2,Royal Challengers Bengaluru,15.3,16,V Kohli,Arshad Khan,1,0,1,0,,,2026-05-31 22:42:37,2026-05-31 22:42:39
+219,1535465,Final,2,Royal Challengers Bengaluru,15.4,16,JM Sharma,Arshad Khan,0,0,0,0,,,2026-05-31 22:43:15,2026-05-31 22:43:18
+220,1535465,Final,2,Royal Challengers Bengaluru,15.5,16,JM Sharma,Arshad Khan,1,0,1,0,,,2026-05-31 22:43:49,2026-05-31 22:43:50
+221,1535465,Final,2,Royal Challengers Bengaluru,15.6,16,V Kohli,Arshad Khan,0,0,0,0,,,2026-05-31 22:44:22,2026-05-31 22:44:26
+222,1535465,Final,2,Royal Challengers Bengaluru,16.1,17,JM Sharma,Rashid Khan,0,0,0,0,,,2026-05-31 22:45:49,2026-05-31 22:45:53
+223,1535465,Final,2,Royal Challengers Bengaluru,16.2,17,JM Sharma,Rashid Khan,1,0,1,0,,,2026-05-31 22:46:31,2026-05-31 22:46:32
+224,1535465,Final,2,Royal Challengers Bengaluru,16.3,17,V Kohli,Rashid Khan,1,0,1,0,,,2026-05-31 22:47:01,2026-05-31 22:47:03
+225,1535465,Final,2,Royal Challengers Bengaluru,16.4,17,JM Sharma,Rashid Khan,0,0,0,0,,,2026-05-31 22:47:45,2026-05-31 22:47:46
+226,1535465,Final,2,Royal Challengers Bengaluru,16.5,17,JM Sharma,Rashid Khan,1,0,1,0,,,2026-05-31 22:48:22,2026-05-31 22:48:23
+227,1535465,Final,2,Royal Challengers Bengaluru,16.6,17,V Kohli,Rashid Khan,0,0,0,0,,,2026-05-31 22:48:58,2026-05-31 22:49:00
+228,1535465,Final,2,Royal Challengers Bengaluru,17.1,18,JM Sharma,Arshad Khan,1,0,1,0,,,2026-05-31 22:50:34,2026-05-31 22:50:36
+229,1535465,Final,2,Royal Challengers Bengaluru,17.2,18,V Kohli,Arshad Khan,1,0,1,0,,,2026-05-31 22:51:10,2026-05-31 22:51:11
+230,1535465,Final,2,Royal Challengers Bengaluru,17.3,18,JM Sharma,Arshad Khan,0,0,0,0,,,2026-05-31 22:51:52,2026-05-31 22:51:55
+231,1535465,Final,2,Royal Challengers Bengaluru,17.4,18,JM Sharma,Arshad Khan,1,0,1,0,,,2026-05-31 22:52:24,2026-05-31 22:52:26
+232,1535465,Final,2,Royal Challengers Bengaluru,17.5,18,V Kohli,Arshad Khan,4,0,4,0,,,2026-05-31 22:53:08,2026-05-31 22:53:12
+233,1535465,Final,2,Royal Challengers Bengaluru,17.6,18,V Kohli,Arshad Khan,6,0,6,0,,,2026-05-31 22:53:49,2026-05-31 22:53:51

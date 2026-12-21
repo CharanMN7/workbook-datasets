@@ -1,0 +1,8 @@
+[
+  {'member_id': 'M001', 'name': 'రవి', 'rupees': 4200},
+  {'member_id': 'M002', 'name': 'లక్ష్మి', 'rupees': 3850},
+  {'member_id': 'M003', 'name': 'సీత', 'rupees': 1975},
+  {'member_id': 'M004', 'name': 'గీత', 'rupees': 4400},
+  {'member_id': 'M005', 'name': 'राम', 'rupees': 2600},
+  {'member_id': 'M006', 'name': 'सुनीता', 'rupees': 3125},
+]
