@@ -9,7 +9,9 @@ The raw files the workbook's pilot (session 1.1 and the mandi project in swe.cha
 | Source | data.gov.in resource "Variety-wise Daily Market Prices Data of Commodity", id `35985678-0d79-46b4-9ed6-6f13308a1d24`, generated through the Agmarknet portal |
 | Page | https://www.data.gov.in/resource/variety-wise-daily-market-prices-data-commodity |
 | Publisher | Ministry of Agriculture and Farmers Welfare, Department of Agriculture and Farmers Welfare (from the API response's `org` field) |
-| Licence | Government Open Data License - India, as stated in data.gov.in's page footer. [NEED: link the licence text itself; agent 2 is confirming its URL and terms] |
+| Licence | Government Open Data License - India (Gazette of India Extraordinary No. 42, 13 Feb 2017: https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf; licence page https://www.data.gov.in/Godl). Allows use, adaptation and publication, commercial or not, with an attribution statement; excludes personal information and the provider's logos. |
+| Attribution (GODL §5 template) | Ministry of Agriculture and Farmers Welfare, Directorate of Marketing and Inspection, [NEED: year of publication; the resource record gives two dates], Variety-wise Daily Market Prices Data of Commodity, Open Government Data Platform India (data.gov.in), accessed 21/12/2026, https://www.data.gov.in/resource/variety-wise-daily-market-prices-data-commodity. Published under Government Open Data License - India: https://www.data.gov.in/Godl |
+| Machine route | data.gov.in's robots.txt disallows crawling its website (`Disallow: /`); this snapshot came through its keyed API, which is the sanctioned route |
 | Downloaded | 21 Dec 2026, 16:09 to 16:13 UTC |
 | Slice | Arrival dates 19 Nov 2026 to 18 Dec 2026 (30 days); states Andhra Pradesh, Telangana, Karnataka; all commodities |
 | Files | `raw/<YYYY-MM-DD>_<state>.csv`, one per state per day, exactly as the API returned them: 90 files, 4.6 MB |
