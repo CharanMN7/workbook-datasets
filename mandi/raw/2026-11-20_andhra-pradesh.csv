@@ -1,0 +1,286 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+20/11/2026,Maize,4,Nandyal,Local,"Nandyal APMC",2455,2455,2455,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,Eluru,Local,"Polavaram APMC",2445,2445,2445,"Andhra Pradesh",MTU-1001
+20/11/2026,Groundnut,10,"Alluri Sitharama Raju",FAQ,"Chintapally APMC",7550,7450,7500,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Ananthapuramu,Local,"Guntakal APMC",9000,7500,8000,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Kakinada (Urban) APMC",2550,2550,2550,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Srikakulam,FAQ,"Amadalavalasa APMC",2369,2369,2369,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Bapatla,FAQ,"Parchur APMC",3500,3000,3500,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"West Godavari","Grade Range-1","Bhimavaram APMC",2360,2360,2360,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Dr.B.R.A.Konaseema,FAQ,"Alamuru APMC",2461,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Anakapally,Local,"Narsipatnam APMC",2450,2390,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Visakhapatnam,Local,"Pendurthi APMC",2441,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Cotton,15,Ananthapuramu,"Grade Range-1","Gooti APMC",9429,4000,9130,"Andhra Pradesh",Bramha
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Palnadu,FAQ,"Narasaraopet APMC",10000,10000,10000,"Andhra Pradesh",Local
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Ananthapuramu,"Grade Range-1","Gooti APMC",8700,4800,7900,"Andhra Pradesh",Local
+20/11/2026,"Black Gram Dal(Urd Dal)",264,Krishna,FAQ,"Gudiwada APMC",9300,9100,9200,"Andhra Pradesh",Local
+20/11/2026,"Ground Nut Seed",268,Nandyal,FAQ,"Dhone APMC",10280,10280,10280,"Andhra Pradesh","Ground Nut Seed"
+20/11/2026,Cashewnuts,36,Srikakulam,Local,"Palasa APMC",14000,14000,14000,"Andhra Pradesh","320 Counts"
+20/11/2026,Cashewnuts,36,Anakapally,FAQ,"Payakaraopeta APMC",12000,12000,12000,"Andhra Pradesh",Local(Raw)
+20/11/2026,Groundnut,10,Chittor,Local,"Rompicherla APMC",11428,11428,11428,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,"Sri Sathya Sai",FAQ,"Madakasira APMC",7530,7530,7530,"Andhra Pradesh",Local
+20/11/2026,Cotton,15,Prakasam,Local,"Darsi APMC",8200,8100,8200,"Andhra Pradesh",Desi
+20/11/2026,Paddy(Common),2,Anakapally,Local,"Yellamanchili APMC",2450,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Tomato,78,Annamayya,FAQ,"Kalikiri APMC",2900,2000,2500,"Andhra Pradesh",Hybrid
+20/11/2026,"Green Gram(Moong)(Whole)",9,"Parvathipuram Manyam",FAQ,"Palakonda APMC",8700,8700,8700,"Andhra Pradesh","Green (Whole)"
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,"Parvathipuram Manyam",FAQ,"Palakonda APMC",8200,8200,8200,"Andhra Pradesh","Black Gram (Whole)"
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Guntur,"Grade Range-1","Ponnur APMC",8400,8200,8300,"Andhra Pradesh","Black Gram (Whole)"
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Bapatla,Local,"Kuchinapudi APMC",10000,9800,9900,"Andhra Pradesh","Black Gram (Whole)"
+20/11/2026,Tomato,78,Chittor,"Grade C","Kuppam APMC",1212,900,1212,"Andhra Pradesh",Tomato
+20/11/2026,Papaya,72,"YSR Kadapa","Grade B","Rajampet APMC",1600,1400,1500,"Andhra Pradesh",Papaya
+20/11/2026,Turmeric,39,"YSR Kadapa",FAQ,Kadapa,20188,18012,20188,"Andhra Pradesh",Bulb
+20/11/2026,Paddy(Common),2,Krishna,Local,"Vuyyur APMC",2500,2441,2475,"Andhra Pradesh",MTU-2077
+20/11/2026,Paddy(Common),2,"SPSR Nellore",FAQ,"Atmakur (SPSR Nellore District) APMC",2500,2380,2441,"Andhra Pradesh","Nellore Sanna"
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",3900,2600,3400,"Andhra Pradesh",Karpura
+20/11/2026,Banana,19,Tirupathi,"Grade A","Railway Koduru APMC",1000,800,900,"Andhra Pradesh",Medium
+20/11/2026,Maize,4,Vijayanagaram,FAQ,"Chipurupalli APMC",4820,4820,4820,"Andhra Pradesh",Local
+20/11/2026,Maize,4,"Sri Sathya Sai",FAQ,"Puttaparthi  APMC",2500,2400,2450,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Prakasam,FAQ,"Addanki APMC",2500,2450,2470,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Bapatla,Local,"Bapatla APMC",2400,2200,2300,"Andhra Pradesh",Local
+20/11/2026,Jowar(Sorghum),5,Nandyal,FAQ,"Koilkunta APMC",3900,3500,3700,"Andhra Pradesh","Jowar ( White)"
+20/11/2026,Maize,4,Nandyal,FAQ,"Nandikotkur APMC",2410,2200,2300,"Andhra Pradesh",Hybrid
+20/11/2026,Jowar(Sorghum),5,"YSR Kadapa",FAQ,"Jammalamadugu APMC",2800,2600,2700,"Andhra Pradesh",Local
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,"YSR Kadapa",FAQ,"Jammalamadugu APMC",7800,7600,7700,"Andhra Pradesh","Average (Whole)"
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Palnadu,FAQ,"Narasaraopet APMC",8000,8000,8000,"Andhra Pradesh","Desi (Whole)"
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Prakasam,Local,"Addanki APMC",7200,7100,7150,"Andhra Pradesh",Gulabi
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Nandyal,FAQ,"Nandikotkur APMC",5875,5500,5600,"Andhra Pradesh",Gulabi
+20/11/2026,Paddy(Common),2,NTR,FAQ,"Mylavaram APMC",2441,2441,2441,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,Nandyal,FAQ,"Banaganapalli APMC",2600,2350,2450,"Andhra Pradesh","Sona Masuri (OLD)"
+20/11/2026,"Tamarind Fruit",261,"Sri Sathya Sai",Local,"Kadiri APMC",20400,19600,20000,"Andhra Pradesh",Other
+20/11/2026,Wood,203,"SPSR Nellore",Local,"Rapur APMC",5950,5550,5750,"Andhra Pradesh",Eucalyptus
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Krishna,Local,"Movva (HQ-Kuchipudi) APMC",9000,9000,9000,"Andhra Pradesh",Local
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Krishna,Local,"Penamaluru (HQ-Kankipadu) APMC",9500,9500,9500,"Andhra Pradesh",Local
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Tirupathi,FAQ,"Venkatagiri APMC",8200,7500,8000,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Ananthapuramu,"Grade Range-1","RAYADURG APMC",2800,2400,2600,"Andhra Pradesh",Local
+20/11/2026,Maize,4,NTR,FAQ,"Kanchekacherla APMC",2500,2500,2500,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,Palnadu,FAQ,"Rompicherla APMC",2500,2400,2500,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Maize,4,Krishna,Local,"Penamaluru (HQ-Kankipadu) APMC",2800,2800,2800,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Cashewnuts,36,Kakinada,FAQ,"Tuni APMC",13000,13000,13000,"Andhra Pradesh",Local(Raw)
+20/11/2026,Coconut,138,Dr.B.R.A.Konaseema,FAQ,"Razole APMC",16500,16000,16000,"Andhra Pradesh",Medium
+20/11/2026,Ridgeguard(Tori),160,Chittor,FAQ,"Palamaner APMC",6000,4000,5000,"Andhra Pradesh",Ridgeguard(Tori)
+20/11/2026,Gur(Jaggery),74,Tirupathi,Local,"Chandragiri APMC",1492.4,1492.4,1492.4,"Andhra Pradesh",Black
+20/11/2026,Gur(Jaggery),74,Tirupathi,Local,"Pakala APMC",2600,2600,2600,"Andhra Pradesh","NO 3"
+20/11/2026,Tomato,78,Chittor,FAQ,"Palamaner APMC",2500,1900,2200,"Andhra Pradesh",Tomato
+20/11/2026,Tomato,78,Annamayya,FAQ,"Madanapalli APMC",3400,2800,3100,"Andhra Pradesh",Local
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",4900,3900,4700,"Andhra Pradesh",Chakkarakeli(Red)
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",3700,2400,3400,"Andhra Pradesh",Chakkarakeli(White)
+20/11/2026,Paddy(Common),2,Krishna,Local,"Penamaluru (HQ-Kankipadu) APMC",2441,2441,2441,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"East Godavari","Grade Range-2","Kovvur APMC",2400,2400,2400,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Undi APMC",2369,2369,2369,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Eluru,Local,"Ungatur APMC",2445,2445,2445,"Andhra Pradesh",MTU-1001
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Markapuram,FAQ,"Cumbum APMC",6200,5900,6000,"Andhra Pradesh","Desi (Whole)"
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",3800,2600,3400,"Andhra Pradesh",Amruthapani
+20/11/2026,Banana,19,Tirupathi,"Grade A","Thiruchanur APMC",2000,1000,1600,"Andhra Pradesh","Banana - Ripe"
+20/11/2026,Cotton,15,Palnadu,FAQ,"Ipur APMC",8100,7500,7620,"Andhra Pradesh","Cotton (Unginned)"
+20/11/2026,Cotton,15,Bapatla,FAQ,"Parchur APMC",9000,8500,8800,"Andhra Pradesh","Cotton (Unginned)"
+20/11/2026,Maize,4,Bapatla,FAQ,"Parchur APMC",3000,2500,2800,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Vijayanagaram,Local,"Merakamudidam APMC",2000,1800,1950,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Bapatla,Local,"Kuchinapudi APMC",3000,2800,2900,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Vijayanagaram,FAQ,"Rajam APMC",4800,4800,4800,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,Krishna,Local,"Machilipatnam APMC",3426.66581,3195.999201,3306.66584,"Andhra Pradesh","NO. 2716"
+20/11/2026,Paddy(Common),2,Krishna,Local,"Pedana APMC",2600,2441,2550,"Andhra Pradesh","NO. 2716"
+20/11/2026,Groundnut,10,Tirupathi,FAQ,"Venkatagiri APMC",7400,6000,7000,"Andhra Pradesh",Balli/Habbu
+20/11/2026,Wood,203,NTR,"Grade Range-1","Nandigama APMC",510,510,510,"Andhra Pradesh",Subabul
+20/11/2026,Groundnut,10,"Sri Sathya Sai",FAQ,"Penukonda APMC",7800,7600,7700,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,"Alluri Sitharama Raju","Grade Range-2","Paderu APMC",7300,7300,7300,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,"Sri Sathya Sai",FAQ,"Dharmavaram APMC",7400,7200,7300,"Andhra Pradesh",Local
+20/11/2026,Cotton,15,Palnadu,FAQ,"Krosuru APMC",8600,7800,8300,"Andhra Pradesh",Bramha
+20/11/2026,Cotton,15,Guntur,Local,"Phirangipuram APMC",8350,7200,7700,"Andhra Pradesh","Cotton (Unginned)"
+20/11/2026,Cotton,15,Markapuram,FAQ,"Markapur APMC",8000,8000,8000,"Andhra Pradesh",Desi
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Peddapuram APMC",2460,2441,2445,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Srikakulam,FAQ,"Kanchili APMC",2400,2400,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"SPSR Nellore",Local,"Kovur APMC",2550,2350,2450,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Attili APMC",2389,2369,2369,"Andhra Pradesh",Paddy
+20/11/2026,"Dry Chillies",132,"Sri Sathya Sai",FAQ,"Hindupur APMC",28000,12000,22000,"Andhra Pradesh","1st Sort"
+20/11/2026,"Dry Chillies",132,NTR,"Grade Range-1","Nandigama APMC",21200,21200,21200,"Andhra Pradesh","Dry Chillies"
+20/11/2026,"Dry Chillies",132,NTR,Local,"Tiruvuru APMC",22000,22000,22000,"Andhra Pradesh","Dry Chillies"
+20/11/2026,"Dry Chillies",132,Kurnool,FAQ,"Kurnool APMC",23693,9719,18888,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,Anakapally,Local,"Chodavaram APMC",2500,2300,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"East Godavari",Local,"Rajahmundry APMC",2441,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Eluru,FAQ,"Bhimadole APMC",2398,2398,2398,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Palnadu,FAQ,"Pidugurala APMC",2800,2800,2800,"Andhra Pradesh",Paddy
+20/11/2026,"Tamarind Fruit",261,"Sri Sathya Sai",FAQ,"Hindupur APMC",11050,6000,9300,"Andhra Pradesh","Flower A/c"
+20/11/2026,Brinjal,35,Chittor,FAQ,"Palamaner APMC",6000,4000,5000,"Andhra Pradesh",Brinjal
+20/11/2026,Lime,180,"SPSR Nellore","Grade A","Sarvepalli APMC",6500,2500,4000,"Andhra Pradesh",Lime
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Markapuram,Local,"Kanigiri APMC",8800,8600,8700,"Andhra Pradesh",(Whole)
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Palnadu,"Grade Range-1","Macharla APMC",8400,8400,8400,"Andhra Pradesh",Local
+20/11/2026,Lemon,310,Eluru,FAQ,"Chintalapudi APMC",1800,1200,1500,"Andhra Pradesh",Lemon
+20/11/2026,Maize,4,Kurnool,FAQ,"Kurnool APMC",3060,2960,3060,"Andhra Pradesh",Local
+20/11/2026,Maize,4,"East Godavari",Local,"Nidadavolu APMC",2410,2410,2410,"Andhra Pradesh",Local
+20/11/2026,Maize,4,"Parvathipuram Manyam",Local,"Parvathipuram APMC",2400,2400,2400,"Andhra Pradesh",Local
+20/11/2026,Banana,19,"YSR Kadapa","Grade B","Siddavatam APMC",1800,1600,1700,"Andhra Pradesh",Medium
+20/11/2026,Cauliflower,34,Chittor,FAQ,"Palamaner APMC",1500,900,1200,"Andhra Pradesh",Cauliflower
+20/11/2026,Maize,4,Srikakulam,Local,"Hiramandalam APMC",2230,2230,2230,"Andhra Pradesh",Medium
+20/11/2026,Paddy(Common),2,Krishna,Local,"Gannavaram APMC",2441,2441,2441,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Vijayanagaram,Local,"Kothavalasa APMC",2369,2369,2369,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Eluru,Local,"Kalidindi APMC",2440,2440,2440,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Tanuku APMC",2445,2445,2445,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Achanta APMC",2400,2369,2375,"Andhra Pradesh","NO. 2716"
+20/11/2026,"Sunflower/Sunflower Seed",14,Kurnool,Non-FAQ,"Kurnool APMC",7009,6679,6689,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,"YSR Kadapa",Local,"Mydukur APMC",3800,3200,3500,"Andhra Pradesh","Sona Masuri (OLD)"
+20/11/2026,Paddy(Common),2,Krishna,Local,"Pamarru APMC",2481,2441,2471,"Andhra Pradesh",Paddy
+20/11/2026,Cotton,15,Palnadu,Local,"Chilakaluripet APMC",9600,7500,8500,"Andhra Pradesh",Other
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Ananthapuramu,"Grade Range-1","Tadipatri APMC",5950,5800,5900,"Andhra Pradesh","Bengal Gram (Split)"
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Prakasam,FAQ,"Maddipadu APMC",6000,6000,6000,"Andhra Pradesh",Gulabi
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Ananthapuramu,Local,"Guntakal APMC",8000,7000,7500,"Andhra Pradesh",Gulabi
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,"YSR Kadapa",Local,"Proddatur APMC",7000,7000,7000,"Andhra Pradesh",Jawari/Local
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Ananthapuramu,Local,"Urvakonda APMC",7800,6500,7200,"Andhra Pradesh",Other
+20/11/2026,Jowar(Sorghum),5,Nandyal,FAQ,"Banaganapalli APMC",4100,3700,3900,"Andhra Pradesh","Jowar ( White)"
+20/11/2026,Paddy(Common),2,Prakasam,Local,"Kandukur APMC",2550,2450,2500,"Andhra Pradesh",Other
+20/11/2026,Rice,3,Visakhapatnam,"Grade Range-1","Visakhapatnam APMC",6500,6500,6500,"Andhra Pradesh","B P T"
+20/11/2026,Groundnut,10,"Sri Sathya Sai",FAQ,"Puttaparthi  APMC",6800,6400,6600,"Andhra Pradesh",F.A.Q
+20/11/2026,Maize,4,NTR,Local,"Tiruvuru APMC",3150,3150,3150,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,NTR,Non-FAQ,"Mylavaram APMC",2500,2500,2500,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,NTR,"Grade Range-1","Nandigama APMC",2340,2340,2340,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,Prakasam,FAQ,"Santhamaguluru APMC",2580,2500,2550,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,"YSR Kadapa",FAQ,"Simhadhripuram APMC",2650,2250,2400,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Cotton,15,Markapuram,FAQ,"Yerragondapalem APMC",8500,8500,8500,"Andhra Pradesh","170-C2  (Ginned)"
+20/11/2026,Groundnut,10,Ananthapuramu,"Grade Range-1","Singanamala APMC",9000,7000,8000,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Ananthapuramu,"Grade Range-1","Kalyandurg APMC",8500,8000,8300,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,"YSR Kadapa",Local,"Proddatur APMC",7500,7500,7500,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Ananthapuramu,"Grade Range-1","Gooti APMC",8780,4789,7670,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,"YSR Kadapa",Local,"Kamalapuram APMC",8200,8200,8200,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Bapatla,Local,"Bapatla APMC",8000,7500,7750,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,Srikakulam,Local,"Hiramandalam APMC",2400,2400,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Prakasam,FAQ,"Addanki APMC",2600,2550,2580,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Srikakulam,FAQ,"Pathapatnam APMC",2550,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Bapatla,Local,"Kuchinapudi APMC",4600,4400,4500,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Tirupathi,Local,"Nagalapuram APMC",2000,2000,2000,"Andhra Pradesh",Paddy
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Palnadu,FAQ,"Narasaraopet APMC",9000,9000,9000,"Andhra Pradesh","Black Gram (Whole)"
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Bapatla,FAQ,"Parchur APMC",8500,8000,8300,"Andhra Pradesh","Black Gram (Whole)"
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Krishna,Local,"Pedana APMC",9800,8200,9700,"Andhra Pradesh",Local
+20/11/2026,"Green Gram(Moong)(Whole)",9,Palnadu,FAQ,"Narasaraopet APMC",8500,8500,8500,"Andhra Pradesh","Local (Whole)"
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Bapatla,FAQ,"Parchur APMC",7500,7000,7300,"Andhra Pradesh","Average (Whole)"
+20/11/2026,"Mousambi(Sweet Lime)",77,"YSR Kadapa","Grade B","Pulivendala APMC",3700,1000,2300,"Andhra Pradesh",Mousambi
+20/11/2026,Tomato,78,Chittor,FAQ,"V. Kota Sub-yard of AMC Palamaneru",2400,1800,2100,"Andhra Pradesh",Other
+20/11/2026,"Cluster beans",80,Chittor,FAQ,"Palamaner APMC",5000,4000,4500,"Andhra Pradesh","Cluster Beans"
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Ananthapuramu,"Grade Range-1","Tadipatri APMC",5950,5850,5900,"Andhra Pradesh",Local
+20/11/2026,Ghee,249,Visakhapatnam,"Grade Range-1","Visakhapatnam APMC",58300,58300,58300,"Andhra Pradesh",Other
+20/11/2026,Gur(Jaggery),74,Anakapally,"Grade Range-2","Anakapally APMC",6050,5660,5855,"Andhra Pradesh",Anakapalli
+20/11/2026,Gur(Jaggery),74,Anakapally,"Grade Range-3","Anakapally APMC",5560,4980,5270,"Andhra Pradesh",Anakapalli
+20/11/2026,Gur(Jaggery),74,Chittor,Local,"Chittoor APMC",3400,3200,3200,"Andhra Pradesh","NO 2"
+20/11/2026,Mango,20,Tirupathi,"Grade B","Puttur APMC",1200,1100,1150,"Andhra Pradesh",Other
+20/11/2026,Mango,20,Chittor,"Grade B","Bangarupalyam APMC",1200,1000,1100,"Andhra Pradesh",Other
+20/11/2026,Lime,180,Guntur,Local,"Tenali APMC",2700,1200,2000,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Achanta APMC",2400,2369,2375,"Andhra Pradesh","NO. 2067"
+20/11/2026,Maize,4,"Parvathipuram Manyam",FAQ,"Palakonda APMC",2400,2400,2400,"Andhra Pradesh",Medium
+20/11/2026,Paddy(Common),2,"YSR Kadapa",Local,"Badvel APMC",2490,2420,2450,"Andhra Pradesh","Molagolukulu (New)"
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Penugonda APMC",2380,2369,2370,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Tirupathi,Local,"Naidupet APMC",2200,2100,2150,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"Parvathipuram Manyam",FAQ,"Palakonda APMC",2460,2460,2460,"Andhra Pradesh",MTU-1001
+20/11/2026,Groundnut,10,"YSR Kadapa",FAQ,Kadapa,4897,4897,4897,"Andhra Pradesh","Big (With Shell)"
+20/11/2026,Paddy(Common),2,"SPSR Nellore",Local,"Gudur APMC",2530,2455,2485,"Andhra Pradesh",Other
+20/11/2026,Jowar(Sorghum),5,Kurnool,FAQ,"Alur APMC",4040,3740,3940,"Andhra Pradesh",Hybrid
+20/11/2026,Maize,4,Srikakulam,Local,"Etcherla APMC",2410,2410,2410,"Andhra Pradesh","Deshi White"
+20/11/2026,Maize,4,Guntur,FAQ,"Mangalagiri APMC",2500,2500,2500,"Andhra Pradesh",Fine
+20/11/2026,Maize,4,"East Godavari",Local,"Rajanagaram APMC",2410,2410,2410,"Andhra Pradesh",Fine
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Pithapuram APMC",2460,2440,2450,"Andhra Pradesh",5001
+20/11/2026,Paddy(Common),2,Bapatla,Local,"Repalli APMC",3900,3500,3700,"Andhra Pradesh","B. T."
+20/11/2026,Maize,4,Vijayanagaram,FAQ,"Pusapatirega APMC",2560,2500,2560,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Eluru,Local,"Polavaram APMC",2415,2415,2415,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Nandyal,FAQ,"Allagadda APMC",2200,2000,2100,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Vijayanagaram,FAQ,"Bobbili APMC",4820,4820,4820,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Eluru,FAQ,"Nuzvid APMC",2500,2500,2500,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Vijayanagaram,Local,"Gajapathinagaram APMC",2400,2400,2400,"Andhra Pradesh",Local
+20/11/2026,Rice,3,Palnadu,FAQ,"Narasaraopet APMC",7000,7000,7000,"Andhra Pradesh","B P T"
+20/11/2026,Maize,4,"Sri Sathya Sai",FAQ,"Penukonda APMC",3000,2900,2950,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Maize,4,Bapatla,Local,"Vemuru APMC",2750,2150,2600,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Maize,4,"Sri Sathya Sai",FAQ,"Gorantla  APMC",2500,2200,2300,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Maize,4,"Parvathipuram Manyam",FAQ,"Saluru APMC",2600,2600,2600,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Turmeric,39,"YSR Kadapa",FAQ,Kadapa,20355,14312,20312,"Andhra Pradesh",Finger
+20/11/2026,Turmeric,39,"Alluri Sitharama Raju","Grade Range-1","Araku Valley APMC",16560,16560,16560,"Andhra Pradesh",Finger
+20/11/2026,Wood,203,NTR,"Grade Range-1","Jaggayyapeta APMC",550,550,550,"Andhra Pradesh",Subabul
+20/11/2026,Paddy(Common),2,"YSR Kadapa",Local,"Kamalapuram APMC",2850,2850,2850,"Andhra Pradesh",Sannalu
+20/11/2026,Gur(Jaggery),74,Anakapally,"Grade Range-1","Anakapally APMC",6660,5680,6170,"Andhra Pradesh",Anakapalli
+20/11/2026,Gur(Jaggery),74,Annamayya,Local,"Piler APMC",5200,5000,5100,"Andhra Pradesh","NO 3"
+20/11/2026,Gur(Jaggery),74,Chittor,"Grade Range-3","Penumuru APMC",2500,1750,2000,"Andhra Pradesh","NO 3"
+20/11/2026,Tomato,78,Annamayya,FAQ,"B.Kothakota H/Q Angallu",2400,1400,2000,"Andhra Pradesh",Local
+20/11/2026,"Bajra(Pearl Millet/Cumbu)",28,Prakasam,FAQ,"Maddipadu APMC",2900,2800,2850,"Andhra Pradesh",Bold
+20/11/2026,Groundnut,10,Kurnool,"Grade Range-1","Adoni APMC",10150,4799,7846,"Andhra Pradesh",Local
+20/11/2026,Cotton,15,Kurnool,"Grade Range-1","Adoni APMC",9489,4950,9129,"Andhra Pradesh",Bramha
+20/11/2026,Cotton,15,Kurnool,FAQ,"Mantralayam APMC",9576,4000,9181,"Andhra Pradesh",Bramha
+20/11/2026,Cotton,15,NTR,Local,"Mylavaram APMC",7950,7950,7950,"Andhra Pradesh",Bunny
+20/11/2026,Cotton,15,Kurnool,FAQ,"Kodumur APMC",9100,6800,8900,"Andhra Pradesh",Bunny
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Akiveedu APMC",2500,2300,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"YSR Kadapa",Local,"Proddatur APMC",3000,3000,3000,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"SPSR Nellore",Local,"Udayagiri APMC",2464,2444,2454,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Palnadu,FAQ,"Vinukonda APMC",3800,3600,3700,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Chittor,"Grade Range-2","Nagari APMC",2550,2000,2250,"Andhra Pradesh",Paddy
+20/11/2026,Cashewnuts,36,Anakapally,Local,"Madugula APMC",12000,8000,10000,"Andhra Pradesh",Local
+20/11/2026,Cashewnuts,36,Anakapally,Local,"Payakaraopeta APMC",11500,11000,11348.4,"Andhra Pradesh",Local(Raw)
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Krishna,Local,"Gannavaram APMC",8500,8500,8500,"Andhra Pradesh",Desi
+20/11/2026,"Black Gram(Urd Beans)(Whole)",8,Krishna,FAQ,"Divi (HQ-Avanigadda) APMC",8700,8500,8600,"Andhra Pradesh",Desi
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Kurnool,FAQ,"Kurnool APMC",6809,4950,6702,"Andhra Pradesh","Desi (Whole)"
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Markapuram,FAQ,"Giddalur APMC",6100,5950,6000,"Andhra Pradesh",Other
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Palnadu,Local,"Chilakaluripet APMC",7400,5500,6500,"Andhra Pradesh",Other
+20/11/2026,"Mousambi(Sweet Lime)",77,Ananthapuramu,"Grade B","Anantapur APMC",1800,1000,1400,"Andhra Pradesh",Mousambi
+20/11/2026,Groundnut,10,Ananthapuramu,Local,"Urvakonda APMC",8200,7000,7700,"Andhra Pradesh",Other
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Medium,"Ambajipeta APMC",2600,900,1800,"Andhra Pradesh","Banana - Ripe"
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",2600,1900,2400,"Andhra Pradesh",Desi(Bontha)
+20/11/2026,Paddy(Common),2,Srikakulam,Local,"Ichapuram APMC",2441,2441,2441,"Andhra Pradesh",Sannalu
+20/11/2026,Paddy(Common),2,Dr.B.R.A.Konaseema,FAQ,"Ramachandrapuram APMC",2450,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Palnadu,FAQ,"Rompicherla APMC",2500,2400,2500,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Srikakulam,Local,"Kothabommali APMC",3200,3200,3200,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"West Godavari",FAQ,"Tadepalligudem APMC",2450,2450,2450,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Palakole APMC",2450,2450,2450,"Andhra Pradesh",Paddy
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Markapuram,FAQ,"Podili APMC",8700,8500,8600,"Andhra Pradesh","Arhar (Whole)"
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Kurnool,FAQ,"Kurnool APMC",9139,9139,9139,"Andhra Pradesh",Local
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,"Sri Sathya Sai",FAQ,"Dharmavaram APMC",8300,8100,8200,"Andhra Pradesh",Local
+20/11/2026,"Black Gram Dal(Urd Dal)",264,Krishna,Local,"Vuyyur APMC",9400,9200,9300,"Andhra Pradesh",Local
+20/11/2026,"Ground Nut Seed",268,Annamayya,"Grade Range-3","Lakkireddipally APMC",11200,11000,11100,"Andhra Pradesh","Ground Nut Seed"
+20/11/2026,"Tamarind Fruit",261,"Sri Sathya Sai",FAQ,"Hindupur APMC",18600,10000,17000,"Andhra Pradesh","Karpuli A/c Fine"
+20/11/2026,"Tamarind Fruit",261,"Sri Sathya Sai",Local,"Tenakallu APMC",10100,9800,10000,"Andhra Pradesh",Other
+20/11/2026,Onion,23,"YSR Kadapa",FAQ,"Yerraguntla APMC",3100,2900,3000,"Andhra Pradesh",Local
+20/11/2026,Cabbage,154,Chittor,FAQ,"Palamaner APMC",1000,600,800,"Andhra Pradesh",Cabbage
+20/11/2026,Maize,4,Vijayanagaram,Local,"Vijayanagaram APMC",2400,2400,2400,"Andhra Pradesh",Local
+20/11/2026,Maize,4,"East Godavari",Local,"Gopalapuram APMC",2405,2405,2405,"Andhra Pradesh",Local
+20/11/2026,Maize,4,"Parvathipuram Manyam",Local,"Kurupam APMC",2400,2400,2400,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Srikakulam,FAQ,"Ponduru APMC",2500,2500,2500,"Andhra Pradesh",Local
+20/11/2026,Maize,4,Nandyal,FAQ,"Banaganapalli APMC",2400,2200,2300,"Andhra Pradesh",Local
+20/11/2026,Paddy(Common),2,Nandyal,FAQ,"Atmakur (Nandyal District) APMC",2430,2380,2410,"Andhra Pradesh","Sona Masuri (OLD)"
+20/11/2026,Tomato,78,Annamayya,FAQ,"Valmikipuram APMC",2900,1400,2500,"Andhra Pradesh",Hybrid
+20/11/2026,Tomato,78,Annamayya,FAQ,"Guramkonda Sub-yard of AMC Valmikipuram",2900,1400,2500,"Andhra Pradesh",Hybrid
+20/11/2026,"Sesamum(Sesame,Gingelly,Til)",11,"Parvathipuram Manyam",FAQ,"Palakonda APMC",10300,10300,10300,"Andhra Pradesh",Black
+20/11/2026,Groundnut,10,Kurnool,Local,"Yemmiganur APMC",9920,4455,7950,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Kurnool,FAQ,"Kurnool APMC",9569,5412,9389,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Annamayya,"Grade Range-1","Rayachoti APMC",8300,8100,8200,"Andhra Pradesh",Local
+20/11/2026,Groundnut,10,Tirupathi,Local,"Srikalahasti APMC",6900,6600,6750,"Andhra Pradesh",Local
+20/11/2026,Cotton,15,Palnadu,"Grade Range-1","Macharla APMC",8500,8500,8500,"Andhra Pradesh",Bunny
+20/11/2026,Cotton,15,Palnadu,FAQ,"Narasaraopet APMC",9000,9000,9000,"Andhra Pradesh",Bunny
+20/11/2026,Cotton,15,Palnadu,FAQ,"Sattenapalli APMC",8000,7500,7700,"Andhra Pradesh",Bunny
+20/11/2026,Paddy(Common),2,"SPSR Nellore",Local,"Kavali APMC",2550,2350,2450,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,Srikakulam,FAQ,"Narasannapet APMC",2441,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Samalkot APMC",2445,2339,2440,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Jaggampet APMC",2441,2400,2420,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Sampara (Kakinada Rural) APMC",2460,2420,2440,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Palnadu,FAQ,"Narasaraopet APMC",3500,3500,3500,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,"East Godavari",FAQ,"Anaparthy APMC",2680,2441,2441,"Andhra Pradesh",Paddy
+20/11/2026,"Ground Nut Seed",268,Ananthapuramu,"Grade Range-1","Rapthadu APMC",14000,12000,13000,"Andhra Pradesh","Ground Nut Seed"
+20/11/2026,"Red gram/Arhar/Tur(whole)",49,Ananthapuramu,Local,"Guntakal APMC",9800,8500,9200,"Andhra Pradesh",Local
+20/11/2026,"Black Gram Dal(Urd Dal)",264,Krishna,FAQ,"Gudlavalleru APMC",9600,9600,9600,"Andhra Pradesh","Black Gram Dal"
+20/11/2026,Papaya,72,"YSR Kadapa","Grade B","Siddavatam APMC",1600,1400,1500,"Andhra Pradesh",Papaya
+20/11/2026,Tomato,78,Annamayya,FAQ,"Mulakalacheruvu APMC",2400,1400,2000,"Andhra Pradesh",Local
+20/11/2026,Tomato,78,Kurnool,FAQ,"Pattikonda APMC",2000,1100,1400,"Andhra Pradesh",Local
+20/11/2026,"Ragi(Finger Millet)",30,Visakhapatnam,Local,"Bhimunipatnam APMC",5000,5000,5000,"Andhra Pradesh",Local
+20/11/2026,"Ragi(Finger Millet)",30,"Sri Sathya Sai",FAQ,"Madakasira APMC",5230,5230,5230,"Andhra Pradesh",Local
+20/11/2026,Cashewnuts,36,Anakapally,Local,"Chodavaram APMC",12000,8000,10000,"Andhra Pradesh",Local(Raw)
+20/11/2026,"Bengal Gram(Gram)(Whole)",6,Prakasam,Local,"Kondapi APMC",5800,5400,5600,"Andhra Pradesh","Average (Whole)"
+20/11/2026,Lemon,310,Eluru,Local,"Eluru APMC",3500,1500,1600,"Andhra Pradesh",Lemon
+20/11/2026,Lemon,310,Eluru,Local,"Denduluru APMC",5000,2000,3600,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,Kakinada,FAQ,"Prattipadu APMC",2470,2441,2461,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Eluru,Local,"Kaikaluru APMC",2440,2440,2440,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,"West Godavari",Local,"Narsapuram APMC",2445,2445,2445,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Srikakulam,FAQ,"Srikakulam APMC",2400,2400,2400,"Andhra Pradesh",MTU-1001
+20/11/2026,Paddy(Common),2,Anakapally,Local,"Madugula APMC",2500,2300,2400,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Tirupathi,Local,"B.N.Kandriga APMC",2000,2000,2000,"Andhra Pradesh",Paddy
+20/11/2026,Paddy(Common),2,Palnadu,FAQ,"Sattenapalli APMC",2450,2350,2400,"Andhra Pradesh",Paddy
+20/11/2026,Cotton,15,Markapuram,FAQ,"Cumbum APMC",8200,8000,8200,"Andhra Pradesh",Other
+20/11/2026,Paddy(Common),2,Bapatla,Local,"Bapatla APMC",4500,4200,4400,"Andhra Pradesh","B. T."
+20/11/2026,Maize,4,Nandyal,FAQ,"Panyam APMC",2400,2400,2400,"Andhra Pradesh",Hybrid/Local
+20/11/2026,Banana,19,Dr.B.R.A.Konaseema,Local,"Ravulapalem (Kothapeta APMC)",2700,2100,2500,"Andhra Pradesh",Bhushavali(Pacha)
+20/11/2026,"Chili Red",26,Bapatla,FAQ,"Parchur APMC",23000,18000,20000,"Andhra Pradesh",Dry
+20/11/2026,"Chili Red",26,Palnadu,"Grade Range-1","Gurazala APMC",28500,18000,25400,"Andhra Pradesh",Red
+20/11/2026,"Chili Red",26,Palnadu,Local,"Gurazala APMC",22500,16000,19500,"Andhra Pradesh",Red
+20/11/2026,Potato,24,Chittor,FAQ,"Palamaner APMC",2300,1700,2000,"Andhra Pradesh",Potato
+20/11/2026,Onion,23,Kurnool,FAQ,"Kurnool APMC",4159,709,3119,"Andhra Pradesh",Local
+20/11/2026,"Green Chilli",87,Chittor,FAQ,"Palamaner APMC",5000,4000,4500,"Andhra Pradesh","Green Chilly"

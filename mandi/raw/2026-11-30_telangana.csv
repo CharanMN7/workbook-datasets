@@ -1,0 +1,482 @@
+Arrival_Date,Commodity,Commodity_Code,District,Grade,Market,Max_Price,Min_Price,Modal_Price,State,Variety
+30/11/2026,Maize,4,Suryapet,Local,"Suryapeta APMC",2529,2529,2529,Telangana,Local
+30/11/2026,Maize,4,"Bhadradri Kothagudem",FAQ,"Nuguru Charla APMC",2500,2300,2400,Telangana,Local
+30/11/2026,Maize,4,Adilabad,Local,"Boath APMC",2800,2800,2800,Telangana,Local
+30/11/2026,Maize,4,Vikarabad,"Grade Range-1","Tanduru APMC",3071,3071,3071,Telangana,Local
+30/11/2026,Maize,4,"Jogulamba Gadwal",Local,"Alampur APMC",4000,3000,3500,Telangana,Local
+30/11/2026,Paddy(Common),2,Jangaon,Local,"Jangaon APMC",2811,2351,2709,Telangana,Other
+30/11/2026,Paddy(Common),2,Karimnagar,Non-FAQ,"Choppadandi APMC",3002,2852,3002,Telangana,"Paddy RNR new"
+30/11/2026,Paddy(Common),2,Narayanpet,Non-FAQ,"Narayanpet APMC",3738,2702,2802,Telangana,"Paddy RNR new"
+30/11/2026,"Green Gram(Moong)(Whole)",9,Sangareddy,Local,"Zaheerabad APMC",7563,7563,7563,Telangana,"Green (Whole)"
+30/11/2026,"Green Gram(Moong)(Whole)",9,Vikarabad,"Grade Range-1","Tanduru APMC",7911,7911,7911,Telangana,"Green (Whole)"
+30/11/2026,Maize,4,Jangaon,Local,"Jangaon APMC",2939,2929,2929,Telangana,Local
+30/11/2026,Maize,4,Mahabubabad,Local,"Kesamudram APMC",2939,2659,2881,Telangana,Local
+30/11/2026,Paddy(Common),2,Mahbubnagar,Local,"Mahbubnagar APMC",2221,2221,2221,Telangana,Hansa
+30/11/2026,Paddy(Common),2,Jagtial,FAQ,"Jagtial APMC",2903,2611,2891,Telangana,HMT
+30/11/2026,Cauliflower,34,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1800,1800,1800,Telangana,Cauliflower
+30/11/2026,Marigold(loose),405,Hyderabad,"Grade Range-1","Gudimalkapur APMC",4000,2000,3000,Telangana,Marigold(Loose)
+30/11/2026,Colacasia,318,Hyderabad,FAQ,"Bowenpally APMC",3800,1000,3200,Telangana,Colacasia
+30/11/2026,Cotton,15,Adilabad,Local,"Boath APMC",9100,8736,9100,Telangana,Bramha
+30/11/2026,Carnation,375,Hyderabad,"Grade Range-1","Gudimalkapur APMC",20000,16000,18000,Telangana,Cornation
+30/11/2026,Cotton,15,"Bhadradri Kothagudem",FAQ,"Bhadrachalam APMC",9200,9200,9200,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Adilabad,FAQ,"Adilabad APMC",9100,8610,9100,Telangana,"Cotton (Unginned)"
+30/11/2026,"Sesamum(Sesame,Gingelly,Til)",11,Nizamabad,Local,"Nizamabad APMC",15359,15359,15359,Telangana,White
+30/11/2026,Cotton,15,Mancherial,Non-FAQ,"Bellampally APMC",9100,8800,8950,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Warangal,FAQ,"Nekkonda APMC",9070,9070,9070,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Karimnagar,FAQ,"Jammikunta APMC",9110,8800,9000,Telangana,"Cotton (Unginned)"
+30/11/2026,Tomato,78,Sangareddy,"Grade B","Sangareddy APMC",1400,1400,1400,Telangana,Other
+30/11/2026,"Mousambi(Sweet Lime)",77,"Ranga Reddy",Medium,"Gaddiannaram APMC",4100,1000,1400,Telangana,Mousambi
+30/11/2026,Tomato,78,Hyderabad,Medium,"Mahboob Manison APMC",1600,800,1200,Telangana,Tomato
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,Medium,"Mahboob Manison APMC",4000,4000,4000,Telangana,Other
+30/11/2026,Snakeguard,156,Hyderabad,FAQ,"Bowenpally APMC",1500,500,1200,Telangana,Snakeguard
+30/11/2026,Snakeguard,156,"Ranga Reddy",Medium,"Saroornagar,RBZ",1800,1800,1800,Telangana,Snakeguard
+30/11/2026,Snakeguard,156,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1800,1800,1800,Telangana,Snakeguard
+30/11/2026,Rose(Loose)),228,Hyderabad,"Grade Range-1","Gudimalkapur APMC",10000,6000,8000,Telangana,Other
+30/11/2026,"Bitter gourd",81,Warangal,FAQ,"Warangal APMC",4000,3500,3750,Telangana,"Bitter Gourd"
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",5000,5000,5000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,"Grade B","Gudimalkapur APMC",4000,2500,3000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"French Beans(Frasbean)",298,"Ranga Reddy",Medium,"L B Nagar APMC",5000,3000,4000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"Water Melon",73,"Bhadradri Kothagudem","Grade A","Nuguru Charla APMC",500,480,490,Telangana,"Water Melon"
+30/11/2026,"Tamarind Fruit",261,Hyderabad,"Grade Range-1","Mahboob Manison APMC",12000,9500,10000,Telangana,"Tamarind Fruit"
+30/11/2026,Beetroot,157,Hyderabad,FAQ,"Bowenpally APMC",1600,400,1200,Telangana,Beetroot
+30/11/2026,Beetroot,157,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1900,1900,1900,Telangana,Beetroot
+30/11/2026,Beetroot,157,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2800,2000,2400,Telangana,Beetroot
+30/11/2026,Beetroot,157,Hyderabad,Medium,"Mahboob Manison APMC",1600,1600,1600,Telangana,Beetroot
+30/11/2026,Cucumbar(Kheera),159,Siddipet,Local,"Vantamamidi APMC",800,500,650,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,"Grade B","Gudimalkapur APMC",1200,800,1000,Telangana,Cucumbar
+30/11/2026,Papaya,72,Warangal,Medium,"Warangal APMC",2500,2500,2500,Telangana,Papaya
+30/11/2026,Tomato,78,Adilabad,Local,"Adilabad (Rythu Bazar)",3000,2500,2500,Telangana,Local
+30/11/2026,"Field Pea",64,Hyderabad,FAQ,"Bowenpally APMC",3500,1000,2500,Telangana,"Field Pea"
+30/11/2026,"Field Pea",64,Hyderabad,"Grade B","Gudimalkapur APMC",4000,2600,3300,Telangana,"Field Pea"
+30/11/2026,"Other green and fresh vegetables",420,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2500,2500,2500,Telangana,Other
+30/11/2026,Tomato,78,Hyderabad,FAQ,"Bowenpally APMC",1400,500,1200,Telangana,Deshi
+30/11/2026,Cauliflower,34,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1800,1800,1800,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Hyderabad,Medium,"Mahboob Manison APMC",1500,1500,1500,Telangana,Cauliflower
+30/11/2026,"Cluster beans",80,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2800,2800,2800,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,"Ranga Reddy",Medium,"Saroornagar,RBZ",2800,2800,2800,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Warangal,FAQ,"Warangal APMC",2500,2000,2250,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",4800,4000,4400,Telangana,"Cluster Beans"
+30/11/2026,Pumpkin,84,Hyderabad,FAQ,"Bowenpally APMC",1200,500,1000,Telangana,Pumpkin
+30/11/2026,Ridgeguard(Tori),160,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",3500,3500,3500,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,Hanumakonda,"Grade A","Excise Colony,RBZ ",5400,5400,5400,Telangana,Other
+30/11/2026,Raddish,161,Hyderabad,FAQ,"Bowenpally APMC",400,300,370,Telangana,Raddish
+30/11/2026,Cabbage,154,Sangareddy,"Grade B","Sangareddy APMC",1500,1500,1500,Telangana,Other
+30/11/2026,Cabbage,154,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",3000,3000,3000,Telangana,Cabbage
+30/11/2026,"Dry Chillies",132,Warangal,FAQ,"Warangal APMC",21600,15500,17500,Telangana,"1st Sort"
+30/11/2026,"Dry Chillies",132,Warangal,FAQ,"Warangal APMC",26021,15000,21500,Telangana,"3rd Sort"
+30/11/2026,Carrot,153,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2800,2800,2800,Telangana,Carrot
+30/11/2026,Carrot,153,Hyderabad,Medium,"Mahboob Manison APMC",3000,2000,2500,Telangana,Carrot
+30/11/2026,Cucumbar(Kheera),159,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1300,1300,1300,Telangana,Other
+30/11/2026,"Black Gram(Urd Beans)(Whole)",8,Sangareddy,Local,"Zaheerabad APMC",9311,9311,9311,Telangana,"Black Gram (Whole)"
+30/11/2026,"Green Gram(Moong)(Whole)",9,Warangal,FAQ,"Warangal APMC",6555,5300,5927,Telangana,"Green (Whole)"
+30/11/2026,Maize,4,Siddipet,FAQ,"Siddipet APMC",3011,3011,3011,Telangana,Other
+30/11/2026,Paddy(Common),2,"Bhadradri Kothagudem",FAQ,"Dammapet APMC",2700,2500,2600,Telangana,Paddy
+30/11/2026,Maize,4,Nirmal,FAQ,"Khanapur APMC",2410,2410,2410,Telangana,Hybrid
+30/11/2026,Maize,4,Nirmal,FAQ,"Bhainsa APMC",2947,2869,2941,Telangana,Hybrid
+30/11/2026,Apple,17,Warangal,Medium,"Warangal APMC",20000,8000,12000,Telangana,Delicious
+30/11/2026,Apple,17,"Ranga Reddy",Medium,"Gaddiannaram APMC",18000,3500,7000,Telangana,"Kasmir/Shimla - II"
+30/11/2026,Apple,17,"Ranga Reddy",Medium,"Gaddiannaram APMC",20000.001,6666.667,10000.0005,Telangana,Other
+30/11/2026,Kinnow,336,"Ranga Reddy",Medium,"Gaddiannaram APMC",3750,3750,3750,Telangana,Kinnow
+30/11/2026,Potato,24,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",3000,3000,3000,Telangana,"Red Nanital"
+30/11/2026,Mango,20,"Ranga Reddy",Medium,"Gaddiannaram APMC",27778,2500.02,12222.32,Telangana,Badami
+30/11/2026,Tinda,349,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2800,2800,2800,Telangana,Other
+30/11/2026,Tinda,349,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",28,28,28,Telangana,Tinda
+30/11/2026,Brinjal,35,Hyderabad,"Grade B","Gudimalkapur APMC",1200,600,900,Telangana,Brinjal
+30/11/2026,Brinjal,35,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2400,1500,2000,Telangana,Brinjal
+30/11/2026,"Little gourd(Kundru)",302,"Ranga Reddy",Medium,"Saroornagar,RBZ",2800,2800,2800,Telangana,Other
+30/11/2026,"Bhindi(Ladies Finger)",85,Hyderabad,FAQ,"Bowenpally APMC",2000,600,1600,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Hyderabad,"Grade B","Gudimalkapur APMC",2800,1200,1800,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2800,2000,2400,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,"Ranga Reddy",Medium,"Saroornagar,RBZ",2800,2800,2800,Telangana,Other
+30/11/2026,"Bottle gourd",82,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1100,1100,1100,Telangana,"Bottle Gourd"
+30/11/2026,"Bottle gourd",82,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1100,1100,1100,Telangana,"Bottle Gourd"
+30/11/2026,"Bitter gourd",81,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",3200,3200,3200,Telangana,"Bitter Gourd"
+30/11/2026,"Bottle gourd",82,Siddipet,Local,"Vantamamidi APMC",700,500,600,Telangana,"Bottle Gourd"
+30/11/2026,"Leafy Vegetable",171,"Ranga Reddy",Medium,"Saroornagar,RBZ",2000,2000,2000,Telangana,"Leafy Vegetables"
+30/11/2026,"Leafy Vegetable",171,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",5000,5000,5000,Telangana,"Leafy Vegetables"
+30/11/2026,Onion,23,Hyderabad,Small,"Mahboob Manison APMC",3500,600,3000,Telangana,Onion
+30/11/2026,Onion,23,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",4000,3200,3600,Telangana,Onion
+30/11/2026,Onion,23,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",5000,5000,5000,Telangana,Red
+30/11/2026,Capsicum,164,Warangal,FAQ,"Warangal APMC",5000,4500,4750,Telangana,Capsicum
+30/11/2026,Capsicum,164,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",5000,4000,4400,Telangana,Capsicum
+30/11/2026,"Green Chilli",87,Sangareddy,"Grade B","Sangareddy APMC",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Hyderabad,"Grade B","Gudimalkapur APMC",3500,2000,2400,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Banana - Green",90,"Ranga Reddy",Medium,"Saroornagar,RBZ",4000,4000,4000,Telangana,"Banana - Green"
+30/11/2026,Drumstick,168,"Ranga Reddy",Medium,"Saroornagar,RBZ",8500,8500,8500,Telangana,Drumstick
+30/11/2026,Jasmine,229,Hyderabad,"Grade Range-1","Gudimalkapur APMC",48000,34000,41000,Telangana,Jasmine
+30/11/2026,Brinjal,35,Adilabad,Local,"Adilabad (Rythu Bazar) ",6200,6000,6000,Telangana,Brinjal
+30/11/2026,"Green Chilli",87,Adilabad,Local,"Adilabad (Rythu Bazar) ",7200,7000,7000,Telangana,"Green Chilly"
+30/11/2026,Maize,4,"Ranga Reddy",Local,"Shadnagar APMC",3009,2989,2989,Telangana,Local
+30/11/2026,"Sweet Potato",152,Hyderabad,FAQ,"Bowenpally APMC",3000,1000,2500,Telangana,"Sweet Potato"
+30/11/2026,Cauliflower,34,"Ranga Reddy",Medium,"Saroornagar,RBZ",1800,1800,1800,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1800,1800,1800,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Adilabad,Local,"Adilabad (Rythu Bazar)",4200,4000,4000,Telangana,Cauliflower
+30/11/2026,Orange,18,"Ranga Reddy",Medium,"Gaddiannaram APMC",6944.5,555.56,2500.02,Telangana,Nagpuri
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,"Grade B","Gudimalkapur APMC",2500,1800,2000,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",35,35,35,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,"Ranga Reddy",Medium,"L B Nagar APMC",3000,1500,2500,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,"Ranga Reddy",Medium,"Saroornagar,RBZ",3500,3500,3500,Telangana,Other
+30/11/2026,Tomato,78,Nagarkurnool,Local,"Kalwakurthy APMC",1500,1500,1500,Telangana,Tomato
+30/11/2026,Tomato,78,Warangal,FAQ,"Warangal APMC",1500,1000,1250,Telangana,Tomato
+30/11/2026,Cotton,15,Khammam,FAQ,"Khammam APMC",9052,8000,8700,Telangana,"Cotton (Unginned)"
+30/11/2026,Grapes,22,Warangal,Medium,"Warangal APMC",4000,4000,4000,Telangana,Black
+30/11/2026,Cotton,15,"Bhadradri Kothagudem",FAQ,"Kothagudem APMC",8267,8267,8267,Telangana,Other
+30/11/2026,"Bitter gourd",81,Nagarkurnool,Local,"Kalwakurthy APMC",3550,3550,3550,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Hyderabad,FAQ,"Bowenpally APMC",2700,500,1800,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,"Ranga Reddy",Medium,"Saroornagar,RBZ",3200,3200,3200,Telangana,Other
+30/11/2026,Lilly,378,Hyderabad,"Grade Range-1","Gudimalkapur APMC",15000,6000,14000,Telangana,Lily
+30/11/2026,Cabbage,154,"Ranga Reddy",Medium,"Saroornagar,RBZ",1100,1100,1100,Telangana,Other
+30/11/2026,"Ladies Finger",155,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2800,2800,2800,Telangana,"Ladies Finger"
+30/11/2026,Capsicum,164,Hyderabad,FAQ,"Bowenpally APMC",4000,1000,3000,Telangana,Capsicum
+30/11/2026,Capsicum,164,Hyderabad,"Grade B","Gudimalkapur APMC",3000,2000,2400,Telangana,Capsicum
+30/11/2026,Groundnut,10,Nagarkurnool,Local,"Nagarkurnool APMC",9611.9,5529.4,9611.9,Telangana,Local
+30/11/2026,Cotton,15,Nirmal,"Grade Range-1","Nirmal APMC",9000,9000,9000,Telangana,Bramha
+30/11/2026,Cotton,15,Mancherial,FAQ,"Luxettipet APMC",9000,9000,9000,Telangana,Bramha
+30/11/2026,Cotton,15,Adilabad,FAQ,"Echoda APMC",9180,8827,9180,Telangana,Bramha
+30/11/2026,Cotton,15,Khammam,FAQ,"Enkoor APMC",8800,8500,8700,Telangana,Bunny
+30/11/2026,Cotton,15,Warangal,FAQ,"Warangal APMC",9020,5000,8900,Telangana,"Cotton (Unginned)"
+30/11/2026,Carrot,153,Warangal,FAQ,"Warangal APMC",3000,2500,2750,Telangana,Carrot
+30/11/2026,Carrot,153,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2800,2800,2800,Telangana,Carrot
+30/11/2026,Carrot,153,Sangareddy,"Grade B","Sangareddy APMC",2400,2400,2400,Telangana,Other
+30/11/2026,Cabbage,154,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1100,1100,1100,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,FAQ,"Bowenpally APMC",800,400,700,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1100,1100,1100,Telangana,Cabbage
+30/11/2026,Cabbage,154,"Ranga Reddy",Medium,"L B Nagar APMC",1200,600,800,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,Medium,"Mahboob Manison APMC",1200,800,1000,Telangana,Cabbage
+30/11/2026,Guava,185,"Ranga Reddy",Medium,"Gaddiannaram APMC",4000,1500,2500,Telangana,Guava
+30/11/2026,Guava,185,Warangal,Medium,"Warangal APMC",6000,6000,6000,Telangana,Guava
+30/11/2026,"Bottle gourd",82,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1100,1100,1100,Telangana,"Bottle Gourd"
+30/11/2026,"Black Gram Dal(Urd Dal)",264,Nagarkurnool,Local,"Nagarkurnool APMC",10188,9219,10163.95,Telangana,"Black Gram Dal"
+30/11/2026,"Black Gram Dal(Urd Dal)",264,Nagarkurnool,Local,"Achampet APMC",9789,9789,9789,Telangana,Local
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,FAQ,"Bowenpally APMC",4500,1000,3000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"French Beans(Frasbean)",298,Warangal,FAQ,"Warangal APMC",5000,4500,4750,Telangana,"French Beans (Frasbean)"
+30/11/2026,Potato,24,Hyderabad,FAQ,"Bowenpally APMC",1400,500,1200,Telangana,Local
+30/11/2026,"Leafy Vegetable",171,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",3000,3000,3000,Telangana,"Leafy Vegetables"
+30/11/2026,Onion,23,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",4000,4000,4000,Telangana,"1st Sort"
+30/11/2026,Potato,24,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1700,1700,1700,Telangana,Potato
+30/11/2026,"Bhindi(Ladies Finger)",85,Siddipet,Local,"Vantamamidi APMC",2500,1800,2150,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Nagarkurnool,Local,"Kalwakurthy APMC",3250,3250,3250,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Hanumakonda,"Grade A","Excise Colony,RBZ ",3600,3600,3600,Telangana,Other
+30/11/2026,Brinjal,35,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",3000,3000,3000,Telangana,"Arkasheela Mattigulla"
+30/11/2026,Brinjal,35,Siddipet,Local,"Vantamamidi APMC",1800,1200,1500,Telangana,Brinjal
+30/11/2026,Brinjal,35,Hyderabad,FAQ,"Bowenpally APMC",1500,500,1200,Telangana,Brinjal
+30/11/2026,Brinjal,35,Warangal,FAQ,"Warangal APMC",2500,2000,2250,Telangana,Brinjal
+30/11/2026,Brinjal,35,"Ranga Reddy",Medium,"L B Nagar APMC",2500,1500,2000,Telangana,Brinjal
+30/11/2026,Brinjal,35,Hyderabad,Medium,"Mahboob Manison APMC",3000,1500,2000,Telangana,Brinjal
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,FAQ,"Bowenpally APMC",1800,400,1400,Telangana,Cucumbar
+30/11/2026,Beetroot,157,"Ranga Reddy",Medium,"Saroornagar,RBZ",1900,1900,1900,Telangana,Beetroot
+30/11/2026,Beetroot,157,Warangal,FAQ,"Warangal APMC",2000,1500,1750,Telangana,Beetroot
+30/11/2026,"Chow Chow",167,Hyderabad,FAQ,"Bowenpally APMC",1500,500,1200,Telangana,"Chow Chow"
+30/11/2026,"Green Chilli",87,Hyderabad,Medium,"Mahboob Manison APMC",3000,2500,2750,Telangana,"Green Chilly"
+30/11/2026,"Banana - Green",90,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",4000,4000,4000,Telangana,"Banana - Green"
+30/11/2026,Cabbage,154,Adilabad,Local,"Adilabad (Rythu Bazar) ",5200,5000,5000,Telangana,Cabbage
+30/11/2026,"Bhindi(Ladies Finger)",85,Adilabad,Local,"Adilabad (Rythu Bazar) ",5200,5000,5000,Telangana,Bhindi
+30/11/2026,Pineapple,21,"Ranga Reddy",Medium,"Gaddiannaram APMC",4000,480,800,Telangana,"Pine Apple"
+30/11/2026,Orange,18,"Ranga Reddy",Medium,"Gaddiannaram APMC",16000,8000,10000,Telangana,Other
+30/11/2026,Paddy(Common),2,Mahabubabad,Local,"Kesamudram APMC",3585,2651,3318,Telangana,HMT
+30/11/2026,Paddy(Common),2,Jagtial,FAQ,"Raikal APMC",3000,3000,3000,Telangana,Paddy
+30/11/2026,Jarbara,376,Hyderabad,"Grade Range-1","Gudimalkapur APMC",18000,14000,16000,Telangana,Jerbara
+30/11/2026,Cotton,15,Khammam,"Grade Range-1","Nelakondapally APMC",9000,8000,8500,Telangana,Bunny
+30/11/2026,Onion,23,"Ranga Reddy",Medium,"Saroornagar,RBZ",4000,4000,4000,Telangana,Other
+30/11/2026,"Leafy Vegetable",171,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1500,1500,1500,Telangana,"Leafy Vegetables"
+30/11/2026,Onion,23,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",4000,4000,4000,Telangana,Onion
+30/11/2026,Onion,23,Hyderabad,"Grade B","Gudimalkapur APMC",4000,1500,2000,Telangana,Onion
+30/11/2026,"Elephant Yam(Suran)/Amorphophallus",296,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",3500,3500,3500,Telangana,"Elephant Yam (Suran)"
+30/11/2026,"Red gram/Arhar/Tur(whole)",49,Narayanpet,Non-FAQ,"Narayanpet APMC",10739,8800,10259,Telangana,Local
+30/11/2026,"Bottle gourd",82,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",1200,800,1000,Telangana,"Bottle Gourd"
+30/11/2026,"Bottle gourd",82,Hyderabad,Medium,"Mahboob Manison APMC",400,400,400,Telangana,"Bottle Gourd"
+30/11/2026,"Karbuja(Musk Melon)",187,Warangal,Medium,"Warangal APMC",3000,1500,2250,Telangana,Karbhuja
+30/11/2026,Groundnut,10,Suryapet,Local,"Suryapeta APMC",5509,5509,5509,Telangana,Local
+30/11/2026,Cotton,15,"Bhadradri Kothagudem",FAQ,"Burgampadu APMC",8700,8700,8700,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Warangal,Local,"Narsampet APMC",9000,8500,8850,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Nirmal,FAQ,"Bhainsa APMC",9150,8700,8850,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,"Rajanna Siricilla","Grade Range-1","Rudrangi APMC",8700,8267,8667,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Bhupalapally,"Grade Range-2","Kataram APMC",8800,8800,8800,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Bhupalapally,"Grade Range-1","Kataram APMC",8800,8800,8800,Telangana,"Cotton (Unginned)"
+30/11/2026,Grapes,22,"Ranga Reddy",Medium,"Gaddiannaram APMC",5000,1500,2500,Telangana,Black
+30/11/2026,Grapes,22,"Ranga Reddy",Medium,"Gaddiannaram APMC",28000,16000,20000,Telangana,Other
+30/11/2026,Pomegranate,190,Warangal,Medium,"Warangal APMC",18000,12000,14500,Telangana,Pomogranate
+30/11/2026,Astera,232,Hyderabad,"Grade Range-1","Gudimalkapur APMC",14000,10000,12000,Telangana,Astera
+30/11/2026,Kakada,230,Hyderabad,"Grade Range-1","Gudimalkapur APMC",60000,20000,40000,Telangana,Kakada
+30/11/2026,Ridgeguard(Tori),160,Siddipet,Local,"Vantamamidi APMC",2500,1500,2000,Telangana,Ridgeguard(Tori)
+30/11/2026,Tomato,78,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",1800,1000,1400,Telangana,Local
+30/11/2026,Tomato,78,Khammam,FAQ,"Pavilion Ground,Khammam,RBZ",3500,3500,3500,Telangana,Deshi
+30/11/2026,Tomato,78,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1700,1700,1700,Telangana,Other
+30/11/2026,Tomato,78,Hanumakonda,"Grade A","Excise Colony,RBZ ",2600,2600,2600,Telangana,Other
+30/11/2026,Tomato,78,Hyderabad,FAQ,"Bowenpally APMC",1400,400,1200,Telangana,Other
+30/11/2026,"Cluster beans",80,Nagarkurnool,Local,"Kalwakurthy APMC",3250,3250,3250,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Hyderabad,Medium,"Mahboob Manison APMC",2500,2500,2500,Telangana,"Cluster Beans"
+30/11/2026,Soyabean,13,Sangareddy,Local,"Zaheerabad APMC",7943,7308,7853,Telangana,Soyabeen
+30/11/2026,Soyabean,13,Nirmal,FAQ,"Bhainsa APMC",7949,7659,7909,Telangana,Soyabeen
+30/11/2026,Tomato,78,Hyderabad,"Grade B","Gudimalkapur APMC",1600,400,800,Telangana,Tomato
+30/11/2026,Tomato,78,Hyderabad,Local,"RYTHU BAZAR FALAKNUMA",1700,1700,1700,Telangana,Tomato
+30/11/2026,Papaya,72,"Ranga Reddy",Medium,"Gaddiannaram APMC",2000,500,700,Telangana,Papaya
+30/11/2026,"Field Pea",64,Siddipet,Local,"Vantamamidi APMC",2500,1600,2050,Telangana,"Field Pea"
+30/11/2026,"Field Pea",64,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",4000,4000,4000,Telangana,"Field Pea"
+30/11/2026,Potato,24,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",3000,3000,3000,Telangana,Potato
+30/11/2026,Potato,24,Warangal,FAQ,"Warangal APMC",2000,1500,1750,Telangana,Potato
+30/11/2026,Turmeric,39,Nizamabad,Local,"Nizamabad APMC",23749,13116,20615,Telangana,Finger
+30/11/2026,Brinjal,35,Nagarkurnool,Local,"Kalwakurthy APMC",2500,2500,2500,Telangana,Brinjal
+30/11/2026,Brinjal,35,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2800,2800,2800,Telangana,Brinjal
+30/11/2026,Brinjal,35,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2300,2300,2300,Telangana,Brinjal
+30/11/2026,"Onion Green",358,Hyderabad,"Grade B","Gudimalkapur APMC",2000,2000,2000,Telangana,"Onion Green"
+30/11/2026,Banana,19,"Ranga Reddy",Medium,"Gaddiannaram APMC",2466.66679,1200.00006,2000.0001,Telangana,Karpura
+30/11/2026,Ber(Zizyphus/Borehannu),357,Warangal,Medium,"Warangal APMC",5000,5000,5000,Telangana,Ber(Zizyphus)
+30/11/2026,Brinjal,35,Sangareddy,"Grade B","Sangareddy APMC",1750,1750,1750,Telangana,Other
+30/11/2026,Brinjal,35,"Ranga Reddy",Medium,"Saroornagar,RBZ",2800,2800,2800,Telangana,Other
+30/11/2026,Brinjal,35,Hyderabad,FAQ,"Bowenpally APMC",2500,500,1800,Telangana,Round/Long
+30/11/2026,Colacasia,318,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",4300,4300,4300,Telangana,Colacasia
+30/11/2026,Colacasia,318,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",4300,4300,4300,Telangana,Colacasia
+30/11/2026,"Groundnut pods(raw)",312,Siddipet,Local,"Vantamamidi APMC",3500,3000,3250,Telangana,"Groundnut pods (raw)"
+30/11/2026,Maize,4,Karimnagar,Non-FAQ,"Choppadandi APMC",2933,2501,2933,Telangana,Hybrid
+30/11/2026,Paddy(Common),2,"Rajanna Siricilla","Grade Range-1","Rudrangi APMC",2500,2441,2461,Telangana,1001
+30/11/2026,Paddy(Common),2,"Bhadradri Kothagudem",FAQ,"Kothagudem APMC",2441,2441,2441,Telangana,5001
+30/11/2026,Maize,4,Jagtial,FAQ,"Jagtial APMC",3005,2955,2981,Telangana,Hybrid/Local
+30/11/2026,"Bengal Gram(Gram)(Whole)",6,Sangareddy,Local,"Zaheerabad APMC",6980,6980,6980,Telangana,"Average (Whole)"
+30/11/2026,Maize,4,Mahabubabad,Local,"Mahabubabad APMC",3035,2512,2950,Telangana,Local
+30/11/2026,Paddy(Common),2,Khammam,FAQ,"Kallur APMC",3500,2500,3000,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Mancherial,FAQ,"Chennur APMC",3000,3000,3000,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Jagtial,Local,"Medipally AMC",3000,3000,3000,Telangana,Paddy
+30/11/2026,Paddy(Common),2,"Bhadradri Kothagudem",FAQ,"Yellandu APMC",3000,2800,2900,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Suryapet,Local,"Huzurnagar APMC",2461,2461,2461,Telangana,Sannalu
+30/11/2026,"French Beans(Frasbean)",298,"Ranga Reddy",Medium,"Saroornagar,RBZ",5000,5000,5000,Telangana,Other
+30/11/2026,Yam(Ratalu),297,"Ranga Reddy",Medium,"Saroornagar,RBZ",3500,3500,3500,Telangana,"Yam (Ratalu)"
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",5000,5000,5000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"Bitter gourd",81,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",3200,3200,3200,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",3200,3200,3200,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",6000,6000,6000,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Hanumakonda,"Grade A","Excise Colony,RBZ ",5600,5600,5600,Telangana,Other
+30/11/2026,Raddish,161,Hyderabad,"Grade B","Gudimalkapur APMC",1000,800,900,Telangana,Raddish
+30/11/2026,Capsicum,164,Hyderabad,Medium,"Mahboob Manison APMC",4000,4000,4000,Telangana,Capsicum
+30/11/2026,Beetroot,157,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2100,2100,2100,Telangana,Beetroot
+30/11/2026,Cucumbar(Kheera),159,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2000,1000,1500,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1300,1300,1300,Telangana,Cucumbar
+30/11/2026,Carrot,153,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",5000,5000,5000,Telangana,Carrot
+30/11/2026,Carrot,153,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2800,2800,2800,Telangana,Carrot
+30/11/2026,Carrot,153,Hanumakonda,"Grade A","Excise Colony,RBZ ",5200,5200,5200,Telangana,Other
+30/11/2026,Cabbage,154,Warangal,FAQ,"Warangal APMC",1500,1000,1250,Telangana,Cabbage
+30/11/2026,Cabbage,154,Adilabad,Local,"Adilabad (Rythu Bazar)",5200,5000,5000,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1100,1100,1100,Telangana,Cabbage
+30/11/2026,"Green Chilli",87,"Ranga Reddy",Medium,"L B Nagar APMC",3000,2000,2500,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Adilabad,Local,"Adilabad (Rythu Bazar)",7200,7000,7000,Telangana,"Green Chilly"
+30/11/2026,"Banana - Green",90,Hyderabad,"Grade B","Gudimalkapur APMC",2500,2000,2000,Telangana,"Banana - Green"
+30/11/2026,"Green Chilli",87,Hanumakonda,"Grade A","Excise Colony,RBZ ",5000,5000,5000,Telangana,Other
+30/11/2026,Cowpea(Lobia/Karamani),92,Warangal,FAQ,"Warangal APMC",3609,3609,3609,Telangana,"Cowpea (W-S)"
+30/11/2026,Tomato,78,Adilabad,Local,"Adilabad (Rythu Bazar) ",3000,2500,2500,Telangana,Local
+30/11/2026,Drumstick,168,"Ranga Reddy",Medium,"L B Nagar APMC",8000,6000,7000,Telangana,Drumstick
+30/11/2026,"Sweet Potato",152,Hyderabad,"Grade B","Gudimalkapur APMC",2000,1800,1900,Telangana,"Sweet Potato"
+30/11/2026,Snakeguard,156,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1800,1800,1800,Telangana,Snakeguard
+30/11/2026,Mango(Raw-Ripe),172,Hyderabad,FAQ,"Bowenpally APMC",4000,1000,3000,Telangana,"Mango - Raw-Ripe"
+30/11/2026,Ridgeguard(Tori),160,Warangal,FAQ,"Warangal APMC",2500,2000,2250,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,FAQ,"Bowenpally APMC",3000,600,2400,Telangana,Other
+30/11/2026,Ridgeguard(Tori),160,Nagarkurnool,Local,"Kalwakurthy APMC",3500,3500,3500,Telangana,Ridgeguard(Tori)
+30/11/2026,Brinjal,35,Hanumakonda,"Grade A","Excise Colony,RBZ ",5600,5600,5600,Telangana,Other
+30/11/2026,Brinjal,35,Hyderabad,FAQ,"Bowenpally APMC",2500,500,1800,Telangana,Round
+30/11/2026,Colacasia,318,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",4300,4300,4300,Telangana,Colacasia
+30/11/2026,Colacasia,318,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",4300,4300,4300,Telangana,Colacasia
+30/11/2026,Paddy(Common),2,Karimnagar,Non-FAQ,"Choppadandi APMC",3333,2811,3333,Telangana,HMT
+30/11/2026,Maize,4,Sangareddy,Local,"Zaheerabad APMC",3013,2763,3013,Telangana,Local
+30/11/2026,Kankambra,233,Hyderabad,"Grade Range-1","Gudimalkapur APMC",100000,60000,80000,Telangana,Kankambra
+30/11/2026,Cauliflower,34,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",3000,3000,3000,Telangana,"African Sarson"
+30/11/2026,Cauliflower,34,Hyderabad,"Grade B","Gudimalkapur APMC",1200,800,1000,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Hyderabad,FAQ,"Bowenpally APMC",1500,500,1200,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",3200,3200,3200,Telangana,Cauliflower
+30/11/2026,Paddy(Common),2,"Rajanna Siricilla",FAQ,"Pothgal APMC",2500,2500,2500,Telangana,MTU-1001
+30/11/2026,Paddy(Common),2,Medak,"Grade Range-1","Narsapur APMC",2461,2461,2461,Telangana,MTU-1008
+30/11/2026,Cotton,15,Mancherial,Non-FAQ,"Mancherial APMC",9000,9000,9000,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,"Rajanna Siricilla","Grade Range-1","Vemulawada APMC",8800,8267,8500,Telangana,"Cotton (Unginned)"
+30/11/2026,Paddy(Common),2,"Jogulamba Gadwal",Local,"Gadwal APMC",3496,1722,2869,Telangana,Sona
+30/11/2026,Paddy(Common),2,Karimnagar,Non-FAQ,"Choppadandi APMC",3411,3411,3411,Telangana,Shriram
+30/11/2026,Paddy(Common),2,Jagtial,FAQ,"Jagtial APMC",3025,2651,2981,Telangana,"Paddy RNR new"
+30/11/2026,Maize,4,"Bhadradri Kothagudem",FAQ,"Kothagudem APMC",2410,2410,2410,Telangana,Local
+30/11/2026,Maize,4,Mahbubnagar,Local,"Badepally APMC",3070,2656,2656,Telangana,Local
+30/11/2026,Maize,4,Suryapet,Local,"APMC Tirumalagiri",3041,2869,3041,Telangana,Local
+30/11/2026,Maize,4,"Bhadradri Kothagudem",FAQ,"Yellandu APMC",2400,2200,2300,Telangana,Local
+30/11/2026,Maize,4,Nizamabad,Local,"Nizamabad APMC",2808,2205,2787,Telangana,Hybrid
+30/11/2026,Paddy(Common),2,Mahabubabad,Local,"Mahabubabad APMC",4091,2069,3262,Telangana,Other
+30/11/2026,Cotton,15,Siddipet,Local,"Gajwel APMC",9200,9200,9200,Telangana,"170-CO2 (Unginned)"
+30/11/2026,"Onion Green",358,Hyderabad,FAQ,"Bowenpally APMC",2800,1000,2200,Telangana,"Onion Green"
+30/11/2026,Cotton,15,Mahabubabad,Local,"Mahabubabad APMC",9215,8414,9070,Telangana,Local
+30/11/2026,"Black Gram(Urd Beans)(Whole)",8,Nirmal,FAQ,"Bhainsa APMC",7222,7222,7222,Telangana,Hybrid
+30/11/2026,Potato,24,Hanumakonda,"Grade A","Excise Colony,RBZ ",2800,2800,2800,Telangana,Other
+30/11/2026,Soyabean,13,Vikarabad,"Grade Range-1","Tanduru APMC",7749,7155,7749,Telangana,Local
+30/11/2026,Soyabean,13,Nizamabad,Local,"Nizamabad APMC",5811,5811,5811,Telangana,Yellow
+30/11/2026,Tomato,78,"Ranga Reddy",Medium,"Saroornagar,RBZ",1700,1700,1700,Telangana,Other
+30/11/2026,Tomato,78,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",2400,2400,2400,Telangana,Deshi
+30/11/2026,Tomato,78,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1700,1700,1700,Telangana,Deshi
+30/11/2026,Tomato,78,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1700,1700,1700,Telangana,Deshi
+30/11/2026,"Cluster beans",80,Hyderabad,"Grade B","Gudimalkapur APMC",2500,1400,2000,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2800,2800,2800,Telangana,"Cluster Beans"
+30/11/2026,"Water Melon",73,"Ranga Reddy",Medium,"Gaddiannaram APMC",900,300,600,Telangana,"Water Melon"
+30/11/2026,Chikoos(Sapota),71,"Ranga Reddy",Medium,"Gaddiannaram APMC",6400,3200,4400,Telangana,Sapota
+30/11/2026,"French Beans(Frasbean)",298,Nagarkurnool,Local,"Kalwakurthy APMC",5000,5000,5000,Telangana,Other
+30/11/2026,"French Beans(Frasbean)",298,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",5000,5000,5000,Telangana,Other
+30/11/2026,Yam(Ratalu),297,Warangal,FAQ,"Warangal APMC",4000,3500,3750,Telangana,"Yam (Ratalu)"
+30/11/2026,"Karbuja(Musk Melon)",187,"Ranga Reddy",Medium,"Gaddiannaram APMC",2500,600,1000,Telangana,Karbhuja
+30/11/2026,"Elephant Yam(Suran)/Amorphophallus",296,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",3500,3500,3500,Telangana,"Elephant Yam (Suran)"
+30/11/2026,Yam(Ratalu),297,Hyderabad,FAQ,"Bowenpally APMC",3000,2000,2500,Telangana,Other
+30/11/2026,"French Beans(Frasbean)",298,Siddipet,Local,"Vantamamidi APMC",3500,2500,3000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"French Beans(Frasbean)",298,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",5000,5000,5000,Telangana,"French Beans (Frasbean)"
+30/11/2026,"Little gourd(Kundru)",302,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2800,2800,2800,Telangana,"Little gourd (Kundru)"
+30/11/2026,"Little gourd(Kundru)",302,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2800,2800,2800,Telangana,"Little gourd (Kundru)"
+30/11/2026,"Little gourd(Kundru)",302,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",4000,4000,4000,Telangana,"Little gourd (Kundru)"
+30/11/2026,"Little gourd(Kundru)",302,Hanumakonda,"Grade A","Excise Colony,RBZ ",4000,4000,4000,Telangana,Other
+30/11/2026,"Red gram/Arhar/Tur(whole)",49,Warangal,FAQ,"Warangal APMC",9255,5222,7238,Telangana,(Whole)
+30/11/2026,"Red gram/Arhar/Tur(whole)",49,Vikarabad,"Grade Range-1","Tanduru APMC",10235,9135,9827,Telangana,(Whole)
+30/11/2026,"Red gram/Arhar/Tur(whole)",49,Nirmal,FAQ,"Bhainsa APMC",8617,8617,8617,Telangana,"Arhar (Whole)"
+30/11/2026,"Field Pea",64,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",4000,4000,4000,Telangana,"Field Pea"
+30/11/2026,"Field Pea",64,"Ranga Reddy",Medium,"L B Nagar APMC",4000,3000,3500,Telangana,"Field Pea"
+30/11/2026,Potato,24,Hyderabad,"Grade B","Gudimalkapur APMC",1600,1000,1200,Telangana,Potato
+30/11/2026,Potato,24,Hyderabad,FAQ,"Bowenpally APMC",2200,600,1600,Telangana,Potato
+30/11/2026,Turmeric,39,Nizamabad,Local,"Nizamabad APMC",20379,19389,19779,Telangana,Bulb
+30/11/2026,"Bitter gourd",81,Hyderabad,"Grade B","Gudimalkapur APMC",3500,2000,2500,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",3200,3200,3200,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,"Ranga Reddy",Medium,"L B Nagar APMC",3000,2000,2500,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Hyderabad,Medium,"Mahboob Manison APMC",4000,3000,3500,Telangana,"Bitter Gourd"
+30/11/2026,"Dry Chillies",132,Warangal,FAQ,"Warangal APMC",32500,16200,28500,Telangana,"2nd Sort"
+30/11/2026,"Dry Chillies",132,Hyderabad,"Grade Range-1","Mahboob Manison APMC",23000,16000,18000,Telangana,"Dry Chillies"
+30/11/2026,"Dry Chillies",132,Khammam,FAQ,"Khammam APMC",16000,14000,15500,Telangana,Red
+30/11/2026,"Bottle gourd",82,"Ranga Reddy",Medium,"Saroornagar,RBZ",1100,1100,1100,Telangana,"Bottle Gourd"
+30/11/2026,"Bhindi(Ladies Finger)",85,"Ranga Reddy",Medium,"L B Nagar APMC",2000,1000,1500,Telangana,Bhindi
+30/11/2026,Capsicum,164,"Ranga Reddy",Medium,"L B Nagar APMC",4000,3000,3500,Telangana,Capsicum
+30/11/2026,"Ladies Finger",155,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",2800,2800,2800,Telangana,"Ladies Finger"
+30/11/2026,"Ladies Finger",155,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2800,2800,2800,Telangana,"Ladies Finger"
+30/11/2026,Carrot,153,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",2800,2800,2800,Telangana,Carrot
+30/11/2026,Onion,23,Hyderabad,Large,"Mahboob Manison APMC",4500,3600,4000,Telangana,Onion
+30/11/2026,"Green Chilli",87,Nagarkurnool,Local,"Kalwakurthy APMC",2500,2500,2500,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Warangal,FAQ,"Warangal APMC",3000,2500,2750,Telangana,"Green Chilly"
+30/11/2026,"Bottle gourd",82,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1100,1100,1100,Telangana,"Bottle Gourd"
+30/11/2026,Onion,23,Sangareddy,Local,"Sadasivpet APMC",2809,2760,2808,Telangana,Local
+30/11/2026,"Bhindi(Ladies Finger)",85,Sangareddy,"Grade B","Sangareddy APMC",3000,3000,3000,Telangana,Other
+30/11/2026,"Chow Chow",167,Hyderabad,"Grade B","Gudimalkapur APMC",1500,1200,1300,Telangana,"Chow Chow"
+30/11/2026,Beetroot,157,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1900,1900,1900,Telangana,Beetroot
+30/11/2026,Beetroot,157,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1900,1900,1900,Telangana,Beetroot
+30/11/2026,Beetroot,157,"Ranga Reddy",Medium,"L B Nagar APMC",2000,1000,1700,Telangana,Beetroot
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",1300,1300,1300,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,Warangal,FAQ,"Warangal APMC",1200,1000,1100,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1300,1300,1300,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,"Ranga Reddy",Medium,"L B Nagar APMC",2000,1000,1500,Telangana,Cucumbar
+30/11/2026,Carrot,153,"Ranga Reddy",Medium,"L B Nagar APMC",2500,1500,2000,Telangana,Carrot
+30/11/2026,Carrot,153,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",3600,2800,3200,Telangana,Carrot
+30/11/2026,Carrot,153,"Ranga Reddy",Medium,"Saroornagar,RBZ",2800,2800,2800,Telangana,Other
+30/11/2026,Cabbage,154,Nagarkurnool,Local,"Kalwakurthy APMC",1650,1650,1650,Telangana,Cabbage
+30/11/2026,Cabbage,154,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2400,1500,2000,Telangana,Cabbage
+30/11/2026,"Dry Chillies",132,Hyderabad,"Grade Range-2","Mahboob Manison APMC",14000,8000,11000,Telangana,"Dry Chillies"
+30/11/2026,"Cotton Seed",99,Mahabubabad,Local,"Kesamudram APMC",9101,6533,8979,Telangana,Other
+30/11/2026,"Banana - Green",90,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1300,1300,1300,Telangana,"Banana - Green"
+30/11/2026,"Green Chilli",87,"Ranga Reddy",Medium,"Saroornagar,RBZ",4000,4000,4000,Telangana,Other
+30/11/2026,"Green Chilli",87,Hyderabad,FAQ,"Bowenpally APMC",3500,1000,2500,Telangana,Other
+30/11/2026,Cauliflower,34,Adilabad,Local,"Adilabad (Rythu Bazar) ",4200,4000,4000,Telangana,Cauliflower
+30/11/2026,Groundnut,10,"Jogulamba Gadwal",Local,"Gadwal APMC",9800,4040,7899,Telangana,"Big (With Shell)"
+30/11/2026,Maize,4,Warangal,FAQ,"Warangal APMC",3095,2600,2847,Telangana,Local
+30/11/2026,Maize,4,Sangareddy,Local,"Sadasivpet APMC",3055,2755,2955,Telangana,Local
+30/11/2026,Paddy(Common),2,Jagtial,FAQ,"Jagtial APMC",3779,2701,3721,Telangana,Other
+30/11/2026,Cotton,15,Asifabad,FAQ,"Asifabad APMC",9000,9000,9000,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Karimnagar,Non-FAQ,"Karimnagar APMC",8951,8755,8888,Telangana,"Cotton (Unginned)"
+30/11/2026,Cotton,15,Nirmal,FAQ,"Kuber APMC",9175,9000,9100,Telangana,"Cotton (Unginned)"
+30/11/2026,Litchi,351,"Ranga Reddy",Medium,"Gaddiannaram APMC",20000,12500,15000,Telangana,Litchi
+30/11/2026,Grapes,22,"Ranga Reddy",Medium,"Gaddiannaram APMC",8437.5,3750,5625,Telangana,Green
+30/11/2026,"Bhindi(Ladies Finger)",85,Warangal,FAQ,"Warangal APMC",2500,2000,2250,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",2800,2800,2800,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Adilabad,Local,"Adilabad (Rythu Bazar)",5200,5000,5000,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,"Ranga Reddy",Local,"Ibrahimpatnam APMC",4000,4000,4000,Telangana,Bhindi
+30/11/2026,"Bhindi(Ladies Finger)",85,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",3000,3000,3000,Telangana,Bhindi
+30/11/2026,Lime,180,Nalgonda,Local,"Nakrekal APMC",4500,500,1500,Telangana,Lime
+30/11/2026,"Bottle gourd",82,Hyderabad,FAQ,"Bowenpally APMC",800,400,700,Telangana,"Bottle Gourd"
+30/11/2026,"Bottle gourd",82,Hyderabad,"Grade B","Gudimalkapur APMC",400,200,300,Telangana,"Bottle Gourd"
+30/11/2026,"Bottle gourd",82,"Ranga Reddy",Medium,"L B Nagar APMC",1500,1000,1200,Telangana,"Bottle Gourd"
+30/11/2026,"Bitter gourd",81,Siddipet,Local,"Vantamamidi APMC",2800,1800,2300,Telangana,"Bitter Gourd"
+30/11/2026,"Bitter gourd",81,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",4000,3000,3400,Telangana,"Bitter Gourd"
+30/11/2026,Potato,24,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",2400,1500,2000,Telangana,"Red Nanital"
+30/11/2026,Colacasia,318,"Ranga Reddy",Medium,"Saroornagar,RBZ",4300,4300,4300,Telangana,Colacasia
+30/11/2026,Colacasia,318,Warangal,FAQ,"Warangal APMC",2500,2000,2250,Telangana,Colacasia
+30/11/2026,Colacasia,318,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",4800,4000,4400,Telangana,Colacasia
+30/11/2026,"Groundnut pods(raw)",312,Hyderabad,FAQ,"Bowenpally APMC",5000,1500,3500,Telangana,"Groundnut pods (raw)"
+30/11/2026,Brinjal,35,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",5000,5000,5000,Telangana,"Arkasheela Mattigulla"
+30/11/2026,Plum,329,"Ranga Reddy",Medium,"Gaddiannaram APMC",10000,6250,7500,Telangana,Other
+30/11/2026,Brinjal,35,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",2300,2300,2300,Telangana,Brinjal
+30/11/2026,Brinjal,35,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2300,2300,2300,Telangana,Brinjal
+30/11/2026,Brinjal,35,Adilabad,Local,"Adilabad (Rythu Bazar)",6200,6000,6000,Telangana,Brinjal
+30/11/2026,Potato,24,"Ranga Reddy",Medium,"Saroornagar,RBZ",1700,1700,1700,Telangana,Other
+30/11/2026,Orange,18,Warangal,Medium,"Warangal APMC",4000,1500,2000,Telangana,Orange
+30/11/2026,"Sesamum(Sesame,Gingelly,Til)",11,Warangal,FAQ,"Warangal APMC",15322,15322,15322,Telangana,Black
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",3500,3500,3500,Telangana,Other
+30/11/2026,Snakeguard,156,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1800,1800,1800,Telangana,Other
+30/11/2026,Tomato,78,"Ranga Reddy",Medium,"L B Nagar APMC",1600,800,1200,Telangana,Tomato
+30/11/2026,Tomato,78,"Ranga Reddy",Local,"Chevella APMC",1000,1000,1000,Telangana,Local
+30/11/2026,"Other green and fresh vegetables",420,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",2000,2000,2000,Telangana,Other
+30/11/2026,"Other green and fresh vegetables",420,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2000,2000,2000,Telangana,Other
+30/11/2026,"Other green and fresh vegetables",420,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1500,1500,1500,Telangana,Other
+30/11/2026,Cauliflower,34,Warangal,FAQ,"Warangal APMC",1500,1000,1250,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,"Ranga Reddy",Medium,"L B Nagar APMC",2000,1000,1500,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1800,1800,1800,Telangana,Cauliflower
+30/11/2026,Cauliflower,34,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",3500,2500,3000,Telangana,"African Sarson"
+30/11/2026,Pomegranate,190,"Ranga Reddy",Medium,"Gaddiannaram APMC",17000,1000,3000,Telangana,Pomogranate
+30/11/2026,Drumstick,168,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",7500,7500,7500,Telangana,Drumstick
+30/11/2026,Drumstick,168,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",7500,7500,7500,Telangana,Drumstick
+30/11/2026,Drumstick,168,Hyderabad,FAQ,"Bowenpally APMC",7000,2000,5000,Telangana,Drumstick
+30/11/2026,Drumstick,168,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",7500,7500,7500,Telangana,Drumstick
+30/11/2026,Drumstick,168,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",10000,10000,10000,Telangana,Drumstick
+30/11/2026,Pumpkin,84,Hyderabad,FAQ,"Bowenpally APMC",1400,500,1200,Telangana,Other
+30/11/2026,"Cluster beans",80,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",2800,2800,2800,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Hyderabad,FAQ,"Bowenpally APMC",2500,1000,2000,Telangana,"Cluster Beans"
+30/11/2026,"Cluster beans",80,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",2800,2800,2800,Telangana,"Cluster Beans"
+30/11/2026,Tomato,78,Nalgonda,"Grade A","Miryalguda(Rythu Bazar) ",3000,3000,3000,Telangana,Deshi
+30/11/2026,Groundnut,10,Warangal,FAQ,"Warangal APMC",8460,4260,6100,Telangana,Local
+30/11/2026,Cotton,15,Peddapalli,Local,"Peddapalli APMC",9061,8662,8751,Telangana,Desi
+30/11/2026,Paddy(Common),2,Mahbubnagar,Local,"Badepally APMC",3669,2000,3601,Telangana,Paddy
+30/11/2026,"Custard Apple(Sharifa)",352,"Ranga Reddy",Medium,"Gaddiannaram APMC",13333.334,2000.0001,4666.6669,Telangana,"Custard Apple(Sharifa)"
+30/11/2026,"Green Gram(Moong)(Whole)",9,Suryapet,Local,"Suryapeta APMC",6543,6543,6543,Telangana,Local
+30/11/2026,"Green Gram(Moong)(Whole)",9,Nagarkurnool,Local,"Nagarkurnool APMC",6759.99,6759.99,6759.99,Telangana,Local
+30/11/2026,"Sesamum(Sesame,Gingelly,Til)",11,Nirmal,FAQ,"Bhainsa APMC",15769,15412,15412,Telangana,Sesame
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,FAQ,"Bowenpally APMC",2000,800,1600,Telangana,Ridgeguard(Tori)
+30/11/2026,Ridgeguard(Tori),160,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",3500,3500,3500,Telangana,Ridgeguard(Tori)
+30/11/2026,Pumpkin,84,Hyderabad,"Grade B","Gudimalkapur APMC",1200,800,1000,Telangana,Pumpkin
+30/11/2026,Cotton,15,"Bhadradri Kothagudem",FAQ,"Nuguru Charla APMC",9100,9000,9050,Telangana,"170-CO2 (Unginned)"
+30/11/2026,"Gladiolus Cut Flower",363,Hyderabad,"Grade Range-1","Gudimalkapur APMC",10000,6000,8000,Telangana,"Gladiolus Cut Flower"
+30/11/2026,Paddy(Common),2,Vikarabad,"Grade Range-1","Tanduru APMC",2300,2300,2300,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Karimnagar,Local,"Husnabad APMC",2500,2500,2500,Telangana,Paddy
+30/11/2026,Paddy(Common),2,"Rajanna Siricilla","Grade Range-1","Vemulawada APMC",2500,2441,2461,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Mahbubnagar,Local,"Devarakadra APMC",3650,2700,3175,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Bhupalapally,"Grade Range-1","Kataram APMC",2800,2800,2800,Telangana,Paddy
+30/11/2026,Paddy(Common),2,Karimnagar,FAQ,"Sultanabad APMC",2441,2441,2441,Telangana,Paddy
+30/11/2026,Ber(Zizyphus/Borehannu),357,"Ranga Reddy",Medium,"Gaddiannaram APMC",6000,1500,3000,Telangana,Ber(Zizyphus)
+30/11/2026,Ber(Zizyphus/Borehannu),357,"Ranga Reddy",Medium,"Gaddiannaram APMC",1600,600,1200,Telangana,Other
+30/11/2026,"Onion Green",358,Siddipet,Local,"Vantamamidi APMC",2000,1200,1600,Telangana,"Onion Green"
+30/11/2026,Garlic,25,Hyderabad,"Grade Range-2","Mahboob Manison APMC",18000,6000,12000,Telangana,Garlic
+30/11/2026,Potato,24,Siddipet,Local,"Vantamamidi APMC",1600,1600,1600,Telangana,Potato
+30/11/2026,Potato,24,"Ranga Reddy","Grade A","Vanasthalipuram,RBZ",1700,1700,1700,Telangana,Potato
+30/11/2026,Potato,24,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",1700,1700,1700,Telangana,Potato
+30/11/2026,Potato,24,"Ranga Reddy",Medium,"L B Nagar APMC",1600,1200,1400,Telangana,Potato
+30/11/2026,Potato,24,Hyderabad,Medium,"Mahboob Manison APMC",3600,3600,3600,Telangana,Potato
+30/11/2026,Potato,24,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1700,1700,1700,Telangana,Potato
+30/11/2026,"Red gram/Arhar/Tur(whole)",49,Sangareddy,Local,"Zaheerabad APMC",9705,8929,8929,Telangana,"Arhar (Whole)"
+30/11/2026,"Tamarind Fruit",261,Hyderabad,"Grade Range-2","Mahboob Manison APMC",9000,7000,8000,Telangana,"Tamarind Fruit"
+30/11/2026,"Bhindi(Ladies Finger)",85,Hyderabad,FAQ,"Bowenpally APMC",2500,500,2000,Telangana,Other
+30/11/2026,Onion,23,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",4000,4000,4000,Telangana,"1st Sort"
+30/11/2026,"Leafy Vegetable",171,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",6000,6000,6000,Telangana,"Leafy Vegetables"
+30/11/2026,"Leafy Vegetable",171,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",3000,3000,3000,Telangana,"Leafy Vegetables"
+30/11/2026,Onion,23,Hyderabad,"Grade A","RYTHU BAZAR FALAKNUMA",4000,4000,4000,Telangana,Onion
+30/11/2026,Cabbage,154,Mahbubnagar,Local,"Mahabubnagar(Rythu Bazar)",3000,3000,3000,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,"Grade B","Gudimalkapur APMC",900,500,700,Telangana,Cabbage
+30/11/2026,Cabbage,154,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1100,1100,1100,Telangana,Cabbage
+30/11/2026,Thondekai,162,Warangal,FAQ,"Warangal APMC",2000,1500,1750,Telangana,Thondekai
+30/11/2026,Beetroot,157,Hyderabad,"Grade B","Gudimalkapur APMC",1200,800,1000,Telangana,Beetroot
+30/11/2026,Onion,23,Hanumakonda,"Grade A","Excise Colony,RBZ ",5200,5200,5200,Telangana,Other
+30/11/2026,Cabbage,154,Hyderabad,FAQ,"Bowenpally APMC",400,300,370,Telangana,Other
+30/11/2026,"Banana - Green",90,Hyderabad,"Grade A","RYTHU BAZAR MEHDIPATNAM",1300,1300,1300,Telangana,"Banana - Green"
+30/11/2026,"Banana - Green",90,Hyderabad,FAQ,"Bowenpally APMC",1000,400,800,Telangana,"Banana - Green"
+30/11/2026,Ginger(Green),103,Hyderabad,Medium,"Mahboob Manison APMC",4800,2200,3200,Telangana,Other
+30/11/2026,Cucumbar(Kheera),159,"Ranga Reddy",Medium,"Saroornagar,RBZ",2100,2100,2100,Telangana,Cucumbar
+30/11/2026,Cucumbar(Kheera),159,Hyderabad,Medium,"Mahboob Manison APMC",2000,1500,1750,Telangana,Cucumbar
+30/11/2026,Carrot,153,Hyderabad,FAQ,"Bowenpally APMC",2500,500,2000,Telangana,Carrot
+30/11/2026,Carrot,153,Hyderabad,"Grade B","Gudimalkapur APMC",2500,1400,2000,Telangana,Carrot
+30/11/2026,Cabbage,154,Siddipet,Local,"Vantamamidi APMC",800,500,650,Telangana,Cabbage
+30/11/2026,"Green Chilli",87,Hyderabad,FAQ,"Bowenpally APMC",3500,1000,2500,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Hyderabad,"Grade A","RYTHU BAZAR ERRAGADDA",4000,4000,4000,Telangana,"Green Chilly"
+30/11/2026,"Green Chilli",87,Siddipet,"Grade A","Siddipet(Rythu Bazar) ",4000,3000,3400,Telangana,"Green Chilly"
